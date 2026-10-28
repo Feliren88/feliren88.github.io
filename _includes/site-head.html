@@ -36,6 +36,10 @@ theming lives in js/components/site-header.js.
 {% if page.layout == 'syllabus' %}<link rel="stylesheet" href="{% include asset.html path='/css/explainer.css' %}">{% endif %}
 {% if page.topic_id and site.data.module_labs[page.topic_id] %}<link rel="stylesheet" href="{% include asset.html path='/css/labs.css' %}">{% endif %}
 
+{% assign ga_measurement_id = site.google_analytics | default: '' | strip %}
+{% if ga_measurement_id != '' %}
+  {% if jekyll.environment == 'production' %}{% include analytics.html %}{% endif %}
+{% else %}
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -43,6 +47,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-W4R769D6');</script>
 <!-- End Google Tag Manager -->
+{% endif %}
 
 {% seo %}
 

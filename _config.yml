@@ -13,6 +13,10 @@ email: vickyfeliren@gmail.com
 # Webmaster Tools Verification
 google_site_verification: "google41769159a82c477f"
 
+# Google Analytics 4 uses a public measurement ID, for example G-XXXXXXXXXX.
+# Production builds use direct Analytics instead of Tag Manager when this is set.
+google_analytics: "G-8W9SYB1Q5X"
+
 # Locale & Language
 locale: en-US
 lang: en-US
@@ -65,6 +69,8 @@ sitemap:
 # recognise straight into _site/, so maintenance scripts are published unless
 # named here. scripts/goal-hijack-probe is re-included below; it holds a real linked page.
 exclude:
+  - .env
+  - .env.*
   - node_modules
   - vendor
   - README.md
@@ -89,6 +95,7 @@ exclude:
   - scripts/check_metacognition_page.py
   - scripts/check_about_page.py
   - scripts/check_research_page.py
+  - scripts/check_career_deck.mjs
   - scripts/fixtures
   - notes
 

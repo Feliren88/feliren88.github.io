@@ -12,6 +12,8 @@ Vicky Feliren's research direction is sequential decision making under uncertain
 - [Use Cases](https://vickyfeliren.com/usecases/): Applied ML project write-ups with full SCR (Situation–Complication–Resolution) narratives across multimodal AI, multilingual and cultural NLP, earth observation, production fintech, and hackathon projects
 - [Writings](https://vickyfeliren.com/writings/): Research notes (short paper distillations with own take), press features, and Medium essays on AI, philosophy, and life. Defaults to the Research filter.
 - [Work With Me](https://vickyfeliren.com/contact/): Research collaboration on sequential decision making under uncertainty, applied scientist roles, speaking, and mentorship
+- [Career walking deck](https://vickyfeliren.com/career-deck/): A six-slide introduction connecting production ML experience with research on decisions under uncertainty. Includes a reading view, research evidence, role fit, and proposed onboarding priorities.
+- [One-page introduction](https://vickyfeliren.com/career-deck/one-page/): A short introduction for hiring managers and coffee chats, with selected evidence, interests, and contact links.
 
 ## Use Cases (individual pages)
 

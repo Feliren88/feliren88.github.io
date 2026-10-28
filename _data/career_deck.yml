@@ -1,0 +1,194 @@
+# Shared copy for the six-slide presentation and its one-page introduction.
+# Numeric research results are from ENCP v1, section VI-C.
+intro:
+  title: 'I study when AI should ask for help.'
+  lead: 'I bring production ML experience to research on decisions under uncertainty.'
+  direction: 'When should a system act, gather evidence, or hand a decision back to a person?'
+  location: 'Indonesia'
+  roles: 'Open to applied scientist and research scientist roles worldwide.'
+  personal: 'Alongside research, I mentor emerging ML practitioners and help build open resources for Southeast Asia.'
+  notes: >-
+    I am Vicky, an applied scientist based in Indonesia. My starting point is a
+    practical decision and the cost of getting it wrong. I have worked on city
+    forecasting, banking models, satellite mapping, and regional AI evaluation.
+    Those settings led me towards a more focused research question. When an AI
+    system acts over several steps, how should uncertainty influence its next
+    decision? I am looking for a team where I can investigate that question and
+    contribute the engineering needed to test it.
+
+journey:
+  title: 'Real decisions shaped my research questions.'
+  lead: 'I began with city forecasting. Then banking, satellite research, and regional evaluation sharpened the question.'
+  conclusion: 'Each setting made the cost of a model error more concrete.'
+  caption: 'Illustration of the settings behind my work. Roles overlap in time.'
+  milestones:
+    - dates: '2021–2023'
+      organisation: 'GDP Labs'
+      title: 'Build for real use'
+      description: 'Banking models taught me to connect model design with production reliability.'
+    - dates: '2022–2025'
+      organisation: 'Monash University'
+      title: 'Test across conditions'
+      description: 'Flood mapping brought changing sensors and regions into my research.'
+    - dates: '2024–present'
+      organisation: 'SEACrowd'
+      title: 'Question the benchmark'
+      description: 'Regional datasets exposed what mainstream evaluations can miss.'
+    - dates: '2025'
+      organisation: 'Artefact'
+      title: 'Make uncertainty useful'
+      description: 'Forecast ranges helped media teams discuss budget decisions.'
+  notes: >-
+    At Jakarta Smart City, I worked on municipal waste forecasting. Later, GDP
+    Labs gave me experience with banking models and the work required to maintain
+    them. At Monash, I designed a flood segmentation model and tested geospatial
+    pipelines across sensors and regions. Alongside this work, SEACrowd brought
+    the question of regional representation into evaluation. At Artefact, I
+    connected forecast uncertainty with decisions that media teams needed to
+    make. These roles overlap, so this is a set of connected lessons rather than
+    a sequence of separate jobs.
+
+research:
+  title: 'I calibrated uncertainty across whole navigation routes.'
+  name: 'ENCP'
+  status: 'First author · arXiv preprint · 2026'
+  problem: 'A wrong turn changes the evidence an agent encounters next.'
+  contribution: 'I used complete routes to set the threshold for asking for help.'
+  scope: 'Tests covered 4 navigation policies, 3 scoring methods, and 2 benchmarks.'
+  metric_label: 'Navigation success'
+  baseline: 71.2
+  assisted: 91.1
+  ask_rate: 32.3
+  baseline_label: 'Without help'
+  assisted_label: 'With simulated help'
+  ask_label: 'Of steps requested help'
+  result_context: 'DUET on R2R · Perfect simulated assistant'
+  limit: 'The route guarantee assumes calibration and test routes are exchangeable. Reordering them must leave their joint probabilities unchanged.'
+  experiment_limit: 'Assisted success is an experimental result. The guarantee does not certify the assisted trajectories.'
+  paper: 'https://arxiv.org/abs/2609.17499'
+  experiment: 'https://arxiv.org/html/2609.17499v1#S6.SS3'
+  project: '/encp-vln/'
+  notes: >-
+    ENCP is my first-author preprint on uncertainty across a whole navigation
+    route. The method calibrates the largest score on each route. This preserves
+    a route-level interpretation under exchangeability while allowing steps
+    within a route to depend on each other. The result on this slide comes from
+    a separate simulated help-seeking experiment. Without help, DUET succeeded
+    on 71.2% of routes. With perfect simulated help on 32.3% of steps, success
+    reached 91.1%. This shows a measured tradeoff between assistance and success.
+    It does not establish a guarantee for assisted trajectories or a result from
+    real human operators.
+
+industry:
+  title: 'I built forecasts with uncertainty ranges for APAC decisions.'
+  status: 'Artefact · Senior Data Scientist · 2025'
+  lead: 'As Jakarta’s first technical hire, I built the forecasting pipeline and its evaluation tools.'
+  scale: '6'
+  scale_label: 'APAC markets in the project'
+  target: '90%'
+  target_label: 'Interval coverage target'
+  target_note: 'The interval coverage figure is an evaluation target.'
+  outcome: 'Media teams received forecasts and uncertainty ranges for budget discussions.'
+  source: '/usecases/share-of-voice-forecasting/'
+  steps:
+    - title: 'Market signals'
+      description: 'Combine platform activity and market data.'
+    - title: 'Forecasts and ranges'
+      description: 'Build forecasts and evaluate their uncertainty on held-out data.'
+    - title: 'Planning decisions'
+      description: 'Give media teams an interpretable view for budget discussions.'
+  notes: >-
+    At Artefact, the task was to forecast share of voice, a brand's share of media
+    activity, across six APAC markets. I was the Jakarta office's first technical
+    hire. Therefore, my work included data pipelines, forecasting, evaluation,
+    and the interface media teams used. I combined XGBoost forecasts with
+    uncertainty ranges and checked them on held-out data. The evaluation
+    targeted 90% interval coverage. I describe that as a target because the
+    public case study does not report an achieved coverage rate. This work
+    connects my research interest with the practical work of making model output
+    useful to a decision-maker.
+
+fit:
+  title: 'I combine research, evaluation, and engineering ownership.'
+  growth_title: 'Where I want to grow next'
+  growth: 'I want to test these methods in a team’s live decision process.'
+  action: 'First, learn the team’s data and error costs. Then reproduce a baseline and test a bounded change.'
+  proofs:
+    - title: 'Research methods'
+      evidence: 'First-author ENCP preprint on uncertainty across complete navigation routes.'
+      contribution: 'Formulate a research question, develop a method, and state its limits.'
+      href: '/encp-vln/'
+      label: 'Read ENCP'
+    - title: 'Evaluation and collaboration'
+      evidence: 'SEA-VL contributor and data pipeline lead, ACL 2025.'
+      contribution: 'Build regional evaluation resources with community and research partners.'
+      href: 'https://aclanthology.org/2025.acl-long.916/'
+      label: 'Read SEA-VL'
+    - title: 'Engineering ownership'
+      evidence: 'First technical hire at Artefact Jakarta, with earlier banking ML work at GDP Labs.'
+      contribution: 'Connect data, experiments, evaluation, and the tools people use.'
+      href: '/cv/'
+      label: 'View the work record'
+  notes: >-
+    The fit I am looking for is a team that needs research and implementation
+    in the same conversation. ENCP supplies evidence of method development.
+    SEA-VL supplies evidence of evaluation work and collaboration across a
+    research community. My industry roles supply experience with the systems
+    around a model. My next step is to learn how these methods behave in a
+    team's actual decision process. I would begin with the existing data,
+    evaluation protocol, and error costs, then choose a small experiment whose
+    outcome would inform a real decision.
+
+onboarding:
+  title: 'I would start with the team’s decisions and baselines.'
+  lead: 'These are proposed priorities to discuss with the hiring team.'
+  periods:
+    - days: '30'
+      title: 'Understand the decision'
+      actions:
+        - 'Learn the data, stakeholders, and costs of errors.'
+        - 'Reproduce an existing baseline.'
+      output: 'An agreed problem and a reproducible baseline.'
+    - days: '60'
+      title: 'Run a bounded experiment'
+      actions:
+        - 'Compare one uncertainty or evaluation method with the baseline.'
+        - 'Measure gains, failures, and operating costs.'
+      output: 'Evidence that can change a technical decision.'
+    - days: '90'
+      title: 'Make a recommendation'
+      actions:
+        - 'Deliver an evaluated prototype with documented limits.'
+        - 'Recommend a pilot, revision, or next experiment.'
+      output: 'A concrete next step supported by the results.'
+  closing: 'What decision does your team need to make more reliable?'
+  notes: >-
+    I would adapt these priorities to the role and the team's current work.
+    During the first month, I would learn what decision matters and reproduce
+    a baseline. By the second month, I would aim to complete one bounded
+    comparison with clear failure analysis. By the third, I would deliver an
+    evaluated prototype and a recommendation. The useful outcome might be a
+    pilot, a revision, or a decision to investigate another method. I would
+    agree on that standard with the team rather than promise a production
+    improvement before understanding its setting.
+
+summary:
+  title: 'Research on decisions. Experience building the systems around them.'
+  direction: 'I study when an AI system should act, gather evidence, or ask for help as conditions change.'
+  connection_title: 'Beyond the experiment'
+  connection: 'I mentor emerging ML practitioners and help build open research resources for Southeast Asia.'
+  ask: 'I am looking for a team working on uncertainty, agent evaluation, or decisions in deployed AI systems.'
+
+sources:
+  - label: 'Career record'
+    href: '/cv/'
+  - label: 'Research direction'
+    href: '/research/'
+  - label: 'ENCP preprint'
+    href: 'https://arxiv.org/abs/2609.17499'
+  - label: 'Artefact case study'
+    href: '/usecases/share-of-voice-forecasting/'
+
+attribution:
+  label: 'Career walking deck approach inspired by Karen K. Ngo.'
+  href: 'https://kkarenism.com/how-to-build-a-career-walking-deck-that-impresses-hiring-managers/'

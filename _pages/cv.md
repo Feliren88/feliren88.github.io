@@ -11,7 +11,7 @@ hide_title: true
 <article class="cv-page">
   <header class="cv-hero">
     <div><h1>Vicky Feliren</h1><p>My research direction is sequential decision making under uncertainty. Each choice an agent makes changes what it encounters next. So I study when uncertainty estimates can support decisions across that sequence. My past work spans navigation, multilingual evaluation, and production systems.</p></div>
-    <aside><span>Vicky Feliren</span><a href="mailto:vickyfeliren@gmail.com">vickyfeliren@gmail.com</a><span>Jakarta, Indonesia</span><a href="/">Read the personal narrative →</a></aside>
+    <aside><span>Vicky Feliren</span><a href="mailto:vickyfeliren@gmail.com">vickyfeliren@gmail.com</a><span>Jakarta, Indonesia</span><a href="/career-deck/">Explore my career deck →</a><a href="/">Read the personal narrative →</a></aside>
   </header>
 
   <nav class="cv-nav" aria-label="CV sections"><a href="#publications">Publications</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#research-service">Teaching & service</a><a href="#skills">Skills</a><a href="#recognition">Recognition</a></nav>

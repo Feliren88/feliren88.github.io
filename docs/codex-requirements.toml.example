@@ -1,0 +1,7 @@
+# Install as /etc/codex/requirements.toml for supported local Codex clients.
+# Merge these entries into any existing deny_read array.
+[permissions.filesystem]
+deny_read = [
+  "/Users/feliren/Desktop/**/.env",
+  "/Users/feliren/Desktop/**/.env.*",
+]

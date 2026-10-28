@@ -4,6 +4,17 @@ Read [CLAUDE.md](CLAUDE.md) before changing repository files.
 Then read the relevant subsystem guide from its documentation table.
 Preserve unrelated user changes and follow the latest task instructions.
 
+## Private credentials
+
+Never read, source, print, copy, upload, or load `.env` or `.env.*` files.
+Moreover, do not run tools that expose their contents indirectly.
+Use clearly fake values when preparing examples or checking integrations.
+Then ask the user to enter private values in their own editor or secret manager.
+Keep these files excluded from Git and Jekyll output.
+However, Git exclusions and these instructions do not enforce access restrictions.
+Therefore, retain the managed filesystem deny rules described in `docs/analytics.md`.
+The Google Analytics measurement ID is public and belongs in `_config.yml`.
+
 ## Prose rules
 
 - Start every prose sentence with an uppercase letter.

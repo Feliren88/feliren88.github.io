@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Third-party notices
-description: Licences for the model data used by the interview explainers.
+description: Licences for model data and browser libraries used on this website.
 permalink: /third-party-notices/
 robots: noindex, nofollow
 sitemap: false
@@ -21,6 +21,10 @@ files are built by `scripts/build_explainer_data.py`.
 The paper titles in `assets/data/acl-map.json` come from the
 [ACL Anthology](https://aclanthology.org/), whose materials are published under
 the Creative Commons Attribution 4.0 International licence.
+
+The career presentation uses Reveal.js 5.2.0 and its speaker-notes plugin under the MIT licence.
+Their local copies live in `assets/vendor/reveal/`, with the complete licence in `LICENSE.txt`.
+These files were extracted from the repository's existing browser presentation.
 
 Layouts that follow GAN Lab (Apache 2.0), Interactive Classification (MIT),
 Algorithm Visualizer (MIT) and the other projects credited on each page were

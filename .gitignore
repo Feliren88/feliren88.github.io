@@ -9,6 +9,11 @@ _site/
 # OS / editor cruft
 .DS_Store
 
+# Private credentials stay local and outside the published site.
+.env
+.env.*
+!.env.example
+
 # Private research notes — never published, never committed
 notes/
 

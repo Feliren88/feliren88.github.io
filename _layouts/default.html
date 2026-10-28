@@ -18,10 +18,13 @@ rest of the site's content: identity.yml, navigation.yml, media.yml, events.yml.
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
+    {% assign ga_measurement_id = site.google_analytics | default: '' | strip %}
+    {% if ga_measurement_id == '' %}
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W4R769D6"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
+    {% endif %}
 
     {%- include site-header.html -%}
 

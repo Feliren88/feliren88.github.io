@@ -1,0 +1,19 @@
+---
+layout: career_deck
+title: Vicky Feliren | One-page introduction
+description: "A one-page introduction to Vicky Feliren's research on decisions under uncertainty and his production ML experience."
+permalink: /career-deck/one-page/
+summary: true
+extra_css:
+  - /css/career-deck.css
+extra_js:
+  - /js/components/career-deck.js
+---
+{% assign deck = site.data.career_deck %}
+<main id="main-content" class="career-one-page">
+  <header class="one-page-header"><div><h1>{{ site.data.identity.name }}</h1><p>{{ site.data.identity.job_title }} · {{ deck.intro.location }}</p></div><img src="{{ '/assets/img/profile.webp' | relative_url }}" alt="Vicky Feliren" width="880" height="880"></header>
+  <div class="one-page-intro"><h2>{{ deck.summary.title }}</h2><p>{{ deck.summary.direction }}</p></div>
+  <div class="one-page-body"><section aria-labelledby="one-page-evidence"><h2 id="one-page-evidence">What I bring</h2><div class="one-page-proofs">{% for proof in deck.fit.proofs %}<article data-summary-proof><h3>{{ proof.title }}</h3><p>{{ proof.evidence }}</p><a href="{{ proof.href | relative_url }}">{{ proof.label }} <span aria-hidden="true">↗</span></a></article>{% endfor %}</div></section><aside class="one-page-personal"><section><h2>{{ deck.summary.connection_title }}</h2><p>{{ deck.summary.connection }}</p></section><section><h2>Where I want to contribute</h2><p>{{ deck.summary.ask }}</p></section><section><h2>What I would do first</h2><p>{{ deck.fit.action }}</p></section></aside></div>
+  <footer class="one-page-contact"><div><a href="mailto:{{ site.data.identity.email }}">{{ site.data.identity.email }}</a><a href="{{ '/career-deck/' | relative_url }}">View the deck <span aria-hidden="true">↗</span></a></div><div><a href="https://www.linkedin.com/in/feliren/">LinkedIn</a><a href="{{ '/research/' | relative_url }}">Research</a><a href="{{ '/cv/' | relative_url }}">CV</a></div></footer>
+  <p class="one-page-address">{{ site.url }}/career-deck/</p>
+</main>
