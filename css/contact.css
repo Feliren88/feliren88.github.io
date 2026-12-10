@@ -71,7 +71,104 @@
 }
 .ct-fit-row:last-child { border-bottom: 0; padding-bottom: 0; }
 .ct-fit-name h3 { margin: 0; font-size: var(--fs-title); line-height: 1.45; }
-.ct-fit-name span { display: block; margin-top: .4rem; color: var(--muted); font-size: var(--fs-sm); }
+.ct-fit-name span { display: block; margin-top: .35rem; color: var(--muted); font-size: var(--fs-sm); }
+.ct-pathway-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  margin-top: 0.75rem;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--border-ui);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: border-color 0.18s, color 0.18s;
+}
+.ct-pathway-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ── Structured Opportunity Enquiry Composer ─────────────────────── */
+.ct-composer {
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--ct-rule);
+  scroll-margin-top: 5.5rem;
+}
+.ct-form {
+  padding: clamp(1.25rem, 3vw, 1.85rem);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+.ct-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem 1.4rem;
+}
+.ct-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.ct-field[hidden] { display: none !important; }
+.ct-field--full { grid-column: 1 / -1; }
+.ct-field label {
+  font-size: 0.85rem;
+  font-weight: 650;
+  color: var(--text);
+}
+.ct-req, .ct-opt {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.ct-field input,
+.ct-field select,
+.ct-field textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.62rem 0.8rem;
+  border: 1px solid var(--border-ui);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--text);
+  font: 500 0.94rem/1.5 "Manrope", sans-serif;
+}
+.ct-field select { cursor: pointer; }
+.ct-field textarea { min-height: 112px; resize: vertical; }
+.ct-field input::placeholder,
+.ct-field textarea::placeholder { color: var(--muted); opacity: 0.8; }
+.ct-field input[aria-invalid="true"],
+.ct-field textarea[aria-invalid="true"] {
+  border-width: 2px;
+  border-color: var(--cta);
+}
+.ct-form-error {
+  margin: 1rem 0 0;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border-ui);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.ct-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-top: 1.25rem;
+}
+.ct-direct-fallback {
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+.ct-direct-fallback:hover { color: var(--text); }
 .ct-fit-row > p, .ct-include p { margin: 0; color: var(--muted); font-size: var(--fs-base); line-height: 1.75; }
 .ct-include small { display: block; margin-bottom: .4rem; color: var(--text); font-size: var(--fs-sm); font-weight: 650; }
 .ct-include .ct-next { margin-top: 1rem; }
@@ -105,6 +202,7 @@
   .ct-fit-row { grid-template-columns: 1fr; gap: 1rem; }
   .ct-include { grid-column: 1; }
   .ct-directory { grid-template-columns: 1fr; }
+  .ct-form-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   .ct-button, .ct-copy { transition: none; }

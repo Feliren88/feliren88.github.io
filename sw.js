@@ -7,6 +7,9 @@ layout: null
 const CACHE = 'feliren88-{{ site.time | date: "%s" }}';
 const PRECACHE = [
   '/',
+  '/solutions/',
+  '/usecases/',
+  '/experience/',
   '/research/',
   '/writings/',
   '/contact/',

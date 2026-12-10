@@ -160,7 +160,10 @@
 
 /* Current Research layout. The alternate selector supports cached explorer pages. */
 /* Selected Research work, open questions and their connections. */
-.research-modern:is(.research-current, :has([data-research-connections])) .research-hero { grid-template-columns: 1fr; gap: 0; }
+.research-modern:is(.research-current, :has([data-research-connections])) .research-hero { grid-template-columns: minmax(0, 1.4fr) minmax(260px, 0.6fr); gap: clamp(2rem, 6vw, 5rem); }
+@media (max-width: 800px) {
+  .research-modern:is(.research-current, :has([data-research-connections])) .research-hero { grid-template-columns: 1fr; gap: var(--gap-3); }
+}
 .research-modern:is(.research-current, :has([data-research-connections])) .research-hero h1 { max-width: 24ch; }
 .research-modern:is(.research-current, :has([data-research-connections])) .research-feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; border: 1px solid var(--line); background: var(--line); }
 .research-modern:is(.research-current, :has([data-research-connections])) .research-feature {

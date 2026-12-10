@@ -1,19 +1,22 @@
 # Vicky Feliren
 
-> Applied scientist whose research direction is sequential decision making under uncertainty
+> AI Engineer, Applied Scientist & Consultant — turning complex AI into reliable systems that support better decisions and deliver measurable results
 
-Vicky Feliren's research direction is sequential decision making under uncertainty. Each choice an agent makes changes what it encounters next. He studies when uncertainty estimates support acting, deferring, or gathering evidence across that sequence and under changing conditions. His work includes a first-author preprint on whole-route navigation coverage, Southeast Asian language and vision benchmarks, and first-author flood mapping research. He earned a Bachelor of Computer Science at Monash University. His Master of Data Science at Monash University is awaiting conferral; his final GPA is 4.0/4.0 and weighted average mark is 84.769. He is open to research collaboration, speaking, and applied scientist roles.
+Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jakarta, Indonesia, with 5+ years of experience across production machine learning, enterprise AI consulting, computer vision, forecasting, and applied research. At GDP Labs (GLAIR.ai), he built and maintained production banking ML systems supporting 1M+ daily biometric verification requests at 99.99% uptime, OJK-auditable alternative credit scoring, and real-time payment fraud detection. As the first technical hire in Artefact's Jakarta office, he built forecasting, calibrated uncertainty, and RAG evaluation pipelines across 6 APAC markets for Fortune 500 clients. His scientific research investigates sequential decision making under uncertainty, conformal prediction, multilingual multimodal evaluation, and satellite Earth observation, with publications in ACL, IEEE Geoscience and Remote Sensing Letters, and Remote Sensing of Environment, plus issued patent IDS000010594. He earned a Bachelor of Computer Science and a Master of Data Science at Monash University (GPA 4.0/4.0, weighted average mark 84.769). He collaborates internationally across senior AI/ML roles, consulting engagements, technical partnerships, applied research, and speaking.
 
 ## Pages
 
-- [Home](https://vickyfeliren.com/): Hero, research identity and entry point
-- [Home / About](https://vickyfeliren.com/): Bio, research agenda, expertise, work history, awards, writing, and contact
-- [Research](https://vickyfeliren.com/research/): Sequential decision making under uncertainty, open questions, and the past work behind them. Publication archive with navigation, language benchmarks, Earth observation, and policy studies.
-- [Use Cases](https://vickyfeliren.com/usecases/): Applied ML project write-ups with full SCR (Situation–Complication–Resolution) narratives across multimodal AI, multilingual and cultural NLP, earth observation, production fintech, and hackathon projects
-- [Writings](https://vickyfeliren.com/writings/): Research notes (short paper distillations with own take), press features, and Medium essays on AI, philosophy, and life. Defaults to the Research filter.
-- [Work With Me](https://vickyfeliren.com/contact/): Research collaboration on sequential decision making under uncertainty, applied scientist roles, speaking, and mentorship
-- [Career walking deck](https://vickyfeliren.com/career-deck/): A six-slide introduction connecting production ML experience with research on decisions under uncertainty. Includes a reading view, research evidence, role fit, and proposed onboarding priorities.
-- [One-page introduction](https://vickyfeliren.com/career-deck/one-page/): A short introduction for hiring managers and coffee chats, with selected evidence, interests, and contact links.
+- [Home](https://vickyfeliren.com/): Core value proposition, verified evidence of impact, capabilities, selected business and engineering impact, professional experience, research advantage, insights, and opportunity pathways
+- [Solutions](https://vickyfeliren.com/solutions/): Six evidence-backed professional offerings covering AI reliability and evaluation, production ML engineering, forecasting and decision intelligence, computer vision and multimodal AI, applied research prototyping, and technical enablement
+- [Selected Work](https://vickyfeliren.com/usecases/): 22 structured case studies leading with production financial ML and Fortune 500 APAC consulting, filterable across financial services, enterprise AI, production ML, decision intelligence, computer vision, geospatial intelligence, AI reliability, and research
+- [Experience](https://vickyfeliren.com/experience/): Industry-first professional narrative detailing context, ownership, constraints, and outcomes across Artefact, GDP Labs, SEACrowd, Monash University, and Jakarta Smart City, plus education, patent, speaking, press, teaching, and awards
+- [Research](https://vickyfeliren.com/research/): Sequential decision making under uncertainty, interactive research landscape, selected scientific contributions, full publication archive, and research/doctoral collaboration pathways
+- [Insights](https://vickyfeliren.com/writings/): Featured interactive essay on calibrated stopping rules, press commentary in The Business Times and Tech in Asia, published AI engineering and research articles, paper reading notes, upcoming editorial roadmap, and interactive field guides
+- [Work With Me](https://vickyfeliren.com/contact/): Six dedicated engagement pathways (roles, consulting, startups/ventures, research, speaking/training, mentorship) with a browser-local structured enquiry composer and direct contact channels
+- [Curriculum Vitae](https://vickyfeliren.com/cv/): Comprehensive record with switchable and print-ready Industry Résumé (`?view=industry`) and Academic CV (`?view=academic`) pathways
+- [Career walking deck](https://vickyfeliren.com/career-deck/): Six-slide interactive presentation connecting production ML delivery with applied research on decisions under uncertainty
+- [One-page introduction](https://vickyfeliren.com/career-deck/one-page/): Concise executive introduction with selected evidence, focus areas, and contact links
+- [ML & Systems Reference](https://vickyfeliren.com/interview/): 31-topic interactive curriculum and visual explainers spanning machine learning, statistics, transformers, uncertainty estimation, and systems engineering
 
 ## Use Cases (individual pages)
 
@@ -92,7 +95,7 @@ Vicky Feliren's research direction is sequential decision making under uncertain
 
 ## Education
 
-- Monash University, Master of Data Science (awaiting conferral). Final GPA 4.0/4.0 and weighted average mark 84.769. The thesis studies conformal prediction for vision-language navigation.
+- Monash University, Master of Data Science (2026). GPA 4.0/4.0 and weighted average mark 84.769. The thesis studies conformal prediction for vision-language navigation.
 - BlueDot Impact, Technical AI Safety (Jun 2026): Cohort intensive covering alignment, interpretability, red-teaming, AI control.
 - Monash University, Bachelor of Computer Science (Dec 2019).
 - Nanyang Technological University, Computer Science Exchange Programme, Singapore (Jun–Dec 2018).

@@ -49,7 +49,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 {% endif %}
 
-{% seo %}
+{% if page.seo_title %}<title>{{ page.seo_title | escape }}</title>
+{% seo title=false %}{% else %}{% seo %}{% endif %}
 
 {%- comment -%}
 jekyll-seo-tag ignores a `robots:` front matter key, so emit it here. An absent

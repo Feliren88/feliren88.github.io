@@ -129,3 +129,48 @@ projectCards.forEach((card) => {
     if (button) button.click();
   });
 });
+
+/* --- Privacy-conscious opportunity signal measurement ---
+   Sends non-identifying interaction signals when GA4 is loaded in production.
+   Never records form text, personal identifiers, or message contents. */
+function trackSignal(eventName, params) {
+  if (typeof window.gtag !== "function") return;
+  try {
+    window.gtag("event", eventName, params || {});
+  } catch (e) {}
+}
+
+window.vfTrackSignal = trackSignal;
+
+document.addEventListener("click", (event) => {
+  const link = event.target.closest("a, button");
+  if (!link) return;
+
+  const explicitTrack = link.getAttribute("data-track");
+  if (explicitTrack) {
+    trackSignal("opportunity_cta_click", {
+      cta_id: explicitTrack,
+      page_path: window.location.pathname
+    });
+  }
+
+  const href = link.getAttribute("href") || "";
+  if (!href) return;
+
+  if (href.startsWith("mailto:")) {
+    trackSignal("email_contact_click", { page_path: window.location.pathname });
+  } else if (href.includes("linkedin.com/in/feliren")) {
+    trackSignal("linkedin_outbound_click", { page_path: window.location.pathname });
+  } else if (href === "/contact/" || href.startsWith("/contact/?")) {
+    trackSignal("work_with_me_click", { page_path: window.location.pathname });
+  } else if (href === "/solutions/" || href.startsWith("/solutions/#")) {
+    trackSignal("solutions_engagement", { page_path: window.location.pathname });
+  } else if (href === "/cv/" || href.startsWith("/cv/?") || href.startsWith("/cv/#")) {
+    trackSignal("cv_view_click", { page_path: window.location.pathname });
+  } else if (href.startsWith("/usecases/") && href !== "/usecases/") {
+    trackSignal("case_study_open", {
+      case_path: href.split("?")[0].split("#")[0],
+      page_path: window.location.pathname
+    });
+  }
+});

@@ -1,8 +1,8 @@
 # Vicky Feliren — Personal Website
 
-The personal site of Vicky Feliren, an applied scientist whose research direction is sequential decision making under uncertainty.
+The professional platform of Vicky Feliren, an AI engineer, applied scientist, and consultant based in Jakarta, Indonesia, collaborating internationally.
 
-Vicky studies when an agent should act, defer, or gather more evidence. Each choice changes what the agent encounters next. Therefore, his agenda asks when uncertainty estimates support decisions across a sequence and under changing conditions. His past work in navigation, multilingual evaluation, and production systems supplies the starting points.
+Vicky turns complex AI into reliable systems that support better decisions and deliver measurable real-world value. His work spans production machine learning, enterprise AI consulting, forecasting and decision intelligence, computer vision, and applied research on sequential decision making under uncertainty.
 
 The site is a static Jekyll build. It deploys to GitHub Pages at [vickyfeliren.com](https://vickyfeliren.com).
 
@@ -64,14 +64,14 @@ Each page is driven by one data file.
 
 | Page | Data file |
 |---|---|
-| Homepage and About | `_pages/about.md`, `_data/about.yml`, `_data/now.yml` |
-| Research | `_data/publications.yml` |
-| Use Cases | `_data/usecases.yml` |
-| Writings | `_data/notes.yml`, `_data/features.yml`, `_data/thoughts.yml` |
-| Work With Me | `_data/contact.yml` |
-| Awards | `_data/awards.yml` |
-| Skills, technical and not (shown on `/cv`) | `_data/skills.yml` |
-| Experience | `_data/experience.yml` |
+| Homepage (`/`) | `_pages/about.md`, `_data/about.yml` |
+| Solutions (`/solutions/`) | `_pages/solutions.md`, `_data/solutions.yml` |
+| Selected Work (`/usecases/`) | `_pages/usecases.md`, `_data/usecases.yml` |
+| Experience (`/experience/`) | `_pages/experience.md`, `_data/experience.yml`, `_data/awards.yml`, `_data/media.yml` |
+| Research (`/research/`) | `_pages/publications.md`, `_data/publications.yml`, `_data/research_landscape.yml` |
+| Insights (`/writings/`) | `_pages/thoughts.md`, `_data/notes.yml`, `_data/features.yml`, `_data/thoughts.yml` |
+| Work With Me (`/contact/`) | `_pages/contact.md`, `_data/contact.yml` |
+| Curriculum Vitae (`/cv/`, Industry & Academic views) | `_pages/cv.md`, `_data/experience.yml`, `_data/publications.yml`, `_data/skills.yml`, `_data/awards.yml` |
 | Project timeline | `_data/timeline.yml` |
 | Navigation, header and footer | `_data/navigation.yml` |
 | Author identity, used by the Person schema | `_data/identity.yml` |

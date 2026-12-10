@@ -50,5 +50,8 @@ styling the footer as well.
   {%- assign nav_active = site.data.navigation.primary.first.href -%}
 {%- endif -%}
 {%- for item in site.data.navigation.primary -%}
-{% if item.href == nav_active %}<a href="{{ item.href }}" class="is-active">{{ item.label }}</a>{% else %}<a href="{{ item.href }}">{{ item.label }}</a>{% endif %}
+{%- assign classes = '' -%}
+{%- if item.href == nav_active -%}{%- assign classes = 'is-active' -%}{%- endif -%}
+{%- if item.cta -%}{%- if classes != '' -%}{%- assign classes = classes | append: ' nav-cta' -%}{%- else -%}{%- assign classes = 'nav-cta' -%}{%- endif -%}{%- endif -%}
+<a href="{{ item.href }}"{% if classes != '' %} class="{{ classes }}"{% endif %}{% if item.cta %} data-track="work_with_me_nav"{% endif %}>{{ item.label }}</a>
 {% endfor -%}

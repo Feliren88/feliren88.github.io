@@ -1,68 +1,219 @@
 ---
 layout: page
-title: Vicky Feliren | Curriculum Vitae
-subtitle: Applied Scientist · Sequential decision making under uncertainty
-description: "Vicky Feliren's CV covers the research and production work behind his direction in sequential decision making under uncertainty. It also includes education, teaching, patents, and recognition."
+title: "Curriculum Vitae"
+subtitle: "Industry Résumé & Academic CV"
+description: "Vicky Feliren's Curriculum Vitae with dedicated Industry Résumé and Academic CV views covering production machine learning, enterprise consulting, peer-reviewed publications, issued patent, education, and awards."
 permalink: /cv/
 extra_css: /css/about.css
 hide_title: true
 ---
 
-<article class="cv-page">
+<article class="cv-page" id="cv-root" data-cv-view="industry">
   <header class="cv-hero">
-    <div><h1>Vicky Feliren</h1><p>My research direction is sequential decision making under uncertainty. Each choice an agent makes changes what it encounters next. So I study when uncertainty estimates can support decisions across that sequence. My past work spans navigation, multilingual evaluation, and production systems.</p></div>
-    <aside><span>Vicky Feliren</span><a href="mailto:vickyfeliren@gmail.com">vickyfeliren@gmail.com</a><span>Jakarta, Indonesia</span><a href="/career-deck/">Explore my career deck →</a><a href="/">Read the personal narrative →</a></aside>
+    <div>
+      <h1>Vicky Feliren</h1>
+      <p class="cv-role-sub">AI Engineer · Applied Scientist · Consultant</p>
+      <p data-cv-summary="industry">AI engineer, applied scientist, and consultant with 5+ years of experience building and operating production machine learning systems across banking, Fortune 500 APAC consulting, civic logistics, and satellite intelligence. Combines end-to-end engineering ownership with calibrated uncertainty methods and peer-reviewed research.</p>
+      <p data-cv-summary="academic" hidden>Applied scientist and AI researcher investigating sequential decision making under uncertainty, conformal prediction, multilingual vision-language reliability, and multimodal remote sensing. Published across ACL, IEEE Geoscience and Remote Sensing Letters, and Remote Sensing of Environment, alongside 5+ years of production ML engineering and issued patent IDS000010594.</p>
+
+      <div class="cv-pathway-bar" role="group" aria-label="Select CV pathway">
+        <button type="button" class="filter-pill is-active" data-cv-mode="industry" aria-pressed="true">Industry Résumé</button>
+        <button type="button" class="filter-pill" data-cv-mode="academic" aria-pressed="false">Academic CV</button>
+        <button type="button" class="cv-print-btn" id="cv-print-btn">Print / Save PDF</button>
+      </div>
+    </div>
+    <aside aria-label="Contact and profile links">
+      <span>Vicky Feliren</span>
+      <a href="mailto:vickyfeliren@gmail.com">vickyfeliren@gmail.com</a>
+      <span>Jakarta, Indonesia · International</span>
+      <a href="https://www.linkedin.com/in/feliren/" target="_blank" rel="noreferrer">LinkedIn · /in/feliren ↗</a>
+      <a href="https://scholar.google.com/citations?user=R2LVQ7AAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar ↗</a>
+      <a href="/career-deck/">Open 6-slide career deck →</a>
+      <a href="/career-deck/one-page/">One-page executive summary →</a>
+    </aside>
   </header>
 
-  <nav class="cv-nav" aria-label="CV sections"><a href="#publications">Publications</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#research-service">Teaching & service</a><a href="#skills">Skills</a><a href="#recognition">Recognition</a></nav>
+  <nav class="cv-nav" aria-label="CV sections">
+    <a href="#experience">Experience</a>
+    <a href="#selected-systems" data-cv-only="industry">Delivered Systems</a>
+    <a href="#publications">Publications</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#research-service">Patent, Teaching &amp; Talks</a>
+    <a href="#recognition">Recognition</a>
+  </nav>
 
-  <section class="cv-section" id="publications"><header><span>01</span><h2>Selected publications</h2></header><div class="cv-list cv-list--compact">
-    {% assign cv_publications = 'encp-vln,sea-vl,commonlid,flood-procanet' | split: ',' %}
-    {% for pub_key in cv_publications %}{% assign pub = site.data.publications | where: 'key', pub_key | first %}{% if pub %}<article><time>{{ pub.year }}</time><div><h3><a href="{{ pub.url }}" target="_blank" rel="noreferrer">{{ pub.title }}</a></h3><p class="cv-location">{{ pub.tag }} · {{ pub.venue }}</p><p>{{ pub.description }}</p></div></article>{% endif %}{% endfor %}
-    <a class="about-inline-cta" href="/research/">View the full publication record <span aria-hidden="true">→</span></a>
-  </div></section>
+  <div class="cv-sections-flow" id="cv-sections-flow">
+    <!-- Professional & Research Experience (First in Industry view) -->
+    <section class="cv-section" id="experience" data-order-industry="1" data-order-academic="3">
+      <header><h2>Professional &amp; research experience</h2></header>
+      <div class="cv-list">
+        {% for item in site.data.experience.work_experience %}
+        <article>
+          <time>{{ item.dates }}</time>
+          <div>
+            <h3>{{ item.title }}</h3>
+            <p class="cv-location">{{ item.location }}</p>
+            <p>{{ item.description }}</p>
+            {% if item.outcomes %}
+            <ul class="cv-outcome-bullets">
+              {% for out in item.outcomes %}<li>{{ out }}</li>{% endfor %}
+            </ul>
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
 
-  <section class="cv-section" id="education"><header><span>02</span><h2>Education</h2></header><div class="cv-list cv-list--compact">
-    {% for item in site.data.experience.education %}<article><time>{{ item.dates }}</time><div><h3>{{ item.title }}</h3><p class="cv-location">{{ item.location }}</p>{% if item.description %}<p>{{ item.description }}</p>{% endif %}</div></article>{% endfor %}
-  </div></section>
+    <!-- Selected Delivered Systems (Highlighted in Industry view) -->
+    <section class="cv-section" id="selected-systems" data-cv-only="industry" data-order-industry="2" data-order-academic="7">
+      <header><h2>Selected delivered systems</h2></header>
+      <div class="cv-list cv-list--compact">
+        {% for sys in site.data.about.selected_work %}
+        <article>
+          <time>{{ sys.domain | split: ' · ' | first }}</time>
+          <div>
+            <h3><a href="{{ sys.href }}">{{ sys.headline }} →</a></h3>
+            <p class="cv-location">{{ sys.metrics | join: ' · ' }}</p>
+            <p>{{ sys.summary }} {{ sys.contribution }}</p>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
 
-  <section class="cv-section" id="experience"><header><span>03</span><h2>Research and professional experience</h2></header><div class="cv-list">
-    {% for item in site.data.experience.work_experience %}<article><time>{{ item.dates }}</time><div><h3>{{ item.title }}</h3><p class="cv-location">{{ item.location }}</p>{% if item.description %}<p>{{ item.description }}</p>{% endif %}</div></article>{% endfor %}
-  </div></section>
+    <!-- Publications (First in Academic view, concise or full) -->
+    <section class="cv-section" id="publications" data-order-industry="6" data-order-academic="1">
+      <header><h2>Publications &amp; preprints</h2></header>
+      <div class="cv-list cv-list--compact">
+        {% for pub in site.data.publications %}
+        <article>
+          <time>{{ pub.year }}</time>
+          <div>
+            <h3><a href="{{ pub.url }}" target="_blank" rel="noreferrer">{{ pub.title }} ↗</a></h3>
+            <p class="cv-location">{{ pub.tag }} · {{ pub.venue }}</p>
+            <p>{{ pub.description }}</p>
+          </div>
+        </article>
+        {% endfor %}
+        <a class="about-inline-cta" href="/research/">Explore interactive research map &amp; abstracts <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
 
-  <section class="cv-section" id="research-service"><header><span>04</span><h2>Teaching, speaking and service</h2></header><div class="cv-columns">
-    <div><p class="column-title">PATENT</p>{% for item in site.data.experience.patents %}<article class="cv-mini"><time>{{ item.dates }}</time><h3>{{ item.title }}</h3><p>{{ item.location }}</p>{% if item.description %}<p>{{ item.description }}</p>{% endif %}</article>{% endfor %}</div>
-    <div><p class="column-title">TEACHING</p>{% for item in site.data.experience.teaching %}<article class="cv-mini"><time>{{ item.dates }}</time><h3>{{ item.title }}</h3><p>{{ item.location }}</p>{% if item.description %}<p>{{ item.description }}</p>{% endif %}</article>{% endfor %}</div>
-    <div><p class="column-title">SPEAKING</p>{% for item in site.data.experience.talks %}<article class="cv-mini"><time>{{ item.dates }}</time><h3>{% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noreferrer">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3><p>{{ item.location }}</p></article>{% endfor %}</div>
-  </div></section>
+    <!-- Technical & Leadership Skills -->
+    <section class="cv-section" id="skills" data-order-industry="3" data-order-academic="6">
+      <header><h2>Technical &amp; leadership skills</h2></header>
+      <div>
+        <div class="filter-bar cv-no-print" role="group" aria-label="Filter skills by group">
+          <button type="button" class="filter-pill is-active" data-filter="all">All</button>
+          {% for group in site.data.skills %}<button type="button" class="filter-pill" data-filter="{{ group.id }}">{{ group.group }}</button>{% endfor %}
+        </div>
+        <dl class="cv-skills">
+          {% for group in site.data.skills %}<div class="cv-skill-group" data-kind="{{ group.id }}"><dt>{{ group.group }}</dt><dd>{{ group.items }}</dd></div>{% endfor %}
+        </dl>
+      </div>
+    </section>
 
-  <section class="cv-section" id="skills"><header><span>05</span><h2>Technical skills</h2></header><div>
-    <div class="filter-bar" role="group" aria-label="Filter skills by group">
-      <button type="button" class="filter-pill is-active" data-filter="all">All</button>
-      {% for group in site.data.skills %}<button type="button" class="filter-pill" data-filter="{{ group.id }}">{{ group.group }}</button>{% endfor %}
-    </div>
-    <dl class="cv-skills">
-      {% for group in site.data.skills %}<div class="cv-skill-group" data-kind="{{ group.id }}"><dt>{{ group.group }}</dt><dd>{{ group.items }}</dd></div>{% endfor %}
-    </dl>
-  </div></section>
+    <!-- Education -->
+    <section class="cv-section" id="education" data-order-industry="4" data-order-academic="2">
+      <header><h2>Education</h2></header>
+      <div class="cv-list cv-list--compact">
+        {% for item in site.data.experience.education %}
+        <article>
+          <time>{{ item.dates }}</time>
+          <div>
+            <h3>{{ item.title }}</h3>
+            <p class="cv-location">{{ item.location }}</p>
+            {% if item.description %}<p>{{ item.description }}</p>{% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
 
-  <section class="cv-section" id="recognition"><header><span>06</span><h2>Recognition</h2></header><div class="cv-recognition-body"><div class="cv-awards">
-    {% for key in site.data.awards %}{% assign award = key[1] %}{% if award.category %}<article><span>{{ award.year }}</span><div><h3>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noreferrer">{{ award.title }}</a>{% else %}{{ award.title }}{% endif %}</h3><small>{{ award.category }}</small></div></article>{% endif %}{% endfor %}
-  </div><div class="cv-service"><p class="column-title">PROFESSIONAL SERVICE</p>{% for item in site.data.awards.service %}<article><h3>{{ item.role }}</h3><p>{{ item.description }}</p></article>{% endfor %}</div></div></section>
+    <!-- Patent, Teaching & Speaking -->
+    <section class="cv-section" id="research-service" data-order-industry="5" data-order-academic="4">
+      <header><h2>Patent, teaching &amp; speaking</h2></header>
+      <div class="cv-columns">
+        <div>
+          <p class="column-title">ISSUED PATENT</p>
+          {% for item in site.data.experience.patents %}
+          <article class="cv-mini">
+            <time>{{ item.dates }}</time>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.location }}</p>
+            {% if item.description %}<p>{{ item.description }}</p>{% endif %}
+          </article>
+          {% endfor %}
+        </div>
+        <div>
+          <p class="column-title">TEACHING &amp; ADVISING</p>
+          {% for item in site.data.experience.teaching %}
+          <article class="cv-mini">
+            <time>{{ item.dates }}</time>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.location }}</p>
+            {% if item.description %}<p>{{ item.description }}</p>{% endif %}
+          </article>
+          {% endfor %}
+        </div>
+        <div>
+          <p class="column-title">INVITED TALKS</p>
+          {% for item in site.data.experience.talks %}
+          <article class="cv-mini">
+            <time>{{ item.dates }}</time>
+            <h3>{% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noreferrer">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
+            <p>{{ item.location }}</p>
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
 
-  <footer class="cv-footer"><p>Read the research question behind this work.</p><a class="btn btn-primary" href="/">About</a><a class="btn btn-secondary" href="/contact/">Contact me</a></footer>
+    <!-- Recognition & Peer Review Service -->
+    <section class="cv-section" id="recognition" data-order-industry="7" data-order-academic="5">
+      <header><h2>Awards &amp; scholarly service</h2></header>
+      <div class="cv-recognition-body">
+        <div class="cv-awards">
+          {% for key in site.data.awards %}
+          {% assign award = key[1] %}
+          {% if award.category %}
+          <article>
+            <span>{{ award.year }}</span>
+            <div>
+              <h3>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noreferrer">{{ award.title }}</a>{% else %}{{ award.title }}{% endif %}</h3>
+              <small>{{ award.category }}</small>
+            </div>
+          </article>
+          {% endif %}
+          {% endfor %}
+        </div>
+        <div class="cv-service">
+          <p class="column-title">PEER REVIEW &amp; PROFESSIONAL SERVICE</p>
+          {% for item in site.data.awards.service %}
+          <article>
+            <h3>{{ item.role }}</h3>
+            <p>{{ item.description }}</p>
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="cv-footer cv-no-print">
+    <p>Interested in working together on an engineering role, consulting engagement, or research collaboration?</p>
+    <a class="btn btn-primary" href="/contact/">Discuss an opportunity</a>
+    <a class="btn btn-secondary" href="/usecases/">Explore selected work</a>
+  </footer>
 </article>
 
 <script>
-/*
-  The group label doubles as the filter. main.js already listens for .filter-pill
-  clicks, but it only ever toggles .project-card elements and this page has none,
-  so the visibility half is done here. Both set is-active, which agree.
-*/
 (function () {
+  /* 1. Skills filter */
   var pills = Array.prototype.slice.call(document.querySelectorAll('#skills .filter-pill'));
   var groups = Array.prototype.slice.call(document.querySelectorAll('#skills .cv-skill-group'));
-  if (!pills.length || !groups.length) return;
   pills.forEach(function (pill) {
     pill.addEventListener('click', function () {
       var want = pill.getAttribute('data-filter') || 'all';
@@ -72,5 +223,71 @@ hide_title: true
       });
     });
   });
+
+  /* 2. Industry Résumé vs Academic CV pathway switcher */
+  var root = document.getElementById('cv-root');
+  var flow = document.getElementById('cv-sections-flow');
+  var modeBtns = Array.prototype.slice.call(document.querySelectorAll('[data-cv-mode]'));
+  var summaries = Array.prototype.slice.call(document.querySelectorAll('[data-cv-summary]'));
+  var industryOnly = Array.prototype.slice.call(document.querySelectorAll('[data-cv-only="industry"]'));
+
+  function setMode(mode, pushUrl) {
+    var clean = mode === 'academic' ? 'academic' : 'industry';
+    if (root) root.setAttribute('data-cv-view', clean);
+    modeBtns.forEach(function (btn) {
+      var on = btn.getAttribute('data-cv-mode') === clean;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', String(on));
+    });
+    summaries.forEach(function (p) {
+      p.hidden = p.getAttribute('data-cv-summary') !== clean;
+    });
+    industryOnly.forEach(function (el) {
+      el.hidden = clean === 'academic';
+    });
+    if (flow) {
+      var attr = clean === 'academic' ? 'data-order-academic' : 'data-order-industry';
+      var secs = Array.prototype.slice.call(flow.querySelectorAll('.cv-section'));
+      secs.sort(function (a, b) {
+        return Number(a.getAttribute(attr) || 99) - Number(b.getAttribute(attr) || 99);
+      });
+      secs.forEach(function (s) { flow.appendChild(s); });
+    }
+    if (pushUrl && window.history && window.history.replaceState) {
+      var url = new URL(window.location.href);
+      url.searchParams.set('view', clean);
+      window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+    }
+    if (pushUrl && typeof window.vfTrackSignal === 'function') {
+      window.vfTrackSignal('cv_pathway_switch', { cv_view: clean });
+    }
+  }
+
+  modeBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      setMode(btn.getAttribute('data-cv-mode'), true);
+    });
+  });
+
+  try {
+    var initial = new URLSearchParams(window.location.search).get('view');
+    if (initial === 'academic' || window.location.hash === '#academic') {
+      setMode('academic', false);
+    } else {
+      setMode('industry', false);
+    }
+  } catch (e) {}
+
+  /* 3. Print / Save PDF action */
+  var printBtn = document.getElementById('cv-print-btn');
+  if (printBtn) {
+    printBtn.addEventListener('click', function () {
+      groups.forEach(function (g) { g.classList.remove('is-hidden'); });
+      if (typeof window.vfTrackSignal === 'function') {
+        window.vfTrackSignal('cv_print_pdf', { cv_view: root ? root.getAttribute('data-cv-view') : 'industry' });
+      }
+      window.print();
+    });
+  }
 }());
 </script>

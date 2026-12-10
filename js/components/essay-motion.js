@@ -164,14 +164,11 @@
     record: {
       narrative: true,
       cinematic: true,
-      title: 'My research direction is sequential decision making under uncertainty.',
-      copy: 'My first-author navigation preprint studies coverage across a route. My ML work spans 5+ years of employed and freelance projects, and I have helped create public benchmarks for Southeast Asian languages and images.',
+      title: 'I turn complex AI into reliable systems for real decisions.',
+      copy: 'My work spans 5+ years across production banking systems, Fortune 500 APAC consulting, satellite intelligence, and peer-reviewed AI research.',
       steps: ['Record', 'Built from zero', 'Banking AI systems', 'Published research', 'Southeast Asian data', 'Recognition', 'Leadership'],
       highlights: [
-        // The four figures here are already stated in the stat strip directly above
-        // the scene, and at six marks the emphasis stopped sorting the sentence.
-        // What is left is the part the strip does not say.
-        ['finance, retail, public services, agriculture, and energy', 'Fortune 500 companies'],
+        ['5+ years', 'production banking systems', 'Fortune 500 APAC consulting'],
         ['forecasts and shared tools'],
         ['more than 1M logins', '99.99%'],
         ['IEEE GRSL', 'navigation preprint', '109 languages'],
@@ -179,7 +176,7 @@
         ['12 awards and scholarships'],
         ['review scientific papers', 'more than 50 technical projects']],
       frames: [
-        ['Vicky Feliren', 'My research direction is sequential decision making under uncertainty.', 'My first-author navigation preprint studies coverage across a route. My ML work spans 5+ years of employed and freelance projects, and I have helped create public benchmarks for Southeast Asian languages and images.'],
+        ['Vicky Feliren', 'I turn complex AI into reliable systems for real decisions.', 'My work spans 5+ years across production banking systems, Fortune 500 APAC consulting, satellite intelligence, and peer-reviewed AI research.'],
         ['Built from zero', 'I built the AI systems behind work in 6 Asia-Pacific markets.', 'I handled the technical work alone at first. I built the forecasts and shared tools that later hires could keep using.'],
         ['Banking AI systems', 'I led engineering for banking AI handling 1M+ checks a day.', 'On the busiest days, the AI systems checked more than 1M logins. I kept them available 99.99% of the time and made sure staff could trace every decision during an audit.'],
         ['Published research', 'I have led a reviewed paper and a navigation preprint.', 'My flood-mapping paper appeared in IEEE GRSL. The navigation preprint develops coverage across a whole route, while collaborative papers study Southeast Asian images and 109 languages online.'],

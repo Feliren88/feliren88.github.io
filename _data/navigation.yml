@@ -2,33 +2,44 @@
 #
 # Rendered by _includes/site-nav.html, which both _includes/site-header.html and
 # _includes/site-footer.html call. Adding an entry here puts the link in both
-# places and marks it active on its own pages. There is no second list to update.
+# places and marks it active on its own pages.
 #
 # `owns` lists URL prefixes that belong to an item without being under its href.
-# A long-form note lives at its own top-level URL but reads as part of Writings,
-# so /stoic/ should light up the Writings link. Matching is by prefix, and the
-# href itself is always matched exactly, so `/` does not claim every page.
-#
-# A page matching no item falls back to the FIRST item below, so About is lit.
-# That is what the old JavaScript did, and it is why the order here matters
-# beyond display order. See the header of _includes/site-nav.html.
-#
-# Every long-form note linked from /writings/ belongs under `owns`. When a new
-# note goes up there, add its prefix below too, or its page falls back to About.
+# Matching is by prefix, and the href itself is always matched exactly, so `/`
+# does not claim every page. A page matching no item falls back to the first
+# item (`Home`).
 
 primary:
-  - label: About
+  - label: Home
     href: /
+
+  - label: Solutions
+    href: /solutions/
+    owns:
+      - /services
+      - /expertise
+
+  - label: Selected Work
+    href: /usecases/
+    owns:
+      - /goal-hijack-probe
+      - /selected-work
+
+  - label: Experience
+    href: /experience/
+    owns:
+      - /cv
+      - /career-deck
 
   - label: Research
     href: /research/
+    owns:
+      - /encp-vln
 
-  - label: Use Cases
-    href: /usecases/
-
-  - label: Writings
+  - label: Insights
     href: /writings/
     owns:
+      - /insights
       - /essays/
       - /high-agency
       - /principles
@@ -48,3 +59,16 @@ primary:
 
   - label: Work With Me
     href: /contact/
+    cta: true
+    owns:
+      - /work-with-me
+
+secondary:
+  - label: Curriculum Vitae
+    href: /cv/
+  - label: Career Walking Deck
+    href: /career-deck/
+  - label: ML & Systems Reference
+    href: /interview/
+  - label: Personal Philosophy
+    href: /writings/#field-guides

@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-Personal portfolio website for Vicky Feliren, an applied scientist whose research direction is sequential decision making under uncertainty. He studies when agents should act, defer, or gather evidence as each choice changes what follows. His evidence comes from sequential navigation, multilingual model evaluation, security detection, and production systems. Earth observation provides additional evidence of work across changing sensors and regions. The site uses Jekyll.
+Professional platform and applied research portfolio for Vicky Feliren, an AI engineer, applied scientist, and consultant based in Jakarta, Indonesia. The site positions Vicky around turning complex AI into reliable systems that support better decisions and deliver measurable value across production machine learning, enterprise AI consulting, forecasting, computer vision, and applied research. The site uses Jekyll.
 
-**Narrative spine (apply to all copy).** Vicky's research direction is sequential decision making under uncertainty. Each choice an agent makes changes the states and evidence it encounters next. Therefore, he investigates when uncertainty estimates can support acting, deferring, or gathering evidence across that sequence. State the decision, its costs, and the assumptions behind a guarantee. Navigation, languages, input formats, and model adaptation are settings within this agenda. Present safety training as 1 possible adaptation to investigate, since the current record does not measure its effect on calibration. Preserve the names of historical papers, awards, courses, and events. Distinguish completed work from the direction it motivates. Use numerals for quantities in new prose. Long-form essays live in `_pages/essays/`, featured atop `/writings/` and on the homepage.
+**Narrative spine (apply to all copy).** Lead with value creation, problem-solving capabilities, verified operational outcomes, and engineering ownership across production banking ML, Fortune 500 APAC consulting, geospatial intelligence, and model evaluation. Present scientific depth in sequential decision making under uncertainty, conformal prediction, and internal model signals as a competitive differentiator and preserve full academic rigour on `/research/` and the Academic CV view (`/cv/?view=academic`). State decisions, error costs, and the assumptions behind guarantees honestly. Preserve the names of historical papers, awards, courses, and events. Distinguish completed production deliveries, collaborative studies, prototypes, and ongoing or planned work. Use numerals for quantities in new prose. Long-form essays live in `_pages/essays/`, featured atop `/writings/` and on the homepage.
 
 ## Where to read further
 
@@ -172,7 +172,7 @@ while `_data/about.yml` holds the record strip.
 | `navigation.yml` | The nav, for header and footer | Single source of truth |
 | `media.yml` | Press coverage of the author | Coverage *of*; `thoughts.yml` is *by* |
 | `events.yml` | Talks and panels | |
-| `about.yml`, `now.yml`, `contact.yml` | Homepage record, recent work, and contact copy | |
+| `about.yml`, `solutions.yml`, `now.yml`, `contact.yml` | Homepage evidence & capabilities, `/solutions/` offerings, recent work, and `/contact/` pathways | |
 | `publications.yml` | Papers | Each entry needs a `kind` for filter routing |
 | `experience.yml`, `awards.yml`, `skills.yml` | CV surfaces | `skills.yml` renders on /cv only |
 | `features.yml`, `notes.yml`, `thoughts.yml` | The three strips on /writings/ | `thoughts.yml` order drives the homepage |

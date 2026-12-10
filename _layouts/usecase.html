@@ -5,7 +5,7 @@ layout: default
 {% assign uc = site.data.usecases.usecases | where: "id", page.uc_id | first %}
 {% if uc == nil %}
 <section class="section page reveal">
-  <p style="color:var(--muted)">Use case not found.</p>
+  <p style="color:var(--muted)">Case study not found.</p>
 </section>
 {% else %}
 <section class="section page reveal uc-page">
@@ -13,138 +13,258 @@ layout: default
   <div class="uc-main-content">
 
   <nav class="uc-breadcrumb" aria-label="Breadcrumb">
-    <a href="/usecases/" class="uc-back-link">← Use Cases</a>
+    <a href="/usecases/" class="uc-back-link">← Selected Work</a>
   </nav>
 
   <header class="uc-page-header">
-    <div class="uc-tags">{% for tag in uc.tags %}<span class="uc-tag">{{ tag }}</span>{% endfor %}</div>
+    <div class="uc-status-row">
+      {% if uc.work_type %}<span class="uc-work-badge">{{ uc.work_type }}</span>{% endif %}
+      {% if uc.role %}<span class="uc-role-badge">Role · {{ uc.role }}</span>{% endif %}
+    </div>
     <h1 class="uc-page-title">{{ uc.title }}</h1>
     <p class="uc-meta">
-      <span class="uc-venue-name">{{ uc.venue }}</span>{% if uc.role %}<span class="uc-role"> · {{ uc.role }}</span>{% endif %}
+      <span class="uc-venue-name">{{ uc.venue }}</span>
     </p>
+    <div class="uc-tags uc-tags--header">{% for tag in uc.tags %}<span class="uc-tag">{{ tag }}</span>{% endfor %}</div>
   </header>
+
+  <!-- 1. Executive Summary (30-second scan) -->
+  <section class="uc-exec-box" aria-labelledby="uc-exec-heading">
+    <h2 class="uc-section-label" id="uc-exec-heading">Executive Summary</h2>
+    {% if uc.hook %}
+    <p class="uc-exec-hook">{{ uc.hook }}</p>
+    {% endif %}
+    {% if uc.metrics %}
+    <div class="uc-metrics uc-metrics--exec" aria-label="Verified operational and evaluation metrics">
+      {% for pair in uc.metrics %}
+      {% assign raw_key = pair[0] %}
+      {% assign clean_label = raw_key
+        | replace: 'loan_approval_efficiency_improvement_pct', 'Approval efficiency gain (%)'
+        | replace: 'default_rate_reduction_pct', 'Default rate reduction (%)'
+        | replace: 'business_leads_increase_pct', 'Client lead growth (%)'
+        | replace: 'productivity_boost_pct', 'Reporting speed gain (%)'
+        | replace: 'time_to_market_reduction_pct', 'Delivery cycle reduction (%)'
+        | replace: 'latency_reduction_pct', 'Reporting latency reduction (%)'
+        | replace: 'decision_cycle_acceleration_pct', 'Decision cycle speedup (%)'
+        | replace: 'pi_coverage_target_pct', 'Interval coverage target (%)'
+        | replace: 'waste_efficiency_improvement_pct', 'Route efficiency gain (%)'
+        | replace: 'verification_accuracy_pct', 'Verification accuracy (%)'
+        | replace: 'uptime_pct', 'Service availability (%)'
+        | replace: 'accuracy_pct', 'Accuracy (%)'
+        | replace: 'global_benchmark_retention_pct', 'Global quality retained (%)'
+        | replace: 'output_hijack_success_rate_pct', 'Unsteered hijack rate (%)'
+        | replace: '_pct', ' (%)'
+        | replace: '_km2', ' (km²)'
+        | replace: '_gb', ' (GB)'
+        | replace: '_s', ' (s)'
+        | replace: '_', ' ' %}
+      <span class="uc-metric-pill">
+        <strong>{{ pair[1] }}</strong>
+        <span>{{ clean_label }}</span>
+      </span>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </section>
 
   {% assign banner = site.data.uc_banners[uc.id] %}
   {% if banner %}
   <figure class="uc-page-figure">
     <img class="uc-flow-img" src="/assets/img/usecases/{{ uc.id }}.webp" data-src-dark="/assets/img/usecases/{{ uc.id }}.webp" data-src-light="/assets/img/usecases/{{ uc.id }}-light.webp" alt="{{ banner.alt }}" width="1320" height="600" fetchpriority="high" decoding="async">
-    <figcaption class="uc-page-figure-caption">Pipeline overview</figcaption>
+    <figcaption class="uc-page-figure-caption">System and evaluation pipeline overview</figcaption>
   </figure>
   {% endif %}
 
+  <!-- 2 & 3. Problem and Why It Matters -->
   {% if uc.situation %}
   <div class="uc-page-section">
-    <span class="uc-section-label">Situation</span>
+    <h2 class="uc-section-label">Problem &amp; Why It Matters</h2>
     {% include usecase-prose.html text=uc.situation class="uc-section-body" %}
   </div>
   {% endif %}
 
+  <!-- 4. Context and Constraints -->
   {% if uc.complication %}
   <div class="uc-page-section">
-    <span class="uc-section-label">The Challenge</span>
+    <h2 class="uc-section-label">Context &amp; Constraints</h2>
     {% include usecase-prose.html text=uc.complication class="uc-section-body" %}
   </div>
   {% endif %}
 
+  <!-- 5. Role, Responsibilities & Collaborative Scope -->
+  {% if uc.ownership_note or uc.collaborators or uc.team_scale %}
+  <div class="uc-page-section">
+    <h2 class="uc-section-label">My Role &amp; Ownership</h2>
+    {% if uc.ownership_note %}
+    <p class="uc-section-body">{{ uc.ownership_note }}</p>
+    {% endif %}
+    {% if uc.team_scale %}
+    <p class="uc-section-body"><strong>Team context.</strong> {{ uc.team_scale }}.</p>
+    {% endif %}
+    {% if uc.collaborators %}
+    <ul class="uc-collaborators">
+      {% for collab in uc.collaborators %}
+      <li><strong>{{ collab.institution }}</strong>{% if collab.role %}, {{ collab.role }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  <!-- 6 & 8. Technical Approach, Implementation & Deployment -->
   {% if uc.resolution %}
   <div class="uc-page-section">
-    <span class="uc-section-label">The Approach</span>
+    <h2 class="uc-section-label">Technical Approach &amp; Implementation</h2>
     {% for pair in uc.resolution %}
-    {% assign approach_text = pair[1] %}
-    {% include usecase-prose.html text=approach_text class="uc-section-body" %}
+    {% assign sub_label = pair[0] | replace: 'mlops', 'MLOps & production pipeline' | replace: 'rag_poc', 'RAG evaluation PoC' | replace: 'hr_analytics', 'Internal analytics' | replace: '_', ' ' | capitalize %}
+    <div class="uc-sub-block">
+      <h3 class="uc-sub-heading">{{ sub_label }}</h3>
+      {% assign approach_text = pair[1] %}
+      {% include usecase-prose.html text=approach_text class="uc-section-body" %}
+    </div>
     {% endfor %}
   </div>
   {% endif %}
 
+  <!-- 7. Key Design Decisions & Trade-Offs -->
+  {% if uc.tradeoffs %}
+  <div class="uc-page-section">
+    <h2 class="uc-section-label">Design Decisions &amp; Trade-Offs</h2>
+    {% include usecase-prose.html text=uc.tradeoffs class="uc-section-body" %}
+  </div>
+  {% endif %}
+
+  <!-- 9 & 10. Measured Outcomes & Practical Implications -->
   {% if uc.impact %}
   <div class="uc-impact-block">
-    <span class="uc-section-label">Impact</span>
+    <h2 class="uc-section-label">Measured Outcomes &amp; Practical Implications</h2>
     {% include usecase-prose.html text=uc.impact class="uc-impact-body" %}
   </div>
   {% endif %}
 
   {% if uc.why_this %}
   <div class="uc-page-section">
-    <span class="uc-section-label">Why I chose this problem</span>
+    <h2 class="uc-section-label">Problem Selection Rationale</h2>
     {% include usecase-prose.html text=uc.why_this class="uc-section-body" %}
   </div>
   {% endif %}
 
   {% if uc.surprise %}
   <div class="uc-page-section">
-    <span class="uc-section-label">What surprised me</span>
+    <h2 class="uc-section-label">Key Technical Finding</h2>
     {% include usecase-prose.html text=uc.surprise class="uc-section-body" %}
   </div>
   {% endif %}
 
-  {% if uc.next %}
-  <div class="uc-page-section">
-    <span class="uc-section-label">What I would do next</span>
+  <!-- 11. Limitations & Current Status -->
+  {% if uc.limitations or uc.next %}
+  <div class="uc-page-section uc-limits-box">
+    <h2 class="uc-section-label">Limitations &amp; Current Status</h2>
+    {% if uc.limitations %}
+    {% include usecase-prose.html text=uc.limitations class="uc-section-body" %}
+    {% endif %}
+    {% if uc.next %}
+    <h3 class="uc-sub-heading">Next technical steps</h3>
     {% include usecase-prose.html text=uc.next class="uc-section-body" %}
+    {% endif %}
   </div>
   {% endif %}
 
-  {% if uc.metrics %}
-  <div class="uc-metrics" aria-label="Key metrics">
-    {% for pair in uc.metrics %}
-    <span class="uc-metric-pill">
-      <strong>{{ pair[1] }}</strong>
-      <span>{{ pair[0] | replace: '_', ' ' }}</span>
-    </span>
-    {% endfor %}
-  </div>
-  {% endif %}
-
+  <!-- 12. Technologies Used -->
   {% if uc.tech_stack %}
   <div class="uc-page-section">
-    <span class="uc-section-label">Tech Stack</span>
+    <h2 class="uc-section-label">Technologies Used</h2>
     <div class="uc-tech-strip">
       {% for pair in uc.tech_stack %}{% unless pair[0] == 'hyperparams' %}{% for item in pair[1] %}<span class="uc-tech-tag">{{ item }}</span>{% endfor %}{% endunless %}{% endfor %}
     </div>
   </div>
   {% endif %}
 
-  {% if uc.collaborators %}
+  <!-- 13. Related Capabilities -->
+  {% if uc.related_solutions %}
   <div class="uc-page-section">
-    <span class="uc-section-label">Collaborators</span>
-    <ul class="uc-collaborators">
-      {% for collab in uc.collaborators %}
-      <li><strong>{{ collab.institution }}</strong>{% if collab.role %}, {{ collab.role }}{% endif %}</li>
+    <h2 class="uc-section-label">Related Capabilities</h2>
+    <div class="uc-related-links">
+      {% for rel in uc.related_solutions %}
+      <a href="{{ rel.href }}" class="uc-related-pill">{{ rel.label }} →</a>
       {% endfor %}
-    </ul>
+    </div>
   </div>
   {% endif %}
 
+  <!-- External Verification & Reference Links -->
   <div class="uc-detail-links">
-    <a href="/usecases/" class="uc-detail-link">← All Use Cases</a>
-    {% if uc.link %}{% if uc.link contains "://" %}<a href="{{ uc.link }}" target="_blank" rel="noreferrer" class="uc-detail-link">View Publication ↗</a>{% else %}<a href="{{ uc.link }}" class="uc-detail-link">Read Full Report →</a>{% endif %}{% endif %}
-    {% if uc.arxiv %}<a href="{{ uc.arxiv }}" target="_blank" rel="noreferrer" class="uc-detail-link">arXiv ↗</a>{% endif %}
-    {% unless uc.link %}{% if uc.doi %}<a href="https://doi.org/{{ uc.doi }}" target="_blank" rel="noreferrer" class="uc-detail-link">DOI ↗</a>{% endif %}{% endunless %}
-    {% if uc.patent %}<span class="uc-detail-link" style="cursor:default;border-color:var(--line)">Patent {{ uc.patent.id }}</span>{% endif %}
-    {% if uc.publications %}{% for pub in uc.publications %}{% if pub.link %}<a href="{{ pub.link }}" target="_blank" rel="noreferrer" class="uc-detail-link">Publication ↗</a>{% endif %}{% endfor %}{% endif %}
+    <a href="/usecases/" class="uc-detail-link">← All Selected Work</a>
+    {% if uc.link %}{% if uc.link contains "://" %}<a href="{{ uc.link }}" target="_blank" rel="noreferrer" class="uc-detail-link">View Publication / Repo ↗</a>{% else %}<a href="{{ uc.link }}" class="uc-detail-link">Read Technical Report →</a>{% endif %}{% endif %}
+    {% if uc.arxiv %}<a href="{{ uc.arxiv }}" target="_blank" rel="noreferrer" class="uc-detail-link">arXiv Preprint ↗</a>{% endif %}
+    {% unless uc.link %}{% if uc.doi %}<a href="https://doi.org/{{ uc.doi }}" target="_blank" rel="noreferrer" class="uc-detail-link">DOI Record ↗</a>{% endif %}{% endunless %}
+    {% if uc.patent %}<span class="uc-detail-link" style="cursor:default;border-color:var(--line)">Issued Patent {{ uc.patent.id }} ({{ uc.patent.issued }})</span>{% endif %}
+    {% if uc.publications %}{% for pub in uc.publications %}{% if pub.link %}<a href="{{ pub.link }}" target="_blank" rel="noreferrer" class="uc-detail-link">IEEE Paper ↗</a>{% endif %}{% endfor %}{% endif %}
   </div>
+
+  <!-- 14. Opportunity CTA -->
+  <aside class="uc-cta-panel" aria-labelledby="uc-opp-cta-heading">
+    <div>
+      <h2 id="uc-opp-cta-heading">Working on a related problem or hiring for this capability?</h2>
+      <p>I collaborate with engineering leaders, consulting teams, founders, and research labs on dependable AI systems and rigorous evaluation.</p>
+    </div>
+    <div class="uc-cta-actions">
+      <a class="btn btn-primary" href="/contact/?type=consulting&amp;case={{ uc.id }}#enquiry-composer" data-track="case_detail_cta">Discuss a similar problem →</a>
+      <a class="btn btn-secondary" href="/solutions/">Explore offerings</a>
+    </div>
+  </aside>
 
   </div><!-- /.uc-main-content -->
   </div><!-- /.uc-page-layout -->
 </section>
 
 <style>
-  .uc-breadcrumb { margin-bottom: 1.5rem; }
-  .uc-back-link { font-size: 0.82rem; color: var(--muted); text-decoration: none; transition: color 0.15s; }
+  .uc-breadcrumb { margin-bottom: 1.35rem; }
+  .uc-back-link { font-size: 0.84rem; font-weight: 600; color: var(--muted); text-decoration: none; transition: color 0.15s; }
   .uc-back-link:hover { color: var(--accent); }
 
-  .uc-page-header { margin-bottom: 2rem; }
-  .uc-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.85rem; }
+  .uc-page-header { margin-bottom: 1.75rem; }
+  .uc-status-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.85rem; }
+  .uc-work-badge, .uc-role-badge {
+    font-size: 0.74rem; font-weight: 700; padding: 0.24rem 0.6rem; border-radius: 999px;
+    border: 1px solid var(--line-strong);
+  }
+  .uc-work-badge {
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    color: var(--text);
+  }
+  .uc-role-badge {
+    background: var(--surface);
+    color: var(--muted);
+  }
+  .uc-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .uc-tags--header { margin-top: 0.85rem; }
   .uc-tag {
-    font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase;
-    padding: 0.15rem 0.45rem; border-radius: 3px;
+    font-size: 0.68rem; letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 0.16rem 0.48rem; border-radius: 3px;
     background: color-mix(in srgb, var(--accent) 10%, transparent);
     color: var(--accent);
   }
-  .uc-page-title { font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 700; margin: 0 0 0.5rem; line-height: 1.2; max-width: none; }
-  .uc-meta { margin: 0; font-size: 0.82rem; }
-  .uc-venue-name { color: var(--accent); font-weight: 500; }
-  .uc-role { color: var(--muted); }
+  .uc-page-title { font-size: clamp(1.5rem, 3.6vw, 2.2rem); font-weight: 700; margin: 0 0 0.5rem; line-height: 1.18; max-width: none; }
+  .uc-meta { margin: 0; font-size: 0.86rem; }
+  .uc-venue-name { color: var(--accent); font-weight: 600; }
+
+  .uc-exec-box {
+    margin: 0 0 2rem;
+    padding: 1.25rem 1.35rem;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-md);
+  }
+  .uc-exec-hook {
+    margin: 0;
+    font-size: 1.02rem;
+    line-height: 1.62;
+    color: var(--text);
+    font-weight: 500;
+    max-width: 72ch;
+  }
+  .uc-metrics--exec { margin: 1rem 0 0 !important; }
 
   .uc-page-figure { margin: 0 0 2rem; }
   .uc-page-figure .uc-flow-img {
@@ -155,57 +275,70 @@ layout: default
     margin-top: 0.5rem; font-size: 0.76rem; color: var(--muted); text-align: center;
   }
 
-  .uc-page-section { margin: 0 0 1.75rem; }
+  .uc-page-section { margin: 0 0 1.85rem; scroll-margin-top: 5.5rem; }
   .uc-section-label {
-    display: block; font-size: 0.66rem; font-weight: 700;
-    letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--accent); margin-bottom: 0.55rem;
+    display: block; font-family: "Space Grotesk", sans-serif;
+    font-size: 0.82rem; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 0.65rem;
   }
+  .uc-sub-block { margin-bottom: 1rem; }
+  .uc-sub-block:last-child { margin-bottom: 0; }
+  .uc-sub-heading {
+    font-size: 0.96rem; font-weight: 700; color: var(--text);
+    margin: 0.85rem 0 0.35rem;
+  }
+  .uc-sub-block:first-of-type .uc-sub-heading { margin-top: 0.2rem; }
   .uc-section-body {
-    margin: 0 0 0.65rem; font-size: 0.9rem;
+    margin: 0 0 0.65rem; font-size: 0.94rem;
     color: var(--muted); line-height: 1.72;
     max-width: 75ch;
   }
   .uc-section-body:last-child { margin-bottom: 0; }
 
-  .uc-impact-block {
-    margin: 0 0 1.75rem; padding: 1rem 1.1rem;
+  .uc-impact-block, .uc-limits-box {
+    margin: 0 0 1.85rem; padding: 1.15rem 1.25rem;
     background: var(--surface);
     border: 1px solid var(--line);
-    border-radius: 6px;
+    border-radius: var(--radius-md);
   }
-  .uc-impact-body { margin: 0; font-size: 0.9rem; color: var(--muted); line-height: 1.7; max-width: 75ch; }
+  .uc-impact-body { margin: 0 0 0.6rem; font-size: 0.94rem; color: var(--text); line-height: 1.7; max-width: 75ch; }
+  .uc-impact-body:last-child { margin-bottom: 0; }
 
-  .uc-metrics { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.75rem; }
+  .uc-metrics { display: flex; flex-wrap: wrap; gap: 0.55rem; margin: 0 0 1.75rem; }
   .uc-metric-pill {
-    display: flex; flex-direction: column; align-items: center;
-    padding: 0.4rem 0.7rem;
+    display: flex; flex-direction: column; align-items: flex-start;
+    padding: 0.45rem 0.78rem;
     background: color-mix(in srgb, var(--accent) 8%, transparent);
-    border: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
-    border-radius: 6px; gap: 0.08rem;
+    border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+    border-radius: 6px; gap: 0.12rem;
   }
-  .uc-metric-pill strong { font-size: 0.9rem; color: var(--text); font-weight: 600; white-space: nowrap; }
-  .uc-metric-pill span { font-size: 0.62rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.07em; white-space: nowrap; }
-  /*
-    Some pills carry a whole clause, not a figure: "Top 3 (out of hundreds of
-    international submissions)" is 366px of unbreakable text. nowrap keeps short
-    figures like "40%" on one line, and a pill wider than the screen scrolls the
-    whole page sideways, so below the phone breakpoint the text wraps instead.
-  */
+  .uc-metric-pill strong { font-size: 0.95rem; color: var(--text); font-weight: 700; white-space: nowrap; }
+  .uc-metric-pill span { font-size: 0.68rem; color: var(--muted); letter-spacing: 0.02em; white-space: nowrap; }
   @media (max-width: 520px) {
-    .uc-metric-pill { align-items: flex-start; }
     .uc-metric-pill strong, .uc-metric-pill span { white-space: normal; }
   }
 
-  .uc-tech-strip { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.25rem; }
+  .uc-tech-strip { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.25rem; }
   .uc-tech-tag {
-    font-size: 0.7rem; padding: 0.12rem 0.42rem; border-radius: 3px;
-    background: color-mix(in srgb, var(--muted) 10%, transparent);
+    font-size: 0.76rem; padding: 0.18rem 0.52rem; border-radius: 4px;
+    background: var(--surface);
     color: var(--muted);
-    border: 1px solid color-mix(in srgb, var(--muted) 15%, transparent);
+    border: 1px solid var(--line);
   }
 
-  .uc-collaborators { margin: 0.1rem 0 0; padding-left: 1.1rem; font-size: 0.88rem; color: var(--muted); line-height: 1.85; }
+  .uc-related-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .uc-related-pill {
+    display: inline-flex; align-items: center; min-height: 38px;
+    padding: 0.35rem 0.75rem; border-radius: 999px;
+    border: 1px solid var(--border-ui);
+    background: var(--surface);
+    color: var(--text); font-size: 0.82rem; font-weight: 600;
+    text-decoration: none; transition: border-color 0.15s, color 0.15s;
+  }
+  .uc-related-pill:hover { border-color: var(--accent); color: var(--accent); }
+
+  .uc-collaborators { margin: 0.45rem 0 0; padding-left: 1.15rem; font-size: 0.9rem; color: var(--muted); line-height: 1.8; }
   .uc-collaborators li { margin-bottom: 0.2rem; }
 
   .uc-detail-links {
@@ -215,16 +348,51 @@ layout: default
     margin-top: 0.5rem;
   }
   a.uc-detail-link {
-    font-size: 0.76rem; color: var(--muted); text-decoration: none;
-    padding: 0.25rem 0.55rem;
+    display: inline-flex; align-items: center; min-height: 36px;
+    font-size: 0.8rem; font-weight: 600; color: var(--text); text-decoration: none;
+    padding: 0.3rem 0.68rem;
     border: 1px solid var(--border-ui); border-radius: 4px;
     transition: color 0.15s, border-color 0.15s;
   }
   a.uc-detail-link:hover { color: var(--accent); border-color: var(--accent); }
   span.uc-detail-link {
-    font-size: 0.76rem; color: var(--muted);
-    padding: 0.25rem 0.55rem;
+    display: inline-flex; align-items: center; min-height: 36px;
+    font-size: 0.8rem; color: var(--muted);
+    padding: 0.3rem 0.68rem;
+    border: 1px solid var(--line);
     border-radius: 4px;
+  }
+
+  .uc-cta-panel {
+    margin-top: 2.25rem;
+    padding: 1.5rem;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  .uc-cta-panel h2 {
+    font-size: 1.15rem;
+    line-height: 1.3;
+    margin: 0 0 0.4rem;
+    color: var(--text);
+  }
+  .uc-cta-panel p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--muted);
+    max-width: 54ch;
+  }
+  .uc-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    flex-shrink: 0;
   }
 </style>
 
@@ -243,7 +411,7 @@ layout: default
   toc.appendChild(title);
   var ul = document.createElement('ul');
   labels.forEach(function(el, i) {
-    var id = 'uc-sec-' + i;
+    var id = el.id || ('uc-sec-' + i);
     el.setAttribute('id', id);
     var li = document.createElement('li');
     var a = document.createElement('a');
@@ -257,7 +425,7 @@ layout: default
   var tocLinks = Array.from(ul.querySelectorAll('a'));
   var targets = tocLinks.map(function(a) { return document.getElementById(a.getAttribute('href').slice(1)); });
   function onScroll() {
-    var scrollY = window.scrollY + 100;
+    var scrollY = window.scrollY + 110;
     var active = 0;
     targets.forEach(function(t, i) { if (t && t.offsetTop <= scrollY) active = i; });
     tocLinks.forEach(function(a, i) { a.classList.toggle('is-active', i === active); });

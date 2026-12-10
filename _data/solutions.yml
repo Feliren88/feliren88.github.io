@@ -1,0 +1,176 @@
+# Professional offerings for /solutions/.
+#
+# Framing rule: these represent capabilities Vicky can be engaged to deliver,
+# grounded in demonstrated work across employment, consulting, and peer-reviewed
+# research. Scope and deliverables are illustrative starting points for a scoped
+# conversation, never claims of pre-packaged commercial guarantees.
+
+intro:
+  headline: "Practical AI capabilities grounded in engineering and research."
+  lead: "I help organisations design, evaluate, and deploy machine learning systems where reliability, operational constraints, and decision quality matter. Each engagement starts with the concrete decision or workflow your team needs to improve."
+  note: "Offerings below describe areas where I can contribute through consulting, contract delivery, advisory reviews, or technical roles. Scope, timeline, and deliverables are defined together around your data and operating constraints."
+
+offerings:
+  - id: "ai-reliability-evaluation"
+    title: "AI Reliability and Evaluation"
+    summary: "Measure how models behave beyond clean benchmarks and design guardrails for uncertain, multilingual, or adversarial inputs."
+    business_relevance: "Reduce uncertainty about model behaviour before or during deployment, uncover silent failure modes across languages and markets, and decide when predictions warrant caution or human review."
+    plain_translation: "Calibrated uncertainty estimation and multilingual evaluation tell teams when a model's confidence can be trusted and where it breaks on real user inputs."
+    scope:
+      - "Model performance and failure-mode audits across user segments and languages"
+      - "LLM, vision-language, and RAG evaluation workflow design"
+      - "Calibrated uncertainty estimation and abstention threshold design"
+      - "Prompt-override and confound-controlled robustness testing"
+      - "Monitoring metrics and human escalation rule design"
+    deliverables:
+      - "Structured evaluation report and benchmark suite"
+      - "Failure-mode taxonomy and subgroup risk analysis"
+      - "Calibrated threshold and human-review escalation specification"
+      - "Prioritised technical improvement roadmap"
+    evidence:
+      - label: "Multilingual VLM cross-modal conflict audit (10,260 evaluations across 9 models)"
+        href: "/usecases/multilingual-vlm-crossmodal-conflict/"
+      - label: "SEA-VL regional vision-language benchmark (ACL 2025, 11 languages)"
+        href: "/usecases/sea-vl-benchmark/"
+      - label: "Goal Hijack Probe with conformal false-alarm calibration"
+        href: "/usecases/goal-hijack-probe/"
+    cta_label: "Discuss an AI evaluation project"
+    cta_href: "/contact/?type=consulting&topic=ai-reliability-evaluation#enquiry-composer"
+
+  - id: "production-ml-engineering"
+    title: "Production ML and AI Engineering"
+    summary: "Move machine learning initiatives from experimental notebooks into maintainable, observable, cost-aware production services."
+    business_relevance: "Bridge the gap between promising prototypes and dependable operations while managing latency, compute cost, reproducibility, and auditability."
+    plain_translation: "Model optimisation and MLOps practices keep inference fast on practical hardware and let engineering teams deploy, monitor, and update models safely."
+    scope:
+      - "End-to-end ML system architecture and data pipeline integration"
+      - "CPU and GPU inference optimisation, quantisation, and load testing"
+      - "Batch and real-time streaming feature pipelines (BigQuery, dbt, Spark, Kafka)"
+      - "Experiment tracking, reproducibility standards, and deployment workflows"
+      - "Regulatory explainability and audit documentation (SHAP, scorecards)"
+    deliverables:
+      - "System architecture and operational design specification"
+      - "Production-ready model and serving implementation"
+      - "Automated training, evaluation, and monitoring pipeline"
+      - "Technical handoff documentation and runbooks"
+    evidence:
+      - label: "Banking biometric verification (1M+ daily requests, 99.99% uptime) & OJK credit scoring"
+        href: "/usecases/biometric-authentication-credit-scoring/"
+      - label: "Real-time 3-stage payment fraud detection over Kafka and Redis"
+        href: "/usecases/fraud-detection-pipeline/"
+      - label: "Batch-to-streaming energy forecasting with Spark ML and Kafka"
+        href: "/usecases/spark-kafka-energy-forecasting/"
+    cta_label: "Discuss a production ML build"
+    cta_href: "/contact/?type=consulting&topic=production-ml-engineering#enquiry-composer"
+
+  - id: "forecasting-decision-intelligence"
+    title: "Forecasting and Decision Intelligence"
+    summary: "Equip commercial, finance, and operations leaders with forecasts and calibrated uncertainty ranges they can defend in planning."
+    business_relevance: "Support budget allocation, inventory commitments, liquidity buffers, and resource scheduling when historical data are noisy, seasonal, or sparse."
+    plain_translation: "Pairing point forecasts with tested uncertainty intervals shows planners both the expected outcome and the plausible range they should budget around."
+    scope:
+      - "Commercial, demand, media Share of Voice, and operational volume forecasting"
+      - "Probabilistic predictions and split-conformal prediction intervals"
+      - "Feature attribution and driver explanations for commercial stakeholders"
+      - "Causal policy and intervention impact analysis (difference-in-differences)"
+      - "Decision-support dashboards and executive planning views"
+    deliverables:
+      - "Validated forecasting models and automated data transformations"
+      - "Rolling-holdout backtesting and interval coverage reports"
+      - "Stakeholder-ready planning dashboard and driver breakdown"
+      - "Model cards, feature dictionaries, and retraining protocols"
+    evidence:
+      - label: "Fortune 500 Share of Voice forecasting across 6 APAC markets (Artefact)"
+        href: "/usecases/share-of-voice-forecasting/"
+      - label: "Parallel 2-week Fortune 500 media and financial forecasting sprints (Artefact)"
+        href: "/usecases/demand-forecasting-consulting/"
+      - label: "Jakarta municipal waste logistics forecasting & causal policy evaluation"
+        href: "/usecases/municipal-waste-forecasting/"
+    cta_label: "Discuss a forecasting initiative"
+    cta_href: "/contact/?type=consulting&topic=forecasting-decision-intelligence#enquiry-composer"
+
+  - id: "computer-vision-multimodal"
+    title: "Computer Vision and Multimodal AI"
+    summary: "Turn visual, satellite, and image-text data into automated inspection, verification, and spatial monitoring workflows."
+    business_relevance: "Automate slow manual visual review and extract timely geographic or operational insights across physical assets, identity workflows, and regional markets."
+    plain_translation: "Computer vision and geospatial models read imagery and satellite bands systematically, flagging changes or risks hours after data arrive."
+    scope:
+      - "Image classification, object detection, and semantic segmentation"
+      - "Biometric verification, liveness checks, and on-device edge vision"
+      - "Multispectral, radar (SAR), and multi-temporal satellite imagery analysis"
+      - "Vision-language model adaptation and parameter-efficient fine-tuning"
+      - "Regional and cultural multimodal localisation"
+    deliverables:
+      - "Technical feasibility study and sensor or data assessment"
+      - "Trained proof-of-concept or adapted vision/multimodal model"
+      - "Cross-domain generalisation and benchmark evaluation"
+      - "Deployment and hardware sizing recommendations"
+    evidence:
+      - label: "ProCANet multispectral flood segmentation (First Author, IEEE GRSL Q1)"
+        href: "/usecases/procaenet-flood-segmentation/"
+      - label: "Global mining footprint segmentation with foundation models (RSE Q1, IF 11.4)"
+        href: "/usecases/mining-footprint-segmentation/"
+      - label: "Issued Patent IDS000010594 on satellite aquaculture pond detection"
+        href: "/usecases/aquaculture-pond-detection/"
+      - label: "GG-EZ regional multimodal adaptation (>98% global benchmark retention)"
+        href: "/usecases/gg-ez-regional-adaptation/"
+    cta_label: "Discuss a vision or geospatial problem"
+    cta_href: "/contact/?type=consulting&topic=computer-vision-multimodal#enquiry-composer"
+
+  - id: "applied-research-prototyping"
+    title: "Applied AI Research and Technical Prototyping"
+    summary: "De-risk ambitious or unfamiliar AI initiatives through disciplined experimental validation before committing major engineering budgets."
+    business_relevance: "Separate viable technical differentiators from expensive dead ends early, with reproducible experiments and transparent reporting of limitations."
+    plain_translation: "Structured feasibility prototypes test whether a new AI method actually beats simpler baselines on your problem before you build full infrastructure around it."
+    scope:
+      - "Technical feasibility studies for novel AI product concepts"
+      - "Controlled experimental design with strong baselines and ablations"
+      - "Custom uncertainty, calibration, and sequential decision rules"
+      - "Research engineering and literature-to-code implementation"
+      - "Independent technical review of existing PoCs or vendor claims"
+    deliverables:
+      - "Working experimental prototype and reproducible codebase"
+      - "Ablation and baseline comparison report"
+      - "Explicit documentation of assumptions, failure cases, and operating costs"
+      - "Go / revise / pivot recommendation for production investment"
+    evidence:
+      - label: "ENCP: Episode-normalised conformal prediction for navigation (arXiv 2026)"
+        href: "/usecases/vln-conformal-prediction/"
+      - label: "Single-GPU 14 GB LoRA adaptation for Qwen2.5-VL-3B (AI City Challenge)"
+        href: "/usecases/aicity-qwen-vl/"
+      - label: "48-hour ride-demand spatial prototype (Microsoft Azure APAC Champion)"
+        href: "/usecases/hakktaxi-ride-share/"
+    cta_label: "Discuss a technical feasibility study"
+    cta_href: "/contact/?type=consulting&topic=applied-research-prototyping#enquiry-composer"
+
+  - id: "ai-education-enablement"
+    title: "AI Education and Technical Enablement"
+    summary: "Strengthen internal engineering and analytics teams through practical training, architecture reviews, and research mentoring."
+    business_relevance: "Build durable in-house technical judgement so teams can evaluate, deploy, and maintain AI systems independently."
+    plain_translation: "Practical workshops and project advising help engineers connect mathematical foundations with day-to-day system design, evaluation, and deployment."
+    scope:
+      - "Corporate technical workshops on AI reliability, evaluation, and production ML"
+      - "Applied computer vision, multimodal AI, and Responsible AI seminars"
+      - "Engineering baseline setup (code review, experiment tracking, handoff standards)"
+      - "Capstone project advising and early-career researcher mentorship"
+    deliverables:
+      - "Tailored workshop sessions and interactive technical materials"
+      - "Practical evaluation checklists and team engineering playbooks"
+      - "Structured project or research feedback sessions"
+    evidence:
+      - label: "Invited talk at Bank of Indonesia on Data Synthesis, Privacy & Governance"
+        href: "/experience/#speaking-media"
+      - label: "ML Instructor & Capstone Advisor for Bangkit Academy, IBM SkillsBuild & DBS Camp"
+        href: "/experience/#teaching-enablement"
+      - label: "31-topic interactive ML & computer science curriculum on this site"
+        href: "/interview/"
+    cta_label: "Enquire about workshops or speaking"
+    cta_href: "/contact/?type=speaking&topic=ai-education-enablement#enquiry-composer"
+
+engagement_steps:
+  - step: "1. Problem & constraint scoping"
+    detail: "We clarify the decision at stake, available data, latency or regulatory constraints, and what a useful outcome looks like."
+  - step: "2. Baseline & evidence-driven build"
+    detail: "I establish a clear baseline, build or evaluate the system iteratively, and measure where performance holds or breaks."
+  - step: "3. Handoff & operational clarity"
+    detail: "Every engagement concludes with working artefacts, honest boundary documentation, and clean handoff to your team."

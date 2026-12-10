@@ -10,49 +10,57 @@
 # referenced here by @id rather than duplicated.
 
 name: Vicky Feliren
-job_title: Applied Scientist
+job_title: 'AI Engineer, Applied Scientist & Consultant'
+tagline: 'Turning complex AI into reliable systems that support better decisions and deliver measurable results.'
+location_line: 'Jakarta, Indonesia · Open to international opportunities'
 email: vickyfeliren@gmail.com
 gender: Male
 pronouns: he/him
 nationality: Indonesia
 
 # The Person node's description: `description` in _config.yml put into the
-# third person, plus the venues. _config.yml holds the canonical one-line
-# summary and follows the narrative spine in CLAUDE.md. Change that first, then
-# this.
-# The WebSite node reads _config.yml directly, so it has no copy here.
+# third person, plus core capabilities. _config.yml holds the canonical site
+# summary.
 description: >-
-  Vicky Feliren is an applied scientist whose research direction is sequential
-  decision making under uncertainty. He studies when agents should act, defer,
-  or gather more evidence as conditions change. His past work includes
-  vision-language navigation, multilingual evaluation, and flood mapping.
+  Vicky Feliren is an AI engineer, applied scientist, and consultant focused on
+  reliable machine learning systems, decision intelligence, computer vision, and
+  practical AI implementation.
 
 # Long-form variant. Search engines show this in knowledge panels, so it repeats
 # facts from the short description on purpose.
 disambiguating_description: >-
-  Vicky Feliren's research direction is sequential decision making under
-  uncertainty. Each choice an agent makes changes what it encounters next.
-  He investigates when uncertainty estimates can support decisions across that
-  sequence. His Monash research includes conformal prediction for vision-language navigation and satellite
-  image models for flood mapping. With SEACrowd, he has contributed to
-  Southeast Asian vision-language data and language benchmarks. His papers
-  appear in ACL, IEEE Geoscience and Remote Sensing Letters, and Remote Sensing
-  of Environment. He earned a Bachelor of Computer Science at Monash University
-  and wrote his Master of Data Science thesis there.
+  Vicky Feliren is an AI engineer, applied scientist, and consultant based in
+  Jakarta, Indonesia, with 5+ years of industry, consulting, and applied
+  research experience. At GDP Labs (GLAIR.ai), he built and maintained
+  production machine learning systems for biometric authentication, alternative
+  credit scoring, and real-time fraud detection. As the first technical hire in
+  Artefact's Jakarta office, he built forecasting, uncertainty estimation, and
+  AI evaluation pipelines across 6 APAC markets. His research examines decision
+  making under uncertainty, conformal prediction, multilingual vision-language
+  evaluation, and satellite Earth observation, with papers in ACL, IEEE
+  Geoscience and Remote Sensing Letters, and Remote Sensing of Environment,
+  plus issued patent IDS000010594. He earned a Bachelor of Computer Science and
+  a Master of Data Science at Monash University, where his master's thesis
+  studied conformal prediction for vision-language navigation.
 
 occupation:
-  name: Applied Scientist
+  name: 'AI Engineer, Applied Scientist & Consultant'
   description: >-
-    Research direction in sequential decision making under uncertainty,
-    building on navigation, calibration, and model evaluation
+    Production machine learning engineering, AI reliability and evaluation,
+    forecasting and decision intelligence, computer vision, and applied AI
+    research
   skills: >-
-    Conformal Prediction, Vision-Language Models, Multimodal AI, Multilingual AI,
-    Selective Prediction, Interpretability, Uncertainty Quantification, Calibration
+    Machine Learning Engineering, Production ML, AI Evaluation, Conformal
+    Prediction, Uncertainty Quantification, Forecasting, Decision Intelligence,
+    Computer Vision, Vision-Language Models, Multimodal AI, Multilingual AI,
+    Geospatial AI, MLOps
   location: Indonesia
 
 seeks: >-
-  Applied Scientist and Research Scientist roles, research collaboration,
-  and speaking engagements
+  Senior AI and Machine Learning roles, Applied Scientist positions, AI
+  consulting and contract projects, founding engineer and technical partnership
+  opportunities, research collaboration, and speaking or corporate training
+  engagements
 
 alumni_of:
   name: Monash University
@@ -68,23 +76,28 @@ portrait:
 
 # Ordered most to least central. `knowsAbout` in the Person schema.
 knows_about:
-  - Sequential Decision Making under Uncertainty
+  - Production Machine Learning
+  - Machine Learning Engineering
+  - AI Reliability and Evaluation
+  - Forecasting and Decision Intelligence
   - Uncertainty Quantification
-  - Calibration
-  - Selective Prediction
   - Conformal Prediction
-  - Vision-Language Navigation
-  - Multimodal AI
+  - Computer Vision
   - Vision-Language Models
-  - Interpretability
+  - Multimodal AI
   - Multilingual AI
-  - Remote Sensing
+  - Geospatial AI and Remote Sensing
+  - Sequential Decision Making under Uncertainty
 
 languages:
   - English
   - Indonesian
 
 credentials:
+  - name: Master of Data Science
+    level: Master's degree
+    awarded_by: Monash University
+    awarded_by_same_as: https://www.monash.edu
   - name: Bachelor of Computer Science
     level: Bachelor's degree
     awarded_by: Monash University

@@ -1,7 +1,7 @@
 # Site settings
 title: Vicky Feliren
-description:
-  Vicky Feliren's research direction is sequential decision making under uncertainty. He studies when agents should act, defer, or gather more evidence as conditions change.
+description: >-
+  Vicky Feliren is an AI engineer, applied scientist, and consultant focused on reliable machine learning systems, decision intelligence, computer vision, and practical AI implementation. Explore his work, experience, and collaboration opportunities.
 baseurl: ""
 url: "https://vickyfeliren.com"
 
@@ -25,24 +25,27 @@ lang: en-US
 logo: /assets/img/profile.webp
 image: /assets/img/profile.webp
 
-# Search keywords for AI roles
+# Search keywords for professional, consulting, and research discovery
 keywords:
   - Vicky Feliren
+  - AI Engineer
   - Applied Scientist
-  - Sequential Decision Making under Uncertainty
-  - Uncertainty Quantification
-  - Calibration
-  - Selective Prediction
-  - Conformal Prediction
-  - AI Researcher
+  - AI Consultant
   - Machine Learning Engineer
-  - Data Scientist
+  - Senior Data Scientist
+  - AI Engineer Indonesia
+  - Machine Learning Engineer Jakarta
+  - AI Consulting Southeast Asia
+  - Production Machine Learning
+  - AI Reliability and Evaluation
+  - Forecasting and Decision Intelligence
+  - Conformal Prediction
+  - Uncertainty Quantification
   - Computer Vision
-  - Deep Learning
-  - Vision-Language Models
   - Multimodal AI
+  - Vision-Language Models
   - Multilingual AI
-  - Interpretability
+  - Geospatial AI
   - Earth Observation
 
 social:
@@ -96,6 +99,7 @@ exclude:
   - scripts/check_about_page.py
   - scripts/check_research_page.py
   - scripts/check_career_deck.mjs
+  - scripts/check_redesign.mjs
   - scripts/fixtures
   - notes
 

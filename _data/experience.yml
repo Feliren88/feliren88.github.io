@@ -1,34 +1,122 @@
-work_experience:
-  - dates: 'OCT 2024 – PRESENT'
-    title: 'SEACrowd - Researcher, Multimodal & Vision-Language'
-    location: 'Open-science research collective · seacrowd.github.io'
-    description: "I build open AI resources for Southeast Asia, a region still underrepresented in mainstream training data. My work covers datasets, benchmarks, and adaptation methods. It has produced 2 peer-reviewed studies with more than 50 researchers across 5 countries, including SEA-VL at ACL 2025 and a study of diffusion model adaptation."
+# Professional experience, education, patent, teaching, and speaking records.
+#
+# Consumed by /experience/, /cv/, and /project/. Keep `dates`, `title`,
+# `location`, and `description` present on every entry for backward compatibility
+# across templates; richer fields (`organisation`, `role`, `engagement_type`,
+# `problem`, `ownership`, `outcomes`, `constraints`, `case_links`) drive the
+# industry-first narrative on /experience/ and the Industry Résumé view on /cv/.
 
+work_experience:
   - dates: 'FEB 2025 – NOV 2025'
     title: 'Artefact - Senior Data Scientist'
-    location: 'French AI consulting · Founding technical member, Jakarta office'
-    description: "As the first technical hire in Jakarta, I turned research methods into tools that Media Directors could use for APAC budget decisions. The methods included conformal prediction, calibrated uncertainty, and LLM evaluation. I built the office's engineering base from scratch, including forecasting, RAG-based insight tools, and observability."
-
-  - dates: 'DEC 2022 – JAN 2025'
-    title: 'Monash University - Research Associate'
-    location: 'Global research consortium: Monash, UQ, UCL, Nottingham'
-    description: "I designed ProCANet, a progressive cross-attention model that combines multispectral satellite bands for flood segmentation. I also built geospatial pipelines to train and test it across sensors and regions. The result is a map that can inform government flood planning and response. I published the work as first author in IEEE GRSL and contributed to a Remote Sensing of Environment paper on mining-footprint segmentation with a fine-tuned foundation model."
+    organisation: 'Artefact'
+    role: 'Senior Data Scientist · Founding Technical Member, Jakarta Office'
+    engagement_type: 'Employment · Enterprise AI Consulting'
+    location: 'Global AI & data consultancy · Founding technical member, Jakarta office'
+    description: "As the first technical hire in Jakarta, I established the office's ML engineering foundation from scratch and delivered forecasting, calibrated uncertainty, and RAG evaluation systems for Fortune 500 clients across APAC."
+    problem: 'Enterprise media and financial leaders across APAC relied on delayed monthly spreadsheets and uncalibrated point estimates to allocate regional budgets, commit ad inventory, and plan liquidity.'
+    ownership: 'Operated as the Jakarta office’s first and sole technical hire. Owned technical scoping, BigQuery and dbt data pipelines, model development, split-conformal uncertainty calibration, Vertex AI deployment, Streamlit planning interfaces, and direct stakeholder walkthroughs, while setting office-wide code-review and reproducibility standards.'
+    outcomes:
+      - 'Delivered a Share of Voice forecasting system with calibrated prediction intervals (90% interval coverage target) and SHAP driver explanations across 6 APAC markets, 5 categories, 4 divisions, and 4 platforms, expanding from 1 to 3 countries within 2 months.'
+      - 'Reduced reporting latency by 40% and accelerated commercial planning cycles by 30% relative to the prior monthly spreadsheet workflow.'
+      - 'Delivered 2 additional Fortune 500 forecasting engagements (media audience reach/CPM and financial transaction liquidity ranges) within parallel 2-week consulting sprints with full model-card handoff.'
+      - 'Built a RAG proof of concept with human factual verification workflows and LangSmith prompt/trace observability.'
+    constraints: 'Hundreds of short, noisy time series, 2-week executive sprint cadences, and commercial stakeholders who needed interpretable ranges they could defend to finance leadership.'
+    case_links:
+      - label: 'APAC Share of Voice forecasting'
+        href: '/usecases/share-of-voice-forecasting/'
+      - label: 'Parallel Fortune 500 forecasting sprints'
+        href: '/usecases/demand-forecasting-consulting/'
 
   - dates: 'JUN 2021 – JUN 2023'
     title: 'GDP Labs (GLAIR.ai) - Senior Data Scientist / ML Engineer'
-    location: 'AI consulting, backed by a major Indonesian conglomerate'
-    description: "I built and maintained ML systems used by major Indonesian banks for biometric authentication and credit decisions. I worked across model design and production operations, then expanded into fraud detection, audited credit scoring, and demand forecasting for financial clients. Reliability was a core requirement throughout."
+    organisation: 'GDP Labs (GLAIR.ai)'
+    role: 'Senior Data Scientist / ML Engineer (Promoted within 12 months)'
+    engagement_type: 'Employment · Production Banking & Fintech ML'
+    location: 'Enterprise AI engineering & consulting · Jakarta, Indonesia'
+    description: "Built and operated production machine learning systems for major Indonesian banks and payment platforms across biometric authentication, OJK-auditable alternative credit scoring, real-time fraud detection, and MLOps infrastructure."
+    problem: 'Financial institutions needed CPU-efficient face verification capable of withstanding spoofing during national login spikes, fair credit scoring for thin-file borrowers under OJK regulatory audit, and sub-second payment fraud detection.'
+    ownership: 'Led end-to-end model optimisation, load benchmarking, deployment, and continuous monitoring. Established reproducibility, configuration-pinning, and code-review standards adopted across 5+ company products, and was promoted to Senior within 12 months.'
+    outcomes:
+      - 'Deployed MobileNet biometric verification and anti-spoofing/liveness modules under Intel OpenVINO on CPUs, supporting 1M+ daily requests at 99.99% availability and 90% verification accuracy.'
+      - 'Shipped an OJK-auditable alternative credit scorecard with MLflow tracking and SHAP demographic fairness documentation; over a 6-month client-monitored window, loan approval efficiency rose by 35% and default rates fell by 25%.'
+      - 'Designed a 3-stage real-time payment fraud pipeline (rule pre-filters, XGBoost, and graph anomaly detection over Kafka and Redis) that became the internal template for subsequent client deployments.'
+      - 'Built a serverless AWS/Kubernetes clustering API (client-reported 40% increase in business leads) and an internal PrestoDB/Metabase analytics workflow (50% faster productivity reporting).'
+    constraints: 'Strict CPU-only latency budgets at 1M+ daily requests, <0.1% fraud class imbalance with adversarial drift, and non-specialist regulatory audit scrutiny.'
+    case_links:
+      - label: 'Biometric authentication & credit scoring'
+        href: '/usecases/biometric-authentication-credit-scoring/'
+      - label: 'Real-time payment fraud pipeline'
+        href: '/usecases/fraud-detection-pipeline/'
+
+  - dates: 'OCT 2024 – PRESENT'
+    title: 'SEACrowd - Researcher, Multimodal & Vision-Language'
+    organisation: 'SEACrowd'
+    role: 'Researcher, Multimodal & Vision-Language'
+    engagement_type: 'Research Affiliation · International Open-Science Collective'
+    location: 'Open-science research collective · seacrowd.github.io'
+    description: "Build open multimodal benchmarks, deduplication pipelines, and regional adaptation methods for Southeast Asian languages and cultures alongside 50+ researchers across 5+ countries."
+    problem: 'Commercial vision-language and language-identification systems show substantial blind spots on Southeast Asian scripts, code-switched web text, and cultural concepts across a region of 700M+ people.'
+    ownership: 'Co-led 100+ community annotators across 11 countries and engineered the automated filtering and image-deduplication pipeline for SEA-VL; led the SDXL diffusion adaptation arm for GG-EZ; contributed to CommonLID web language evaluation.'
+    outcomes:
+      - 'Published SEA-VL at ACL 2025 (Main Conference), delivering 1.28M cultural images and 10,000+ VQA pairs across 11 Southeast Asian languages.'
+      - 'Led the diffusion model adaptation track in GG-EZ (Findings of AACL-IJCNLP 2026), raising regional cultural accuracy from 1.491 to 1.569 while retaining >98% of global benchmark quality.'
+      - 'Contributed to CommonLID (ACL 2026), re-evaluating language identification across 109 languages on noisy web text.'
+    constraints: 'Distributed coordination across 11 countries and low-resource scripts without circular reliance on synthetic LLM labels.'
+    case_links:
+      - label: 'SEA-VL multicultural benchmark'
+        href: '/usecases/sea-vl-benchmark/'
+      - label: 'GG-EZ regional model adaptation'
+        href: '/usecases/gg-ez-regional-adaptation/'
+      - label: 'CommonLID noisy web benchmark'
+        href: '/usecases/commonlid-language-identification/'
+
+  - dates: 'DEC 2022 – JAN 2025'
+    title: 'Monash University - Research Associate'
+    organisation: 'Monash University'
+    role: 'Research Associate, Geospatial & Multimodal Deep Learning'
+    engagement_type: 'Research Employment · International Consortium (Monash, UQ, UCL, Nottingham)'
+    location: 'Global research consortium: Monash, UQ, UCL, Nottingham'
+    description: "Designed cross-attention satellite segmentation architectures and 500+ GB multispectral/SAR data pipelines for disaster flood response, global mining oversight, and patented coastal aquaculture detection."
+    problem: 'Disaster agencies and environmental regulators relied on manual GIS mapping taking days to months, delaying emergency flood routing and making continuous coastal or mining compliance impractical.'
+    ownership: 'Designed and trained ProCANet as first author; built 500+ GB Google Earth Engine ingestion pipelines and coordinated cross-institutional annotation with UQ, UCL, and Nottingham; led development of a patented multi-temporal aquaculture detection pipeline.'
+    outcomes:
+      - 'Published ProCANet as first author in IEEE Geoscience and Remote Sensing Letters (Q1, 2025), reaching 0.815 IoU on Sen1Floods11 and demonstrating zero-shot transfer across 6,112 km² on 3m PlanetScope imagery.'
+      - 'Co-authored a Remote Sensing of Environment paper (Q1, IF 11.4, 2025) mapping 37 global mining sites, marking the first published use of the NASA/IBM Prithvi geospatial foundation model for mining segmentation.'
+      - 'Lead developer on Issued Patent IDS000010594 (June 2025) for multi-temporal satellite detection of coastal fish and shrimp ponds across Indonesia and Vietnam, and co-authored an AQUA (Q2, 2025) urban flood policy evaluation.'
+    constraints: 'Cloud cover, sensor resolution shifts (10m Sentinel-2 to 3m PlanetScope), tidal confounding along tropical coasts, and multi-terabyte raster workflows.'
+    case_links:
+      - label: 'ProCANet flood segmentation'
+        href: '/usecases/procaenet-flood-segmentation/'
+      - label: 'Global mining footprint segmentation'
+        href: '/usecases/mining-footprint-segmentation/'
+      - label: 'Patented aquaculture pond detection'
+        href: '/usecases/aquaculture-pond-detection/'
 
   - dates: 'JAN 2021 – JUN 2021'
     title: 'Jakarta Smart City - Data Scientist'
-    location: "Indonesia's smart city government initiative"
-    description: "I used probabilistic time-series models to forecast municipal waste and guide city-wide resource planning. I also used citizen complaint data to study the effect of Jakarta's plastic bag ban. I presented the findings at an IEEE-sponsored conference."
+    organisation: 'Jakarta Smart City'
+    role: 'Data Scientist'
+    engagement_type: 'Employment · Civic Operations & Policy Analytics'
+    location: "Provincial government smart-city initiative · Jakarta, Indonesia"
+    description: "Developed district-level waste logistics forecasting for a city of 10M+ residents and led causal econometric evaluation of municipal environmental policy using 100,000+ citizen reports."
+    problem: 'Fixed waste-truck schedules caused overflows in high-demand districts and wasted fuel on quiet routes, while policymakers lacked quantitative evidence of whether Jakarta’s 2020 plastic bag ban worked independent of COVID-19 lockdowns.'
+    ownership: 'Built the multi-district time-series forecasting pipeline and Tableau route-planning views; designed the NLP complaint classifier and difference-in-differences causal study, and presented the first-author paper internationally.'
+    outcomes:
+      - 'Improved municipal waste collection route efficiency by 15% across districts serving 10M+ residents.'
+      - 'Analysed 100,000+ JAKI and Qlue citizen reports with COVID-19 mobility controls, publishing first-author causal findings at IEEE ICISS 2021 and presenting to 500+ conference attendees.'
+    constraints: 'Uneven civic sensor quality, sharp holiday and monsoon surges, and overlapping pandemic mobility shocks.'
+    case_links:
+      - label: 'Municipal waste logistics forecasting'
+        href: '/usecases/municipal-waste-forecasting/'
+      - label: 'Plastic bag ban causal analysis'
+        href: '/usecases/plastic-bag-ban-causal-analysis/'
 
 education:
   - dates: '2026'
-    title: 'Master of Data Science (awaiting conferral)'
+    title: 'Master of Data Science'
     location: 'Monash University · GPA 4.0/4.0 · Weighted average mark 84.769'
-    description: 'Thesis: Conformal prediction approach to vision-language navigation (VLN)'
+    description: 'Thesis: Conformal prediction approach to vision-language navigation (VLN). Undertaken alongside and following 5+ years of industry and research engineering practice to deepen statistical uncertainty methods.'
 
   - dates: 'JUN 2026'
     title: 'BlueDot Impact, Technical AI Safety'
@@ -54,32 +142,34 @@ education:
 patents:
   - dates: 'ISSUED JUNE 2025'
     title: 'Fish & Shrimp Pond Detection via Satellite Imagery'
-    location: 'IDS000010594'
-    description: 'Proprietary computer vision pipeline for high-resolution aquaculture monitoring using novel spectral indices.'
+    location: 'Issued Patent IDS000010594 · Monash University'
+    description: 'Multi-temporal computer vision pipeline using spectral water indices and geometric filtering for high-resolution coastal aquaculture monitoring across Indonesia and Vietnam.'
 
 teaching:
   - dates: 'MAY 2026'
     title: 'Monash University PGIE, Industry Judge'
     location: 'Faculty of IT Postgraduate Industry Experience'
+    description: 'Evaluated 6 cross-disciplinary master’s teams (36 students) delivering industry AI and IT systems.'
 
   - dates: 'MAY 2026 – JUN 2026'
     title: 'IBM SkillsBuild'
     location: 'Capstone Project Advisor'
-    description: "I supervised 3 AI capstone projects for university students in Indonesia."
+    description: 'Supervised 3 university AI capstone teams in Indonesia from problem framing to working prototypes.'
+
   - dates: 'MAY 2026 – JUN 2026'
     title: 'Coding Camp powered by DBS Foundation'
     location: 'Capstone Project Advisor'
-    description: "I supervised 2 AI capstone projects for university students in Indonesia."
+    description: 'Supervised 2 applied AI capstone teams for Indonesian university cohorts.'
 
   - dates: 'JAN 2024 – JAN 2025'
     title: 'Bangkit Academy (Google, Gojek, Traveloka)'
     location: 'ML Instructor & Capstone Advisor'
-    description: "I taught ML fundamentals and supervised capstone projects for Bangkit Academy, which trains applied AI engineers in Indonesia. I guided projects from early ideas to deployed Cloud Run endpoints."
+    description: 'Taught machine learning fundamentals and advised student engineering teams shipping applied AI projects to deployed Cloud Run endpoints.'
 
   - dates: 'NOV 2024'
     title: 'Bina Nusantara University'
     location: 'Guest Lecturer, Computer Vision'
-    description: 'I gave a guest lecture on the development from CNNs to Transformers, using semantic segmentation to show final-year students how the methods solve real problems.'
+    description: 'Delivered an applied lecture tracing CNNs to Vision Transformers through real-world semantic segmentation case studies.'
 
 talks:
   - dates: 'JUL 2026'
@@ -101,5 +191,5 @@ talks:
     location: 'Invited talk · Bank of Indonesia'
 
   - dates: 'OPEN'
-    title: 'Available for conference talks, podcasts, and panel invitations'
-    location: 'Decisions under uncertainty, conformal prediction, and model evaluation across Southeast Asia'
+    title: 'Available for conference talks, corporate workshops, and panel discussions'
+    location: 'Production AI reliability, decision intelligence, multimodal evaluation, and applied ML in Southeast Asia'

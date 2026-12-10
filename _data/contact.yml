@@ -1,28 +1,56 @@
-intro_sub: 'My research direction is sequential decision making under uncertainty. I welcome collaborations on how agents act, defer, or gather evidence as conditions change. I am also open to applied scientist roles and speaking invitations.'
+intro_sub: 'I work with ambitious teams and organisations that value technical depth, dependable engineering, and practical real-world impact. Based in Jakarta, Indonesia, I collaborate internationally across senior roles, consulting projects, ventures, and applied research.'
 
 engagements:
-  - type: 'Research Collaboration'
-    description: "I want to study decisions that change what an agent encounters next. In particular, I am interested in guarantees across action sequences and the costs of deferring. My navigation and multilingual evaluation work provides starting points."
-    include: 'The research question, available evidence or data, and the contribution you have in mind.'
-    response: 'If it overlaps, I will suggest a concrete question or next working conversation.'
-  - type: 'Research & Applied Roles'
-    description: 'I am open to research and applied scientist roles worldwide. I am especially interested in uncertainty estimation, agent evaluation, and decisions in deployed systems.'
-    include: 'The problem the team owns, the expected scope, location or working model, and likely timeline.'
-    response: 'I will reply with fit, availability, and any questions needed before a formal process.'
-  - type: 'Speaking'
-    description: 'I speak about uncertainty in model decisions, navigation, and evaluation across languages. My talks draw on research and production work across Southeast Asia.'
-    include: 'The audience, format, proposed topic, date, location, and whether travel or remote participation is expected.'
-    response: 'I will confirm topic fit, availability, and the format I can contribute most usefully.'
-  - type: 'Mentorship'
-    description: "I mentor early-career researchers and engineers working in machine learning. This includes research direction, graduate applications, and applied science careers, especially across Southeast Asia."
-    include: 'Your current stage, the decision you face, what you have tried, and the specific feedback you need.'
-    response: 'When capacity allows, I will offer a focused reply, resource, or short conversation.'
+  - id: 'hiring'
+    category: 'Roles & Leadership'
+    type: 'Employment and Technical Leadership'
+    subject: 'Role or Technical Leadership Opportunity'
+    description: 'For organisations recruiting senior AI engineers, machine learning engineers, senior data scientists, applied scientists, or founding technical contributors.'
+    include: 'The problem the team owns, role scope, location or remote setup, and target timeline.'
+    response: 'We can review role fit, relevant production or research systems I have shipped, and practical next steps.'
 
-availability_headline: "I welcome research collaboration on sequential decision making under uncertainty, speaking invitations, and mentorship requests."
-email_scope: "I respond to research enquiries about sequential decision making under uncertainty and applied scientist roles. I also welcome speaking invitations and career mentorship requests."
-calendly_url: ""
-calendly_slots_label: "Two slots per month"
-calendly_open: false
+  - id: 'consulting'
+    category: 'Advisory & Delivery'
+    type: 'Consulting and Contract Projects'
+    subject: 'AI Consulting or Contract Project Enquiry'
+    description: 'For teams seeking focused expertise in AI evaluation, production ML architecture, forecasting and uncertainty ranges, computer vision, or technical feasibility prototypes.'
+    include: 'The decision or workflow you want to improve, available data or stack, desired timeline, and approximate scope.'
+    response: 'We can scope a focused audit, prototype, or implementation milestone tailored to your constraints.'
+
+  - id: 'venture'
+    category: 'Products & Ventures'
+    type: 'Startup and Entrepreneurial Opportunities'
+    subject: 'Startup or Technical Partnership Conversation'
+    description: 'For founders, venture builders, and product teams exploring AI-enabled products where technical depth, honest feasibility judgement, and fast execution matter.'
+    include: 'The user or commercial problem, current stage, validation so far, and the technical partnership structure you envision.'
+    response: 'We can assess technical feasibility, defensibility beyond thin model wrappers, and collaboration fit.'
+
+  - id: 'research'
+    category: 'Science & Academia'
+    type: 'Research Collaboration'
+    subject: 'Research or Doctoral Collaboration Enquiry'
+    description: 'For research directors, laboratories, and professors working on decision making under uncertainty, conformal prediction, multimodal reliability, or funded doctoral projects.'
+    include: 'The research problem, dataset or experimental setting, and the collaboration or supervision context.'
+    response: 'We can discuss concrete research questions, methodological overlap, and joint papers or doctoral pathways.'
+
+  - id: 'speaking'
+    category: 'Talks & Enablement'
+    type: 'Speaking and Corporate Training'
+    subject: 'Speaking or Corporate Workshop Invitation'
+    description: 'For conferences, enterprise teams, and technical communities seeking practical sessions on AI reliability, production ML, decision intelligence, or regional AI evaluation.'
+    include: 'The audience profile, format (keynote, panel, or hands-on workshop), proposed date, and location or remote setup.'
+    response: 'We can align on topic focus, audience takeaways, and session format.'
+
+  - id: 'mentorship'
+    category: 'Community'
+    type: 'Selected Mentorship'
+    subject: 'Mentorship Enquiry'
+    description: 'For engineers and early-career researchers seeking focused feedback on applied ML careers, research direction, or technical project design, particularly across Southeast Asia.'
+    include: 'Your current background, the specific decision you face, what you have already tried, and the feedback you need.'
+    response: 'When capacity permits, I share targeted written feedback, resources, or a focused conversation.'
+
+availability_headline: 'Open to international senior AI/ML roles, consulting projects, technical partnerships, research collaborations, and speaking invitations.'
+email_scope: 'Direct email and LinkedIn are the fastest ways to reach me. You can also use the quick enquiry composer below to structure a short note without writing a formal proposal.'
 
 links:
   - label: 'Email'
@@ -31,11 +59,11 @@ links:
     icon: 'gmail-svgrepo-com.webp'
   - label: 'LinkedIn'
     url: 'https://www.linkedin.com/in/feliren/'
-    value: 'Vicky Feliren'
+    value: 'linkedin.com/in/feliren'
     icon: 'linkedin-svgrepo-com.webp'
   - label: 'GitHub'
     url: 'https://github.com/feliren88'
-    value: 'Feliren88'
+    value: 'github.com/feliren88'
     icon: 'github-color-svgrepo-com.webp'
   - label: 'Google Scholar'
     url: 'https://scholar.google.com/citations?user=R2LVQ7AAAAAJ&hl=en'
