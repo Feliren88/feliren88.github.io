@@ -44,6 +44,9 @@ extra_js: /js/components/contact.js
         <h3>{{ item.type }}</h3>
         <span>{{ item.category }}</span>
         <a class="ct-pathway-btn" href="mailto:vickyfeliren@gmail.com?subject={{ item.subject | uri_escape }}" data-select-opportunity="{{ item.id }}">Start {{ item.category | downcase }} enquiry →</a>
+        {% if item.id == 'speaking' %}
+        <a class="ct-pathway-btn" href="/solutions/#speaking-evidence">View speaking posters &amp; talk evidence →</a>
+        {% endif %}
       </div>
       <p>{{ item.description }}</p>
       <div class="ct-include">

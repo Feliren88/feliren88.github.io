@@ -158,6 +158,8 @@ offerings:
       - "Practical evaluation checklists and team engineering playbooks"
       - "Structured project or research feedback sessions"
     evidence:
+      - label: "Official speaking posters, workshops & hackathon winner proof"
+        href: "#speaking-evidence"
       - label: "Invited talk at Bank of Indonesia on Data Synthesis, Privacy & Governance"
         href: "/experience/#speaking-media"
       - label: "ML Instructor & Capstone Advisor for Bangkit Academy, IBM SkillsBuild & DBS Camp"

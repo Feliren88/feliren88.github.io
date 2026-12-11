@@ -39,6 +39,7 @@ extra_css: /css/portfolio-modern.css
     {% for item in sol.offerings %}
     <a href="#{{ item.id }}">{{ item.title }}</a>
     {% endfor %}
+    <a href="#speaking-evidence">Speaking &amp; Award Proof</a>
   </nav>
 
   <section class="mp-section sol-section" aria-labelledby="sol-list-title">
@@ -89,6 +90,14 @@ extra_css: /css/portfolio-modern.css
       </article>
       {% endfor %}
     </div>
+  </section>
+
+  <section class="mp-section sol-speaking-section" id="speaking-evidence" aria-labelledby="sol-speaking-title">
+    <header class="mp-section-head">
+      <div><h2 id="sol-speaking-title">Speaking, workshops and competition evidence</h2></div>
+      <p>Official event posters, hands-on workshops, research poster presentation, and competition winner recognition across AI safety, data science, and Python communities. Click any poster to view full resolution.</p>
+    </header>
+    {% include speaking-gallery.html heading_level="h3" %}
   </section>
 
   <section class="mp-section sol-closing" aria-labelledby="sol-closing-title">

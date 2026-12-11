@@ -1,0 +1,32 @@
+{% assign gallery_items = site.data.speaking_gallery %}
+{% if include.compact %}
+  {% assign gallery_items = site.data.speaking_gallery | where: "featured", true %}
+{% endif %}
+{% assign h_tag = include.heading_level | default: "h3" %}
+
+<div class="sp-gallery{% if include.compact %} sp-gallery--compact{% endif %}" role="list" aria-label="Verified speaking posters and hackathon award evidence">
+  {% for item in gallery_items %}
+  <article class="sp-card" role="listitem">
+    <a class="sp-poster-frame" href="{{ item.image }}" target="_blank" rel="noreferrer" aria-label="Open full-size image for {{ item.title }}">
+      <img src="{{ item.image }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" loading="lazy" decoding="async">
+    </a>
+    <div class="sp-card-body">
+      <div class="sp-meta">
+        <span class="sp-badge{% if item.type == 'Hackathon Winner' %} sp-badge--award{% endif %}">{{ item.type }}</span>
+        <time>{{ item.dates }}</time>
+      </div>
+      <{{ h_tag }} class="sp-title">{{ item.title }}</{{ h_tag }}>
+      <p class="sp-org">{{ item.organiser }}</p>
+      {% unless include.compact %}
+      <p class="sp-detail">{{ item.detail }}</p>
+      {% endunless %}
+      <div class="sp-links">
+        <a href="{{ item.image }}" target="_blank" rel="noreferrer">View poster <span aria-hidden="true">↗</span></a>
+        {% if item.event_url %}
+        <a href="{{ item.event_url }}"{% if item.event_url contains 'http' %} target="_blank" rel="noreferrer"{% endif %}>{{ item.event_label | default: "Details" }} <span aria-hidden="true">{% if item.event_url contains 'http' %}↗{% else %}→{% endif %}</span></a>
+        {% endif %}
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>

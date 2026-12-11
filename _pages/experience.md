@@ -165,6 +165,14 @@ extra_css: /css/about.css
         </div>
       </div>
     </div>
+
+    <div class="sp-subsection" id="speaking-posters">
+      <div class="sp-subsection-head">
+        <h3>Event posters &amp; competition evidence</h3>
+        <p>Verified posters from invited talks, workshops, research presentations, and the Apart Research APAC regional win. Open any image for full resolution.</p>
+      </div>
+      {% include speaking-gallery.html heading_level="h4" %}
+    </div>
   </section>
 
   <!-- Patent & Teaching -->

@@ -72,11 +72,17 @@ Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jaka
 
 ## Talks & Public Speaking
 
-- [Do Multilingual Vision-Language Models Abstain under Cross-Modal Conflict in Low-Resource Languages?](https://luma.com/oh51jw9e) (AI Safety India Community Events, Hackathon Winners Present, Jul 2026): Presented the Asia-Pacific winning submission from Apart Research's Global South AI Safety Hackathon.
+- [Evaluasi AI dan Safety (Obrolan Dwimingguan #11)](https://luma.com/maiuifbt) (SERTAI.ID, Komunitas AI Safety Indonesia, Nov 2026): Invited speaker session on AI evaluation and safety practices.
+- Ngoding Santai Bareng Python Indonesia (I-FEST Universitas Tadulako & PyPalu, Nov 2026): Invited workshop speaker on Multimodal AI and Data Science.
+- ENCP Research Poster Presentation (Monash University Indonesia, Nov 2026): Presented Episode-Normalized Conformal Prediction for Vision-and-Language Navigation.
+- JSC Hands-on Workshop, Google Analytics 101 (Jakarta Smart City, Oct 2026): Invited workshop instructor on reading analytics data and extracting operational insights.
+- Sebelum Kamu Tekan Enter, AI Safety dari Sisi Pengguna (JagaData.AI × SERTAI.ID, Oct 2026): Online seminar speaker alongside Dr. Fajri Koto and Damar Juniarto.
+- [Do Multilingual Vision-Language Models Abstain under Cross-Modal Conflict in Low-Resource Languages?](https://luma.com/oh51jw9e) (AI Safety India Community Events, Hackathon Winners Present, Jul 2026): Presented the Asia-Pacific winning submission from Apart Research's Global South AI Safety Hackathon (selected among 217 projects).
 - PyPalu, Sulawesi Tengah, Indonesia (May 2026): Python for localized context, Python community meetup.
-- [MUSE, How Data Science Differs in Each Sector](https://www.monash.edu/indonesia/students/muse/how-data-science-differs-in-each-sector) (Monash University Indonesia, 2025): Panel speaker on how data science practice differs across industry sectors.
+- [MuSE, How Data Science Differs in Each Sector](https://www.monash.edu/indonesia/students/muse/how-data-science-differs-in-each-sector) (Monash University Indonesia, May 2025): Panel speaker on how data science practice differs across industry sectors.
 - Bank of Indonesia (Oct 2024): Invited talk on data synthesis, data privacy, and responsible data management.
 - Bina Nusantara University (Nov 2024): Guest lecture on computer vision, from CNNs to Transformers through semantic segmentation.
+- Official speaking posters and competition winner evidence are archived at https://vickyfeliren.com/solutions/#speaking-evidence and https://vickyfeliren.com/experience/#speaking-posters.
 - Open to conference talks, podcasts, and panels on decisions under uncertainty, conformal prediction, and Southeast Asian model evaluation.
 
 ## Awards & Recognition

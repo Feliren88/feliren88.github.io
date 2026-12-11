@@ -11,11 +11,48 @@
 #   online: true + url   -> VirtualLocation
 #   place: '<city>'      -> Place
 
+- name: 'Evaluasi AI dan Safety (Obrolan Dwimingguan #11)'
+  url: https://luma.com/maiuifbt
+  start_date: '2026-11-19'
+  online: true
+  organizer:
+    name: SERTAI.ID (Komunitas AI Safety Indonesia)
+  description: >-
+    Invited online speaker session covering practical AI evaluation methods,
+    failure modes, and AI safety practices.
+
+- name: 'JSC Hands-on Workshop: Google Analytics 101'
+  start_date: '2026-10-28'
+  online: true
+  organizer:
+    name: Jakarta Smart City
+  description: >-
+    Hands-on workshop guiding participants on reading analytics data and
+    extracting actionable insights.
+
+- name: 'Sebelum Kamu Tekan Enter: AI Safety dari Sisi Pengguna'
+  start_date: '2026-10-15'
+  online: true
+  organizer:
+    name: JagaData.AI and SERTAI.ID
+  description: >-
+    Online seminar on user-facing AI safety alongside Dr. Fajri Koto and Damar
+    Juniarto.
+
+- name: 'Ngoding Santai Bareng Python Indonesia (I-FEST x PyPalu)'
+  start_date: '2026-11'
+  online: true
+  organizer:
+    name: I-FEST Universitas Tadulako and PyPalu
+  description: >-
+    Invited workshop speaker on Multimodal AI and Data Science for Python
+    Indonesia.
+
 - name: >-
     Do Multilingual Vision-Language Models Abstain under Cross-Modal Conflict in
     Low-Resource Languages?
   url: https://luma.com/oh51jw9e
-  start_date: '2026-07'
+  start_date: '2026-07-24'
   online: true
   organizer:
     name: AI Safety India Community Events
@@ -27,7 +64,7 @@
 
 - name: 'MUSE: How Data Science Differs in Each Sector'
   url: https://www.monash.edu/indonesia/students/muse/how-data-science-differs-in-each-sector
-  start_date: '2025'
+  start_date: '2025-05-16'
   place: Tangerang Selatan, Indonesia
   organizer:
     name: Monash University Indonesia

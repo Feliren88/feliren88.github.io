@@ -211,6 +211,27 @@ teaching:
     description: 'Delivered an applied lecture tracing CNNs to Vision Transformers through real-world semantic segmentation case studies.'
 
 talks:
+  - dates: 'NOV 2026'
+    title: 'Evaluasi AI dan Safety (Obrolan Dwimingguan #11)'
+    location: 'Invited speaker · SERTAI.ID (Komunitas AI Safety Indonesia)'
+    url: 'https://luma.com/maiuifbt'
+
+  - dates: 'NOV 2026'
+    title: 'Ngoding Santai Bareng Python Indonesia (Multimodal AI & Data Science)'
+    location: 'Invited workshop speaker · I-FEST Universitas Tadulako & PyPalu'
+
+  - dates: 'NOV 2026'
+    title: 'ENCP, Episode-Normalized Conformal Prediction for Vision-and-Language Navigation'
+    location: 'Research poster presentation · Monash University Indonesia'
+
+  - dates: 'OCT 2026'
+    title: 'JSC Hands-on Workshop, Google Analytics 101'
+    location: 'Workshop instructor · Jakarta Smart City'
+
+  - dates: 'OCT 2026'
+    title: 'Sebelum Kamu Tekan Enter (AI Safety dari Sisi Pengguna)'
+    location: 'Seminar speaker · JagaData.AI × SERTAI.ID'
+
   - dates: 'JUL 2026'
     title: 'Do Multilingual Vision-Language Models Abstain under Cross-Modal Conflict in Low-Resource Languages?'
     location: 'Hackathon Winners Present · AI Safety India Community Events'
@@ -220,8 +241,8 @@ talks:
     title: 'PyPalu, Python for Localized Context'
     location: 'Python community meetup · Sulawesi Tengah, Indonesia'
 
-  - dates: '2025'
-    title: 'MUSE, How Data Science Differs in Each Sector'
+  - dates: 'MAY 2025'
+    title: 'MuSE, How Data Science Differs in Each Sector'
     location: 'Panel speaker · Monash University Indonesia'
     url: 'https://www.monash.edu/indonesia/students/muse/how-data-science-differs-in-each-sector'
 

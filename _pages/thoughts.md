@@ -235,12 +235,19 @@ layout-class: page writings-page
   </div>
 </section>
 
-<section class="writings-cta" aria-labelledby="writings-cta-title">
-  <div>
-    <h2 id="writings-cta-title">Invite me to speak, run a workshop, or advise your team</h2>
-    <p>I deliver conference talks, executive briefings, and technical workshops on AI reliability, decision intelligence, and production ML across Southeast Asia and internationally.</p>
+<section class="writings-cta writings-cta-wrap" aria-labelledby="writings-cta-title">
+  <div class="writings-cta-top">
+    <div>
+      <h2 id="writings-cta-title">Invite me to speak, run a workshop, or advise your team</h2>
+      <p>I deliver conference talks, executive briefings, and technical workshops on AI reliability, decision intelligence, and production ML across Southeast Asia and internationally.</p>
+    </div>
+    <a class="btn btn-primary" href="/contact/?type=speaking#enquiry-composer" data-track="insights_speaking_cta">Enquire about speaking or training →</a>
   </div>
-  <a class="btn btn-primary" href="/contact/?type=speaking#enquiry-composer" data-track="insights_speaking_cta">Enquire about speaking or training →</a>
+  {% include speaking-gallery.html compact=true heading_level="h3" %}
+  <div class="writings-cta-foot">
+    <span>Selected posters from recent talks and international hackathon recognition.</span>
+    <a href="/solutions/#speaking-evidence">View all 8 speaking &amp; award posters →</a>
+  </div>
 </section>
 
 <script>
@@ -311,13 +318,12 @@ layout-class: page writings-page
     border-radius: var(--radius-lg);
     background: var(--surface);
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1.5rem;
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.25rem;
   }
   .writings-cta h2 { font-size: 1.25rem; margin: 0 0 0.4rem; }
-  .writings-cta p { margin: 0; color: var(--muted); font-size: 0.92rem; line-height: 1.6; max-width: 56ch; }
+  .writings-cta-top p { margin: 0; color: var(--muted); font-size: 0.92rem; line-height: 1.6; max-width: 56ch; }
 
   .features-section { margin-bottom: 0.5rem; }
   .features-grid { display: grid; gap: 1rem; }

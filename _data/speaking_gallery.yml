@@ -1,0 +1,107 @@
+# Verified speaking posters, workshop flyers, research poster presentation,
+# and hackathon winner notification.
+#
+# Consumed by _includes/speaking-gallery.html across /solutions/, /experience/,
+# and /writings/. Keep exact image width/height values to prevent layout shift.
+
+- id: 'ai-safety-india-winners-talk'
+  type: 'Speaker'
+  dates: '24 JUL 2026'
+  title: 'Multilingual Vision-Language Models under Cross-Modal Conflict'
+  organiser: 'AI Safety India · Apart Research Winners Live Talk'
+  detail: 'Live research talk presenting our Asia-Pacific winning multilingual VLM abstention and activation-steering study.'
+  image: '/assets/img/speaking/ai-safety-india-winners-talk.webp'
+  width: 800
+  height: 800
+  alt: 'Event poster for AI Safety India live talk featuring Global South AI Safety Hackathon winners Anvesh Reddy Lankala, Vicky Feliren, and Akansh Jain on 24 July'
+  event_url: 'https://luma.com/oh51jw9e'
+  event_label: 'Event page'
+  featured: true
+
+- id: 'apart-sprints-apac-winner'
+  type: 'Hackathon Winner'
+  dates: 'JUL 2026'
+  title: 'Asia-Pacific Regional Winner, Global South AI Safety Hackathon'
+  organiser: 'Apart Research (Apart Sprints)'
+  detail: 'Selected as an Asia-Pacific regional winner ($1,000 prize) out of 217 projects across Latin America, Africa, and Asia.'
+  image: '/assets/img/speaking/apart-sprints-apac-winner.webp'
+  width: 956
+  height: 1126
+  alt: 'Apart Sprints official announcement congratulating the team as Asia-Pacific regional winner out of 217 projects at the Global South AI Safety Hackathon 2026'
+  event_url: '/usecases/multilingual-vlm-crossmodal-conflict/'
+  event_label: 'Case study'
+  featured: true
+
+- id: 'sertai-ai-evaluation-safety'
+  type: 'Speaker'
+  dates: '19 NOV 2026'
+  title: 'Evaluasi AI dan Safety (Obrolan Dwimingguan #11)'
+  organiser: 'SERTAI.ID · Komunitas AI Safety Indonesia'
+  detail: 'Invited speaker session covering practical AI evaluation methods, failure modes, and safety practices.'
+  image: '/assets/img/speaking/sertai-ai-evaluation-safety.webp'
+  width: 800
+  height: 800
+  alt: 'Event poster for SERTAI.ID Obrolan Dwimingguan #11 titled Evaluasi AI dan Safety featuring speaker Vicky Feliren on 19 November 2026'
+  event_url: 'https://luma.com/maiuifbt'
+  event_label: 'Event page'
+  featured: true
+
+- id: 'jagadata-sertai-ai-safety'
+  type: 'Speaker'
+  dates: '15 OCT 2026'
+  title: 'Sebelum Kamu Tekan Enter (AI Safety dari Sisi Pengguna)'
+  organiser: 'JagaData.AI × SERTAI.ID'
+  detail: 'Online seminar speaker on user-facing AI safety alongside Dr. Fajri Koto (MBZUAI / Cambridge) and Damar Juniarto (PIKAT).'
+  image: '/assets/img/speaking/jagadata-sertai-ai-safety.webp'
+  width: 1200
+  height: 1200
+  alt: 'Event poster for JagaData.AI and SERTAI.ID online seminar Sebelum Kamu Tekan Enter featuring speakers Vicky Feliren, Dr. Fajri Koto, and Damar Juniarto on 15 October 2026'
+  featured: true
+
+- id: 'jsc-hands-on-workshop-ga101'
+  type: 'Workshop'
+  dates: '28 OCT 2026'
+  title: 'JSC Hands-on Workshop, Google Analytics 101'
+  organiser: 'Jakarta Smart City (Government Initiative)'
+  detail: 'Invited workshop instructor guiding participants on reading analytics data and extracting operational insights.'
+  image: '/assets/img/speaking/jsc-hands-on-workshop-ga101.webp'
+  width: 900
+  height: 1200
+  alt: 'Event poster for Jakarta Smart City Hands-on Workshop Google Analytics 101 featuring speaker Vicky Feliren on 28 October 2026'
+
+- id: 'monash-encp-poster-presentation'
+  type: 'Poster Presentation'
+  dates: 'NOV 2026'
+  title: 'ENCP, Episode-Normalized Conformal Prediction for VLN'
+  organiser: 'Monash University Indonesia'
+  detail: 'Research poster presentation showcasing route-level conformal prediction for vision-and-language navigation.'
+  image: '/assets/img/speaking/monash-encp-poster-presentation.webp'
+  width: 900
+  height: 1200
+  alt: 'Vicky Feliren standing beside his Monash University research poster on ENCP, Episode-Normalized Conformal Prediction for Vision-and-Language Navigation'
+  event_url: '/encp-vln/'
+  event_label: 'Research page'
+
+- id: 'ifest-pypalu-python-workshop'
+  type: 'Workshop'
+  dates: 'NOV 2026'
+  title: 'Ngoding Santai Bareng Python Indonesia'
+  organiser: 'I-FEST Universitas Tadulako × PyPalu'
+  detail: 'Invited Multimodal AI and Data Science speaker for a Python Indonesia community workshop alongside Juan Intan Kanggrawan.'
+  image: '/assets/img/speaking/ifest-pypalu-python-workshop.webp'
+  width: 900
+  height: 1200
+  alt: 'Event poster for I-FEST and PyPalu workshop Ngoding Santai Bareng Python Indonesia featuring speakers Juan Intan Kanggrawan and Vicky Feliren'
+
+- id: 'monash-muse-data-science-panel'
+  type: 'Speaker'
+  dates: '16 MAY 2025'
+  title: 'MuSE, How Data Science Differs in Each Sector'
+  organiser: 'Monash University Indonesia'
+  detail: 'Campus speaker session comparing applied data science across banking, consulting, government, and research.'
+  image: '/assets/img/speaking/monash-muse-data-science-panel.webp'
+  width: 1200
+  height: 1200
+  alt: 'Event poster for Monash University Indonesia MuSE session How Data Science Differs in Each Sector featuring Vicky Feliren on 16 May 2025'
+  event_url: 'https://www.monash.edu/indonesia/students/muse/how-data-science-differs-in-each-sector'
+  event_label: 'Event page'
