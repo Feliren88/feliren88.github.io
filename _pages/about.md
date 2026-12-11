@@ -83,7 +83,7 @@ motion_scene: record
     <div class="home-section-head">
       <div>
         <h2 id="home-work-title">Selected work</h2>
-        <p>Production banking services, commercial forecasting, satellite mapping, and multilingual AI safety.</p>
+        <p>Agentic banking workflows, production banking ML, commercial forecasting, satellite mapping, and multilingual AI safety.</p>
       </div>
       <a class="about-inline-cta" href="/usecases/">Browse all {{ site.data.usecases.usecases | size }} case studies <span aria-hidden="true">→</span></a>
     </div>

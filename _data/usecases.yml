@@ -1,6 +1,12 @@
 ---
 wip_notice: Use the filters to narrow the list by domain. Each label shows the type of work, from production system to prototype.
 featured_summaries:
+  banking-call-center-agentic-ai:
+    hook: I built AI agent workflows for end-to-end banking call-centre automation in a US$1.1M enterprise project.
+    problem: Retail banking call centres face high enquiry volumes, scattered policy manuals, and strict compliance rules where ungrounded answers carry regulatory risk.
+    method: I built stateful LangGraph agent workflows combining intent routing, policy-grounded RAG retrieval, typed tool interfaces, LangSmith tracing, and structured human handoff.
+    evidence: Delivered inside a US$1.1M (IDR 20B) enterprise banking programme with explicit state transitions, auditable traces, and safe escalation to human specialists.
+    limit: Delivered as Senior Data Scientist for an anonymised banking client. Client identity, internal API topologies, and call-deflection figures remain confidential under NDA.
   vln-conformal-prediction:
     hook: ENCP uses whole routes to set a navigation agent’s threshold for asking for help.
     problem: Confident wrong moves can compound until a route fails. Therefore, an agent needs a tested rule for seeking help.

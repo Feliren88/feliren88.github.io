@@ -73,6 +73,18 @@ capabilities:
     proof_label: 'ENCP route-level calibration'
 
 selected_work:
+  - id: 'banking-call-center-agentic-ai'
+    domain: 'Financial services · Agentic AI workflows'
+    headline: 'Agentic AI workflows for banking call-centre automation'
+    summary: 'End-to-end AI agent workflows built for an enterprise bank in a US$1.1M (IDR 20B) programme at Artefact, combining stateful routing, policy grounding, and safe human handoff.'
+    contribution: 'Senior Data Scientist. Built stateful LangGraph workflows, curated policy RAG retrieval, typed tool boundaries, LangSmith trace audit, and structured escalation to human specialists.'
+    metrics:
+      - 'US$1.1M (IDR 20B) project scale'
+      - 'End-to-end call-centre scope'
+      - 'LangGraph stateful orchestration'
+      - 'LangSmith tracing & human handoff'
+    href: '/usecases/banking-call-center-agentic-ai/'
+
   - id: 'biometric-authentication-credit-scoring'
     domain: 'Financial services · Production ML'
     headline: 'Reliable machine learning at banking scale'
