@@ -17,6 +17,7 @@ extra_css: /css/portfolio-modern.css
       <p class="mp-lead">{{ sol.intro.lead }}</p>
       <div class="mp-actions">
         <a class="btn btn-primary" href="/contact/?type=consulting#enquiry-composer" data-track="solutions_hero_cta">Discuss your AI project</a>
+        <a class="mp-text-link" href="/career-deck/consulting/">Consulting walking deck →</a>
         <a class="mp-text-link" href="/usecases/">See the case studies →</a>
       </div>
     </div>

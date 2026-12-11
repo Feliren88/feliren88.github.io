@@ -3,13 +3,25 @@
   const shell = document.querySelector('.career-shell');
   if (!shell) return;
 
+  const params = new URLSearchParams(location.search);
+  const printing = params.has('print-pdf');
   const status = document.querySelector('[data-deck-status]');
   const themeButton = document.querySelector('[data-deck-theme]');
+
+  function syncDeckImages() {
+    const useLight = printing || document.documentElement.dataset.theme === 'light';
+    document.querySelectorAll('img.uc-flow-img[data-src-light][data-src-dark]').forEach(function (img) {
+      const target = useLight ? img.getAttribute('data-src-light') : img.getAttribute('data-src-dark');
+      if (target && img.getAttribute('src') !== target) img.setAttribute('src', target);
+    });
+  }
+
   function updateThemeButton() {
     if (!themeButton) return;
     const dark = document.documentElement.dataset.theme !== 'light';
     themeButton.setAttribute('aria-label', 'Switch to ' + (dark ? 'light' : 'dark') + ' theme');
   }
+  syncDeckImages();
   if (themeButton) {
     themeButton.hidden = false;
     updateThemeButton();
@@ -18,13 +30,12 @@
       document.documentElement.dataset.theme = theme;
       try { localStorage.setItem('theme', theme); } catch (_) { /* The presentation also works without storage. */ }
       updateThemeButton();
+      syncDeckImages();
     });
   }
 
   const root = document.querySelector('.career-document');
   if (!root) return;
-  const params = new URLSearchParams(location.search);
-  const printing = params.has('print-pdf');
   const wide = window.matchMedia('(min-width: 960px) and (min-height: 600px)');
   const readLink = document.querySelector('[data-deck-read]');
   const presentLink = document.querySelector('[data-deck-present]');
@@ -111,15 +122,22 @@
         showNotes: false,
         plugins: typeof window.RevealNotes === 'function' ? [window.RevealNotes] : []
       });
-      presentation.on('pdf-ready', function () { root.dataset.pdfReady = 'true'; });
+      presentation.on('pdf-ready', function () {
+        syncDeckImages();
+        root.dataset.pdfReady = 'true';
+      });
       await presentation.initialize();
       if (controls) controls.hidden = printing;
       if (readLink) readLink.hidden = false;
       function updatePosition() {
         const index = presentation.getIndices().h;
-        document.querySelector('[data-deck-current]').textContent = String(index + 1);
+        const total = presentation.getTotalSlides();
+        const curEl = document.querySelector('[data-deck-current]');
+        const totEl = document.querySelector('[data-deck-total]');
+        if (curEl) curEl.textContent = String(index + 1);
+        if (totEl) totEl.textContent = String(total);
         previous.disabled = index === 0;
-        next.disabled = index === 5;
+        next.disabled = index >= total - 1;
         updateLinks();
       }
       presentation.on('slidechanged', updatePosition);

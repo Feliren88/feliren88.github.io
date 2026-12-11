@@ -1,0 +1,182 @@
+# Research Career Walking Deck — Sequential Decisions Under Uncertainty
+# Target audience: Professors, PhD supervisors, research directors, and AI safety labs.
+
+track_label: 'Research · Sequential Decisions Under Uncertainty'
+audience_tag: 'For professors and research labs'
+
+intro:
+  title: 'I study when AI should act, verify, or ask for help.'
+  lead: 'Applied researcher bringing production ML experience to sequential decision-making under uncertainty and multimodal reliability.'
+  location: 'Indonesia · Open worldwide'
+  role_line: 'Applied Scientist · MDataSc (Monash, GPA 4.0/4.0)'
+  personal: 'Published in ACL, IEEE GRSL, and Remote Sensing of Environment, alongside open Southeast Asian multimodal benchmarks.'
+  roles: 'Open to fully funded PhD programmes and research collaborations worldwide.'
+  notes: >-
+    I am Vicky Feliren. My research sits at the intersection of sequential
+    decision-making under uncertainty, conformal calibration, and multimodal AI
+    reliability. Before returning to postgraduate research at Monash University,
+    where I completed my Master of Data Science with a 4.0 GPA, I spent several
+    years deploying ML systems in banking, remote sensing, and enterprise
+    forecasting. Those real deployments motivate my core scientific question:
+    when an agent’s actions change the evidence it sees next, how should
+    uncertainty govern when it acts, gathers more evidence, or defers to a human?
+
+motivation:
+  title: 'Real deployment failures shaped every research question I pursue.'
+  lead: 'Production banking, satellite sensor shifts, and Southeast Asian benchmarks exposed where confident models fail silently.'
+  conclusion: 'Each environment made the cost of miscalibrated confidence concrete.'
+  caption: 'Editorial illustration of the settings behind my research. Roles overlapped in time.'
+  milestones:
+    - dates: '2021–2023'
+      organisation: 'Production Banking ML'
+      title: 'Costly errors at scale'
+      description: 'High-volume biometrics and regulated credit showed why accuracy without calibration is fragile.'
+    - dates: '2022–2025'
+      organisation: 'Monash University'
+      title: 'Distribution and sensor shift'
+      description: 'First-author flood segmentation tested zero-shot transfer from 10m Sentinel-2 to 3m PlanetScope.'
+    - dates: '2024–2026'
+      organisation: 'SEACrowd Collective'
+      title: 'Hidden cultural blind spots'
+      description: 'Co-led 100+ annotators across 11 countries, exposing gaps in English-centric VLM benchmarks.'
+    - dates: '2025–2026'
+      organisation: 'Uncertainty & AI Safety'
+      title: 'Calibrated stopping rules'
+      description: 'Developed route-level conformal prediction (ENCP), multilingual VLM steering, and goal-hijack probes.'
+  notes: >-
+    My research trajectory grew directly out of deployment pain points. In
+    banking, silent overconfidence carries regulatory and financial cost. At
+    Monash, mapping floods across sensors showed how quickly models degrade
+    under resolution shift. With SEACrowd across eleven Southeast Asian
+    countries, we documented how mainstream multimodal evaluations miss local
+    languages and cultural context. That led directly to my current focus on
+    calibrated stopping rules and mechanistic reliability signals.
+
+encp:
+  title: 'ENCP calibrates uncertainty across whole navigation routes.'
+  name: 'Episode-Normalised Conformal Prediction (ENCP)'
+  status: 'First author · arXiv:2609.17499 · MDataSc Thesis (2026)'
+  problem: 'In sequential navigation, one confident wrong turn alters every future observation.'
+  contribution: 'I rescaled step scores and calibrated the maximum score per episode to establish route-level help-seeking thresholds.'
+  scope: 'Evaluated across 4 VLN policies, 3 nonconformity scores, and 2 benchmarks (R2R and REVERIE).'
+  metric_label: 'Navigation route success'
+  baseline: 71.2
+  assisted: 91.1
+  ask_rate: 32.3
+  baseline_label: 'Without help'
+  assisted_label: 'With simulated help'
+  ask_label: 'Of steps requested help'
+  result_context: 'DUET on R2R · Perfect simulated oracle assistant'
+  limit: 'Finite-sample coverage requires exchangeability across calibration and test episodes. Distribution shift requires re-checking this assumption.'
+  experiment_limit: 'Assisted success is an empirical simulation result; the formal coverage guarantee applies to calibrated thresholds rather than post-intervention trajectories.'
+  paper: 'https://arxiv.org/abs/2609.17499'
+  experiment: 'https://arxiv.org/html/2609.17499v1#S6.SS3'
+  project: '/encp-vln/'
+  notes: >-
+    ENCP is my first-author preprint and master’s thesis contribution. Standard
+    step-level conformal methods break when actions induce temporal dependence
+    along a trajectory. By rescaling step uncertainty scores and calibrating
+    over the episode maximum, ENCP retains a clean finite-sample route
+    interpretation under episode exchangeability. In a separate simulated
+    help-seeking experiment with DUET on R2R, route success rose from 71.2% to
+    91.1% while querying assistance on 32.3% of steps. I state both the
+    exchangeability assumption and the simulation boundary explicitly.
+
+pillars:
+  title: 'Three empirical pillars across multilingual safety, regional VLMs, and Earth observation.'
+  metadata: 'Peer-reviewed publications, open benchmarks, and AI safety studies'
+  items:
+    - tag: 'Apart Research APAC Winner · 2026'
+      title: 'Multilingual VLM cross-modal conflict'
+      metric: '10,260 tests · 0.92 probe'
+      summary: 'Co-first author auditing 9 open VLMs across English, Hindi, and Telugu under conflicting captions and images.'
+      detail: 'Residual-stream probes decode conflict at 0.92 accuracy in Telugu; an English-fit steering vector cuts text overrides to zero on abstention-amenable models.'
+      href: '/usecases/multilingual-vlm-crossmodal-conflict/'
+      link_label: 'Read conflict study'
+    - tag: 'ACL 2025 · ACL 2026 · AACL-IJCNLP 2026'
+      title: 'Southeast Asian multimodal benchmarks and probes'
+      metric: '1.28M images · AUC 0.998'
+      summary: 'Data pipeline lead on SEA-VL (11 languages, 100+ annotators), diffusion lead on GG-EZ (>98% global retention), and CommonLID contributor.'
+      detail: 'Also built Goal Hijack Probe on Qwen2.5 hidden states with conformal false-alarm calibration (deconfounded AUC 0.998, benign FPR 0.029).'
+      href: '/usecases/sea-vl-benchmark/'
+      link_label: 'Read SEA-VL case'
+    - tag: 'IEEE GRSL Q1 · RSE IF 11.4 · Patent'
+      title: 'Multispectral Earth observation deep learning'
+      metric: '0.815 IoU · 37 global sites'
+      summary: 'First author of ProCANet (progressive cross-attention for RGB and NIR flood mapping; 6,112 km² zero-shot PlanetScope transfer).'
+      detail: 'Co-authored global mining segmentation using the NASA/IBM Prithvi foundation model and invented patented pond-detection method IDS000010594.'
+      href: '/usecases/procaenet-flood-segmentation/'
+      link_label: 'Read ProCANet case'
+  footer_note: 'All publications, code, and limitations are documented openly on the Research page.'
+  notes: >-
+    Alongside ENCP, my research spans three complementary empirical pillars.
+    First, multilingual AI safety: our Asia-Pacific winning Apart Research study
+    ran 10,260 evaluations across nine VLMs and showed that conflict signals are
+    linearly decodable and steerable across languages. Second, open regional
+    benchmarks with SEACrowd published at ACL and AACL-IJCNLP, paired with my
+    conformal goal-hijack probing work. Third, multispectral Earth observation
+    published as first author in IEEE GRSL and co-authored in Remote Sensing of
+    Environment.
+
+record:
+  title: 'Independent research execution from formulation to peer review.'
+  proofs:
+    - title: 'Academic foundation'
+      evidence: 'MDataSc (Monash University, GPA 4.0/4.0, WAM 84.769) and BCompSc (Monash, NTU Singapore exchange).'
+      contribution: 'BlueDot Technical AI Safety cohort (2026); Monash Inaugural Welcome Scholarship recipient.'
+      href: '/cv/?view=academic'
+      label: 'View Academic CV'
+    - title: 'Open science and consortia'
+      evidence: 'Coordinated 100+ annotators across 11 countries (SEACrowd) and 500+ GB pipelines (Monash, UQ, UCL, Nottingham).'
+      contribution: 'Comfortable building clean datasets, ablations, and reproducible codebases across distributed labs.'
+      href: '/research/'
+      label: 'Explore publications'
+    - title: 'Scholarly service and talks'
+      evidence: 'IEEE IGARSS 2026 reviewer, Monash PGIE industry judge, IISF 2024 Most Visionary Research award.'
+      contribution: 'Presented research at AI Safety India, Monash University, Bank Indonesia, and Bina Nusantara University.'
+      href: 'https://scholar.google.com/citations?user=R2LVQ7AAAAAJ&hl=en'
+      label: 'Google Scholar'
+  growth_title: 'Open doctoral research agenda'
+  growth: 'Calibrated decision-making, abstention, and tool-use reliability for sequential multimodal agents under distribution shift.'
+  action: 'Investigating how internal model representations and conformal bounds can work together when agent actions shift future evidence.'
+  meta_summary: 'ORCID 0000-0003-3306-8426 · ACL Anthology · IEEE Xplore · Semantic Scholar'
+  notes: >-
+    For a professor or research director evaluating lab fit, I bring both
+    independent formulation and strong research engineering. I have coordinated
+    international annotation efforts, built multi-hundred-gigabyte geospatial
+    pipelines, reviewed for IEEE IGARSS, and written first-author theory and
+    empirical papers. My open research agenda focuses on uniting internal model
+    signals with finite-sample calibration for sequential multimodal agents.
+
+collaboration:
+  title: 'How I contribute to a research group in the first year.'
+  lead: 'A realistic research rhythm for doctoral supervision, visiting research, or joint publications.'
+  periods:
+    - days: 'M1–3'
+      unit: 'Months'
+      title: 'Scope and reproduce'
+      actions:
+        - 'Align with the lab’s core agenda, open benchmarks, and theoretical assumptions.'
+        - 'Reproduce key baselines and audit confounds or calibration failures.'
+      output: 'Shared research memo and clean reproducible baseline.'
+    - days: 'M4–6'
+      unit: 'Months'
+      title: 'Method and stress tests'
+      actions:
+        - 'Develop a grounded method combining uncertainty calibration with agent or probe signals.'
+        - 'Run controlled ablations across shift, multilingual, and failure-case regimes.'
+      output: 'Defensible empirical results with honest boundary conditions.'
+    - days: 'M7–12'
+      unit: 'Months'
+      title: 'Publish and release'
+      actions:
+        - 'Draft a peer-reviewed submission targeting top ML, NLP, or AI safety venues.'
+        - 'Release reproducible code, datasets, and evaluation suites for the community.'
+      output: 'Submitted manuscript and open-source research artefacts.'
+  closing: 'Exploring a PhD candidate, visiting researcher, or joint study? Let’s talk.'
+  notes: >-
+    In a doctoral or research collaboration, I start by reproducing the group’s
+    key baselines and checking hidden confounds in the evaluation protocol. Over
+    months four to six, I iterate on a tightly scoped method with controlled
+    ablations and explicit assumption checks. By the end of the first year, the
+    goal is a well-validated submission and open, reproducible artefacts.

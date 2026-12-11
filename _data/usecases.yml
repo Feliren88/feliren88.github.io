@@ -25,12 +25,18 @@ featured_summaries:
     method: I trained a classifier on internal model signals. Then I used harmless prompts to set a false-alarm threshold.
     evidence: The original threshold flagged 25.8% of harmless prompts in a new format. Adding representative calibration inputs reduced the overall rate to 4.5%.
     limit: These tests use 1 model family and template-based attacks. Moreover, a classifier using only prompt text nearly matched the internal detector.
-  biometric-authentication-credit-scoring:
-    hook: Face verification and OJK-auditable credit scoring for a bank, serving 1M+ requests a day at 99.99% uptime.
-    problem: A major Indonesian bank needed fast face verification on CPUs during national login surges. It also needed fair credit models for borrowers with little credit history.
-    method: I optimised MobileNet with Intel OpenVINO and load-tested it with JMeter. I turned logistic credit models into scorecards OJK auditors could read, with SHAP fairness checks.
-    evidence: The service handled 1M+ requests a day at 99.99% availability and 90% verification accuracy. Over a 6-month client window, approval efficiency rose 35% and defaults fell 25%.
-    limit: I delivered this as Lead ML Engineer for an unnamed bank. The figures come from the client's monitoring in production.
+  biometric-authentication-ekyc:
+    hook: Face biometric e-KYC verification and anti-spoofing for Tier-1 banking, serving 1M+ requests a day at 99.99% uptime on CPUs.
+    problem: A Tier-1 Indonesian bank needed fast, spoof-resistant face e-KYC on CPUs during national login and onboarding surges.
+    method: I optimised MobileNet with Intel OpenVINO for CPU inference and designed synchronous and asynchronous JMeter load tests across verification, anti-spoofing, and liveness modules.
+    evidence: The service supported 1M+ daily inferences at 99.99% availability and 90% verification accuracy. Reproducibility and CI/CD standards also scaled across 5+ products.
+    limit: Delivered as Lead ML Engineer for an anonymised Tier-1 bank. Availability and throughput figures come from production monitoring.
+  alternative-credit-scoring-paylater:
+    hook: OJK-auditable PayLater credit scoring built from alternative mobile phone features, lifting approval efficiency 35% and cutting defaults 25%.
+    problem: A PayLater application needed to score thin-file borrowers who lacked formal credit bureau histories, while meeting OJK explainability and fairness audit rules.
+    method: I engineered alternative features from mobile transaction patterns, behaviour records, and device signals, tracked experiments in MLflow, and converted logistic models into points-based scorecards with SHAP fairness checks.
+    evidence: Over a 6-month client-monitored window, loan approval efficiency rose 35% and the default rate fell 25% compared with the prior baseline.
+    limit: Delivered as Lead ML Engineer for an anonymised PayLater service. Absolute portfolio volume remains confidential under NDA.
   share-of-voice-forecasting:
     hook: For a Fortune 500 client, I replaced late monthly spreadsheets with calibrated forecast ranges in 6 APAC markets.
     problem: Regional media directors waited 3 to 4 weeks for spreadsheets that only looked backwards. They had no uncertainty bounds they could defend when allocating budget.
@@ -87,90 +93,65 @@ categories:
 
     '
 usecases:
-- id: biometric-authentication-credit-scoring
-  title: Biometric authentication and alternative credit scoring at scale
+- id: biometric-authentication-ekyc
+  title: Face biometric e-KYC verification for Tier-1 banking
   category: production
   tags:
   - Biometrics
+  - e-KYC
   - Face Verification
   - Anti-Spoofing
   - Liveness Detection
-  - Credit Scoring
-  - Fintech
+  - OpenVINO
   - MLOps
-  - Regulatory Compliance
+  - Banking
   venue: Senior Data Scientist / ML Engineer (2021 to 2023)
   role: Lead ML Engineer (promoted to Senior within 12 months)
   keywords:
   - Face biometrics
+  - Tier-1 banking e-KYC
   - Anti-spoofing
   - Liveness detection
-  - Credit scoring
-  - OJK compliance
-  - MLflow
-  - Financial inclusion
+  - Intel OpenVINO
+  - JMeter load testing
+  - MLOps
   hook: |-
-    The face verification service handled more than 1 million daily inferences at
-    99.99% uptime. The credit scores covered borrowers with little formal history.
+    I built and optimised a CPU face biometric e-KYC verification service for
+    Tier-1 banking. It supported more than 1 million daily inferences at 99.99%
+    availability during national login and onboarding surges.
   situation: |-
-    A major Indonesian bank needed face-based identity checks that could handle
-    national login peaks. It also wanted to assess borrowers with little credit
-    bureau history for conventional scoring. Moreover, Indonesia’s regulator, OJK,
-    requires deployed credit models to document how decisions work and whether
-    they treat groups fairly.
+    A Tier-1 Indonesian bank relied on remote face e-KYC to onboard new
+    customers and verify high-volume logins without branch visits. Verification
+    latency had to stay tightly bounded on CPU infrastructure even during
+    nationwide traffic peaks.
   complication: |-
-    Attackers use printed photos, replayed videos, and 3D masks to defeat
-    face-based identity checks. Detection had to run on CPUs within strict
-    response-time limits. Moreover, the service handled more than 1 million
-    requests a day. The credit model also had to explain its decisions to OJK
-    auditors without specialist knowledge. Therefore, it needed records of
-    fairness across demographic groups.
+    Attackers routinely target banking e-KYC pipelines with printed photos,
+    replayed videos, and 3D masks. Running face matching, anti-spoofing, and
+    liveness checks concurrently on CPUs risked tail-latency spikes and service
+    timeouts at over 1 million daily requests. Moreover, production teams needed
+    repeatable model builds and load benchmarks before shipping updates.
   resolution:
-    biometrics: |-
-      I deployed MobileNet under Intel OpenVINO and optimised it for CPU
-      inference. The service achieved 90% verification accuracy at 99.99% uptime
-      through login peaks of 1M+ daily inferences. Then I designed JMeter tests
-      for synchronous and asynchronous request loads. These covered requests
-      that wait for responses and requests that allow other work to continue.
-      These tests established production response-time benchmarks and found
-      bottlenecks before deployment.
-
-      Moreover, I tested modules that detect fake faces and ask users to prove
-      they are present. Both modules faced synchronous and asynchronous request
-      loads.
-    credit_scoring: |-
-      I tracked all credit scoring experiments with MLflow. This recorded model
-      settings, registered models, and versioned metrics. Then I shipped a
-      scorecard that OJK auditors could interpret. I converted logistic
-      regression, which estimates outcome probabilities, into a points-based
-      format. Moreover, I documented SHAP feature importance for the fairness
-      review. SHAP estimates how each input contributes to a model’s result.
-
-      The model used transaction patterns, behaviour records, and device
-      signals. These supported borrowers with little credit history who had
-      previously lacked access to formal credit markets. Then I validated the
-      model against a 6-month window monitored by the client. Compared with the
-      prior baseline, loan approval efficiency increased by 35%. Moreover, the
-      default rate fell by 25%.
-    mlops: |-
-      I set standards for repeatable results through fixed random seeds, pinned
-      configurations, and benchmarks against earlier versions. These standards
-      were adopted across 5+ products. Moreover, I built a scalable serverless
-      clustering API on AWS using Kubernetes, scikit-learn, and MLflow. It
-      grouped data for an analytics platform. The client reported a 40% increase
-      in business leads.
-
-      I also set internal code-review standards and standards for automated ML
-      pipelines. These reduced friction when teams moved research into
-      production across the company.
-    hr_analytics: |-
-      I led an HR analytics project using PrestoDB and Metabase. This improved
-      productivity measurement by 50% for the internal operations team.
+    biometric_inference: |-
+      I deployed MobileNet under Intel OpenVINO and optimised inference graphs
+      for CPU hardware. The e-KYC verification service achieved 90% verification
+      accuracy at 99.99% availability through national peaks of 1M+ daily
+      inferences.
+    anti_spoofing_and_load_testing: |-
+      I designed JMeter load suites covering both synchronous requests that wait
+      for immediate responses and asynchronous processing queues. Both face
+      anti-spoofing and liveness detection modules were benchmarked under peak
+      concurrency to isolate bottlenecks before production rollout.
+    mlops_and_platform_standards: |-
+      I established reproducibility standards using fixed random seeds, pinned
+      configurations, and automated version benchmarks adopted across 5+
+      products. I also built a serverless clustering API on AWS with Kubernetes,
+      scikit-learn, and MLflow that drove a 40% client-reported increase in
+      business leads, plus a PrestoDB and Metabase workflow that improved
+      internal productivity reporting by 50%.
   tech_stack:
     frameworks:
     - PyTorch
     - scikit-learn
-    - XGBoost
     inference:
     - Intel OpenVINO
     - MobileNet
@@ -190,25 +171,17 @@ usecases:
     database:
     - MySQL
     - PrestoDB
-    explainability:
-    - SHAP
-    - Scorecard (logistic regression)
   metrics:
     daily_inferences: 1M+
     uptime_pct: 99.99
     verification_accuracy_pct: 90.0
-    loan_approval_efficiency_improvement_pct: 35
-    default_rate_reduction_pct: 25
-    business_leads_increase_pct: 40
-    productivity_boost_pct: 50
-    time_to_market_reduction_pct: 30
     products_impacted: 5
-    promotion_months: 12
+    time_to_market_reduction_pct: 30
   impact: |-
-    The credit system expanded access for borrowers with too little bureau history
-    while meeting OJK requirements. Moreover, the face-checking service protected
-    millions of users from fake-face attacks at 99.99% availability. This matched
-    the service availability commitment of a Tier 4 data centre for ML inference.
+    The face e-KYC service protected millions of Tier-1 banking users against
+    presentation attacks while sustaining 99.99% availability on CPU servers.
+    Standardising automated load tests and reproducibility practices also cut
+    research-to-production friction across 5+ internal products.
   work_type: Production banking system
   domains:
   - financial-services
@@ -216,14 +189,112 @@ usecases:
   - production-ml
   - computer-vision
   - ai-reliability-safety
-  ownership_note: Lead ML Engineer, promoted to Senior within 12 months. Owned CPU inference optimisation, JMeter synchronous/asynchronous load benchmarking, credit scorecard conversion, SHAP fairness documentation, and MLOps reproducibility standards adopted across 5+ products.
-  tradeoffs: Chose MobileNet optimised with Intel OpenVINO on CPUs over heavier GPU backbones to meet strict bank latency and infrastructure cost limits during 1M+ daily login peaks. Converted probabilistic credit outputs into a points-based scorecard paired with SHAP attributions so non-specialist OJK auditors could inspect every decision factor.
-  limitations: Completed commercial banking engagement; client identity and absolute portfolio values remain confidential. Reported credit efficiency (+35%) and default reduction (-25%) were measured over the client-monitored 6-month post-deployment window.
+  ownership_note: Lead ML Engineer, promoted to Senior within 12 months. Owned OpenVINO CPU inference optimisation, anti-spoofing and liveness evaluation, synchronous and asynchronous JMeter load benchmarking, and MLOps reproducibility standards adopted across 5+ products.
+  tradeoffs: Selected MobileNet optimised with Intel OpenVINO on CPUs over heavier GPU backbones so the Tier-1 bank could meet strict latency and infrastructure budgets during 1M+ daily traffic surges. Stress-tested both synchronous and asynchronous request paths before launch to prevent cascading timeouts.
+  limitations: Completed Tier-1 banking e-KYC deployment; bank identity and exact hardware cluster sizing remain confidential under NDA. Reported availability (99.99%) and daily request volume (1M+) come from production service monitoring.
   related_solutions:
   - label: Production ML & AI Engineering
     href: "/solutions/#production-ml-engineering"
   - label: Computer Vision & Multimodal AI
     href: "/solutions/#computer-vision-multimodal"
+  - label: AI Reliability & Evaluation
+    href: "/solutions/#ai-reliability-evaluation"
+- id: alternative-credit-scoring-paylater
+  title: Alternative credit scoring for a PayLater application
+  category: production
+  tags:
+  - Credit Scoring
+  - PayLater
+  - Alternative Data
+  - Fintech
+  - SHAP
+  - OJK Compliance
+  - MLflow
+  venue: Senior Data Scientist / ML Engineer (2021 to 2023)
+  role: Lead ML Engineer
+  keywords:
+  - PayLater credit scoring
+  - Alternative mobile features
+  - Thin-file underwriting
+  - OJK compliance
+  - Points-based scorecard
+  - SHAP fairness
+  - MLflow
+  hook: |-
+    I built an OJK-auditable credit scoring service for a PayLater application
+    using alternative mobile phone features. Over a 6-month client window,
+    approval efficiency rose 35% and defaults fell 25%.
+  situation: |-
+    A PayLater consumer finance service needed to evaluate loan applications
+    from borrowers with little or no formal credit bureau history. Traditional
+    bureau-only underwriting either rejected creditworthy thin-file applicants
+    or exposed the portfolio to avoidable defaults.
+  complication: |-
+    Mobile phone alternative signals are noisy, sparse, and sensitive to privacy
+    and fairness constraints. At the same time, Indonesia’s financial regulator,
+    OJK, requires deployed credit scoring models to be transparent to
+    non-specialist auditors and checked for disparate impact across demographic
+    groups. Black-box models alone could not pass regulatory review cleanly.
+  resolution:
+    alternative_feature_engineering: |-
+      I built application scoring features from consented mobile phone signals,
+      combining transaction patterns, behavioural indicators, and device
+      signals. Feature pipelines were structured to handle thin-file applicants
+      consistently without relying on bureau depth.
+    ojk_auditable_scorecard: |-
+      I tracked every experiment, parameter set, and versioned metric in MLflow.
+      To satisfy OJK review requirements, I converted calibrated logistic
+      regression outputs into an interpretable points-based credit scorecard.
+      Auditors and risk officers could inspect how every score band contributed
+      to an approval or decline decision.
+    fairness_and_validation: |-
+      I generated SHAP feature attributions and demographic fairness checks to
+      document group-level model behaviour before production rollout. The
+      production service was then monitored against the previous baseline across
+      a 6-month client evaluation window.
+  tech_stack:
+    frameworks:
+    - Python
+    - scikit-learn
+    - XGBoost
+    explainability:
+    - SHAP
+    - Points-based scorecard (logistic regression)
+    mlops:
+    - MLflow
+    - Docker
+    - Kubernetes
+    cloud:
+    - AWS (S3
+    - EC2
+    - SageMaker)
+    database:
+    - MySQL
+    - PrestoDB
+  metrics:
+    loan_approval_efficiency_improvement_pct: 35
+    default_rate_reduction_pct: 25
+    validation_window_months: 6
+  impact: |-
+    The PayLater scoring service expanded credit access for thin-file mobile
+    borrowers while reducing portfolio risk. Compared with the prior baseline
+    over a 6-month client-monitored window, loan approval efficiency rose 35%
+    and the default rate fell 25%, with full OJK auditability preserved.
+  work_type: Production fintech system
+  domains:
+  - financial-services
+  - enterprise-ai
+  - production-ml
+  - decision-intelligence
+  - ai-reliability-safety
+  ownership_note: Lead ML Engineer. Owned alternative mobile feature modelling, MLflow experiment tracking, logistic-to-scorecard conversion, SHAP demographic fairness documentation, and 6-month production validation.
+  tradeoffs: Converted calibrated logistic regression probabilities into a points-based scorecard paired with SHAP attributions instead of deploying an opaque black-box ensemble alone. That trade-off kept predictive performance strong on mobile alternative signals while enabling non-specialist OJK auditors and credit risk committees to inspect every factor.
+  limitations: Completed PayLater production engagement; client identity and absolute loan portfolio values remain confidential under NDA. Reported approval efficiency (+35%) and default reduction (-25%) were measured over the client-monitored 6-month post-deployment window.
+  related_solutions:
+  - label: Production ML & AI Engineering
+    href: "/solutions/#production-ml-engineering"
+  - label: AI Governance & Responsible AI
+    href: "/solutions/#ai-governance-advisory"
   - label: AI Reliability & Evaluation
     href: "/solutions/#ai-reliability-evaluation"
 - id: share-of-voice-forecasting

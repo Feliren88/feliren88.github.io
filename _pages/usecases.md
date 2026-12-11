@@ -34,10 +34,10 @@ extra_css: /css/portfolio-modern.css
   <section class="mp-section" id="featured-cases" aria-labelledby="uc-featured-title">
     <header class="mp-section-head">
       <div><h2 id="uc-featured-title">Featured cases</h2></div>
-      <p>These 6 cover banking call-centre AI agents, biometric authentication, APAC media forecasting, payment fraud, flood mapping, and multilingual AI safety.</p>
+      <p>These 7 cover banking call-centre AI agents, Tier-1 banking face e-KYC, PayLater alternative credit scoring, APAC media forecasting, payment fraud, flood mapping, and multilingual AI safety.</p>
     </header>
     <div class="uc-feature-list">
-      {% assign featured_ids = 'banking-call-center-agentic-ai,biometric-authentication-credit-scoring,share-of-voice-forecasting,fraud-detection-pipeline,procaenet-flood-segmentation,multilingual-vlm-crossmodal-conflict' | split:',' %}
+      {% assign featured_ids = 'banking-call-center-agentic-ai,biometric-authentication-ekyc,alternative-credit-scoring-paylater,share-of-voice-forecasting,fraud-detection-pipeline,procaenet-flood-segmentation,multilingual-vlm-crossmodal-conflict' | split:',' %}
       {% for featured_id in featured_ids %}
       {% assign uc = site.data.usecases.usecases | where:'id',featured_id | first %}
       {% assign banner = site.data.uc_banners[uc.id] %}

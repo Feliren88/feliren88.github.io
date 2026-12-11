@@ -1,0 +1,201 @@
+# Consulting Career Walking Deck — Independent AI Scientist & Consultant
+# Target audience: CEOs, CTOs, Heads of AI, enterprise buyers, founders, and government teams.
+
+track_label: 'Consulting · Independent AI Scientist & Consultant'
+audience_tag: 'For direct clients and advisory'
+
+intro:
+  title: 'I turn complex AI into systems that work in production.'
+  lead: 'Independent AI Scientist and Consultant helping organisations scope, build, evaluate, and govern dependable AI systems.'
+  location: 'Jakarta · APAC & Global'
+  role_line: 'Independent AI Scientist & Consultant'
+  personal: 'Direct senior execution without agency handoffs. Working with enterprise, startup, government, and research teams.'
+  roles: 'Available for scoped AI builds, technical audits, architecture reviews, and executive workshops.'
+  notes: >-
+    I work independently with leadership and engineering teams who want AI to
+    create measurable operational value without brittle prototypes or agency
+    overhead. Over the past five years, I have built production banking ML,
+    US$1.1M call-centre AI agent workflows, multi-market APAC forecasting, and
+    patented satellite AI. Every engagement starts with one real business
+    decision and ends with working systems, honest limits, and clean handoff.
+
+client_proof:
+  title: 'Delivered impact across banking, Fortune 500 APAC, and public sector.'
+  lead: 'Production systems, forecasting engines, and patented AI I have built under real commercial and regulatory constraints.'
+  metrics:
+    - value: 'US$1.1M'
+      label: 'Banking call-centre AI agents'
+      detail: 'End-to-end LangGraph workflows with curated policy RAG, tool guards, and specialist handoff.'
+    - value: '1M+ / day'
+      label: 'Tier-1 e-KYC & PayLater ML'
+      detail: 'CPU face e-KYC (99.99% uptime) plus a separate PayLater mobile credit scorecard (+35% efficiency, -25% defaults).'
+    - value: '6 markets'
+      label: 'APAC enterprise forecasting'
+      detail: 'Calibrated Share of Voice ranges with SHAP drivers (-40% reporting latency, +30% faster planning).'
+    - value: '1 patent'
+      label: 'Patented vision and geospatial AI'
+      detail: 'Issued Patent IDS000010594 plus satellite pipelines turning weeks of GIS mapping into hours.'
+  milestones:
+    - dates: 'Finance & Banking'
+      stage: 'Regulated AI'
+      title: 'Audit-ready delivery'
+      description: 'Built Tier-1 face e-KYC, OJK-auditable PayLater scorecards, sub-second fraud checks, and banking agents.'
+    - dates: 'Enterprise APAC'
+      stage: 'Decision Intelligence'
+      title: 'Defensible forecasts'
+      description: 'Delivered split-conformal forecast intervals and 2-week executive sprints across media and finance.'
+    - dates: 'Agri & Climate'
+      stage: 'Geospatial & Vision'
+      title: 'Automated monitoring'
+      description: 'Replaced manual coastal and flood surveys with multi-temporal multispectral satellite models.'
+    - dates: 'Public & Governance'
+      stage: 'Policy & Enablement'
+      title: 'Responsible adoption'
+      description: 'Delivered civic forecasting, Bank Indonesia data-privacy talks, and ASEAN AI regulation commentary.'
+  conclusion: 'Client identities and proprietary figures remain protected under NDA.'
+  notes: >-
+    Before discussing how we could work together, here is concrete evidence of
+    what I have delivered. I built end-to-end AI agent workflows in a US$1.1M
+    banking call-centre automation programme. I shipped banking biometric
+    verification handling over a million daily requests at 99.99% availability
+    alongside regulator-auditable credit scoring. I built conformal forecasting
+    across six APAC markets for a Fortune 500 client, cutting reporting latency
+    by 40%, and developed the satellite detection pipeline behind Issued Patent
+    IDS000010594.
+
+offerings:
+  title: 'Six focused ways organisations engage me directly.'
+  lead: 'Every engagement targets one high-value decision or workflow, scoped around your data, constraints, and existing team.'
+  items:
+    - num: '01'
+      title: 'Agentic AI & RAG workflows'
+      detail: 'Stateful LangGraph agents, curated document grounding, typed tool boundaries, LangSmith trace audit, and human escalation rules.'
+      href: '/solutions/#agentic-ai-workflows'
+    - num: '02'
+      title: 'AI reliability & evaluation'
+      detail: 'Failure-mode audits across languages and edge cases, prompt-override stress tests, and calibrated thresholds for human review.'
+      href: '/solutions/#ai-reliability-evaluation'
+    - num: '03'
+      title: 'Production ML engineering'
+      detail: 'Moving prototypes into fast, maintainable cloud services on GCP or AWS with latency optimisation, MLOps, and runbooks.'
+      href: '/solutions/#production-ml-engineering'
+    - num: '04'
+      title: 'Forecasting & decision intelligence'
+      detail: 'Demand, media, and liquidity forecasts with tested uncertainty intervals and executive SHAP driver explanations.'
+      href: '/solutions/#forecasting-decision-intelligence'
+    - num: '05'
+      title: 'Computer vision & geospatial AI'
+      detail: 'Visual inspection, CPU-optimised vision, VLM adaptation, and multispectral satellite monitoring pipelines.'
+      href: '/solutions/#computer-vision-multimodal'
+    - num: '06'
+      title: 'AI governance & team training'
+      detail: 'ASEAN AI compliance readiness, audit-ready model cards, executive briefings, and hands-on ML engineering workshops.'
+      href: '/solutions/#ai-governance-advisory'
+  footer_note: 'Scope, timeline, and deliverables are agreed upfront before engineering starts.'
+  notes: >-
+    Clients typically bring me in across six focused areas. For teams building
+    with LLMs, I architect stateful LangGraph agents and evaluation suites that
+    prevent silent failures. For analytics and operations leaders, I build
+    production ML services, calibrated forecasting pipelines, and computer
+    vision systems. For leadership and risk teams across Southeast Asia, I also
+    run practical AI governance assessments and technical workshops.
+
+flagship_delivery:
+  title: 'How disciplined architecture reduces risk in high-value AI builds.'
+  metadata: 'Illustrative system blueprints from delivered enterprise engagements'
+  cards:
+    - badge: 'Agentic AI · US$1.1M enterprise programme'
+      title: 'Banking call-centre automation with human handoff'
+      image: '/assets/img/usecases/banking-call-center-agentic-ai.webp'
+      image_light: '/assets/img/usecases/banking-call-center-agentic-ai-light.webp'
+      alt: 'Architecture diagram for banking call-centre AI agents with LangGraph routing, policy RAG, LangSmith tracing, and human handoff.'
+      summary: 'Replaced fragile single-prompt chat attempts with an auditable LangGraph workflow grounded in curated bank policy and typed service tools.'
+      points:
+        - 'High-risk intents and missing evidence route cleanly to human specialists with a full case summary.'
+        - 'Every router decision and tool call is logged in LangSmith for compliance review.'
+      href: '/usecases/banking-call-center-agentic-ai/'
+      link_label: 'Inspect agentic case'
+    - badge: 'Decision Intelligence · 6 APAC markets'
+      title: 'Multi-market forecasting with tested uncertainty ranges'
+      image: '/assets/img/usecases/share-of-voice-forecasting.webp'
+      image_light: '/assets/img/usecases/share-of-voice-forecasting-light.webp'
+      alt: 'Architecture diagram for Share of Voice forecasting with BigQuery, dbt, XGBoost, split-conformal intervals, and planning dashboards.'
+      summary: 'Replaced late monthly spreadsheets with automated BigQuery, dbt, XGBoost, and split-conformal intervals so teams defend budgets with data.'
+      points:
+        - 'Expanded from 1 to 3 countries in 2 months; cut reporting latency 40% and sped planning 30%.'
+        - 'SHAP feature attribution gave commercial leads transparent driver explanations.'
+      href: '/usecases/share-of-voice-forecasting/'
+      link_label: 'Inspect forecasting case'
+  footer_note: 'Every engagement delivers working code plus explicit documentation of where models stop working.'
+  notes: >-
+    Here are two concrete system patterns clients value most. On the left,
+    stateful banking call-centre AI agents built with explicit routing,
+    policy-grounded retrieval, and structured human escalation so automation
+    never outruns compliance. On the right, calibrated multi-market forecasting
+    combining automated data pipelines, gradient boosting, split-conformal
+    intervals, and executive driver views so business teams see both the
+    forecast and its uncertainty.
+
+credibility:
+  title: 'Independent validation across regulation, engineering, and science.'
+  proofs:
+    - title: 'Governance & central-bank talks'
+      evidence: 'Invited speaker at Bank Indonesia on data privacy and analytics; quoted in The Business Times and Tech in Asia.'
+      contribution: 'Turns emerging ASEAN AI rules into concrete model cards, privacy controls, and audit trails.'
+      href: '/solutions/#speaking-evidence'
+      label: 'View talks and press'
+    - title: 'International recognition'
+      evidence: 'Apart Research AI Safety APAC Winner (2026), Microsoft Azure APAC Champion, Cambridge Top 3, UC Berkeley Track Winner.'
+      contribution: 'Repeated independent proof of shipping working AI systems under strict evaluation criteria.'
+      href: '/experience/#speaking-posters'
+      label: 'View awards and posters'
+    - title: 'Direct senior depth'
+      evidence: 'Published in ACL, IEEE GRSL, and Remote Sensing of Environment; Issued Patent IDS000010594; MDataSc GPA 4.0/4.0.'
+      contribution: 'You work directly with the scientist and engineer building the system, without junior handoffs.'
+      href: '/solutions/'
+      label: 'Explore all 8 offerings'
+  growth_title: 'Best-fit client engagements'
+  growth: 'High-stakes AI builds, pre-production reliability audits, technical feasibility sprints, and leadership workshops.'
+  action: 'Ideal when an organisation needs senior technical judgement before committing a large engineering or vendor budget.'
+  meta_summary: 'Enterprise · Startups · Government · Research organisations · APAC & International'
+  notes: >-
+    Why work with an independent AI scientist rather than a large agency? First,
+    you work directly with the senior builder who scopes, codes, and tests the
+    system. Second, my background combines central-bank and press visibility on
+    AI privacy and governance with peer-reviewed research and international
+    engineering awards. That gives leadership both commercial speed and
+    technical rigour.
+
+engagement:
+  title: 'A transparent three-stage engagement from scope to handoff.'
+  lead: 'Start with a focused diagnostic or build sprint. Every stage ends with artefacts your team owns.'
+  periods:
+    - days: '01'
+      unit: 'Phase'
+      title: 'Scope the decision'
+      actions:
+        - 'Clarify the business decision, data availability, latency or regulatory limits, and success criteria.'
+        - 'Agree fixed scope, timeline, deliverables, and explicit go/no-go checkpoints.'
+      output: 'Written scope, risk register, and baseline plan.'
+    - days: '02'
+      unit: 'Phase'
+      title: 'Build against a baseline'
+      actions:
+        - 'Establish a simple, measurable baseline first before adding model or agent complexity.'
+        - 'Iterate with backtests, trace logging, and stress tests across edge cases.'
+      output: 'Working system, evaluation report, and measured trade-offs.'
+    - days: '03'
+      unit: 'Phase'
+      title: 'Hand over cleanly'
+      actions:
+        - 'Deliver production code, model cards, escalation rules, and team walkthroughs.'
+        - 'Document exactly where the model holds and where human review is required.'
+      output: 'Maintainable capability your team operates independently.'
+  closing: 'Have an AI build, reliability audit, or workshop to discuss? Email me directly.'
+  notes: >-
+    Every independent engagement follows three clear stages. First, we scope the
+    exact decision, data reality, and regulatory constraints before writing
+    code. Second, I establish a simple baseline and iterate transparently with
+    trace logs and evaluation metrics. Third, I hand over working code, model
+    cards, escalation policies, and training so your team owns the system long
+    after the engagement closes.

@@ -238,7 +238,7 @@ try {
     ['home', '/'],
     ['solutions', '/solutions/'],
     ['usecases', '/usecases/'],
-    ['case-banking', '/usecases/biometric-authentication-credit-scoring/'],
+    ['case-banking', '/usecases/biometric-authentication-ekyc/'],
     ['case-apac', '/usecases/share-of-voice-forecasting/'],
     ['case-encp', '/usecases/vln-conformal-prediction/'],
     ['experience', '/experience/'],
@@ -334,7 +334,7 @@ try {
       });
       return results;
     })()`);
-    assert.equal(filterCounts['all'], 23);
+    assert.equal(filterCounts['all'], 24);
     for (const k of ['financial-services', 'enterprise-ai', 'production-ml', 'decision-intelligence', 'computer-vision', 'geospatial-intelligence', 'ai-reliability-safety', 'research-innovation']) {
       assert.ok(filterCounts[k] >= 2, `Filter ${k} should return matching cases, got ${filterCounts[k]}`);
     }

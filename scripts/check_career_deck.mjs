@@ -162,52 +162,78 @@ try {
       async close() { assert.deepEqual(errors.get(sessionId), [], 'The page must not throw JavaScript errors.'); await send('Target.closeTarget', { targetId }); errors.delete(sessionId); loads.delete(sessionId); }
     };
   }
-  const overflow = async p => assert.ok(await p.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), 'The page must fit its viewport.');
-  const p = await page();
+  const decks = [
+    {
+      name: 'industry',
+      path: '/career-deck/',
+      alias: '/career-deck/industry/',
+      pdf: 'vicky-feliren-career-deck.pdf',
+      slides: ['introduction', 'track-record', 'production-systems', 'decision-intelligence', 'how-i-work', 'first-90-days']
+    },
+    {
+      name: 'research',
+      path: '/career-deck/research/',
+      pdf: 'vicky-feliren-career-deck-research.pdf',
+      slides: ['introduction', 'motivation', 'encp', 'pillars', 'record', 'collaboration']
+    },
+    {
+      name: 'consulting',
+      path: '/career-deck/consulting/',
+      pdf: 'vicky-feliren-career-deck-consulting.pdf',
+      slides: ['introduction', 'client-proof', 'offerings', 'flagship-delivery', 'credibility', 'engagement-model']
+    }
+  ];
+
+  const overflow = async (p, label = '') => {
+    const info = await p.evaluate('({sw: document.documentElement.scrollWidth, iw: innerWidth, bad: [...document.querySelectorAll("*")].filter(n => n.getBoundingClientRect().right > innerWidth + 1).slice(0, 5).map(n => n.tagName + "." + n.className + ":" + Math.round(n.getBoundingClientRect().right))})');
+    assert.ok(info.sw <= info.iw + 1, `The page must fit its viewport (${label}): ${JSON.stringify(info)}`);
+  };
+  const p = await page('/career-deck/');
   await p.until("document.body.classList.contains('is-presenting')");
   await p.key('ArrowRight', 39);
-  await p.until("document.querySelector('section.deck-slide.present')?.id === 'journey'");
+  await p.until("document.querySelector('section.deck-slide.present')?.id === 'track-record'");
   await p.click('[data-deck-next]');
-  await p.until("location.hash.includes('research')");
+  await p.until("location.hash.includes('production-systems')");
   await p.reload();
-  await p.until("document.querySelector('section.deck-slide.present')?.id === 'research'");
+  await p.until("document.querySelector('section.deck-slide.present')?.id === 'production-systems'");
   await p.click('[data-deck-previous]');
-  await p.until("document.querySelector('section.deck-slide.present')?.id === 'journey'");
+  await p.until("document.querySelector('section.deck-slide.present')?.id === 'track-record'");
   await p.click('[data-deck-overview]');
   await p.until("document.querySelector('.career-document').classList.contains('overview')");
   await p.key('Escape', 27);
   await p.until("!document.querySelector('.career-document').classList.contains('overview')");
   await p.click('[data-deck-read]');
   await p.until("location.search.includes('view=read') && document.body && !document.body.classList.contains('is-presenting')");
-  assert.ok(await p.evaluate("location.hash.includes('journey')"), 'Mode changes must preserve the current section.');
-  await p.evaluate("document.getElementById('industry').scrollIntoView({behavior:'instant'})");
-  await p.until("location.hash.includes('industry')");
+  assert.ok(await p.evaluate("location.hash.includes('track-record')"), 'Mode changes must preserve the current section.');
+  await p.evaluate("document.getElementById('decision-intelligence').scrollIntoView({behavior:'instant'})");
+  await p.until("location.hash.includes('decision-intelligence')");
   await p.click('[data-deck-present]');
-  await p.until("document.querySelector('section.deck-slide.present')?.id === 'industry'");
+  await p.until("document.querySelector('section.deck-slide.present')?.id === 'decision-intelligence'");
   await overflow(p);
   await p.close();
   console.log('PASS Keyboard, controls, deep links, overview, and reading mode.');
 
-  for (const width of [320, 390, 768, 1024]) {
-    for (const theme of ['light', 'dark']) {
-      const p = await page('/career-deck/?view=read', width, theme);
-      assert.equal(await p.evaluate("[...document.querySelectorAll('section.deck-slide')].filter(n => n.getBoundingClientRect().height > 0).length"), 6);
-      assert.ok(await p.evaluate("[...document.querySelectorAll('section.deck-slide img')].every(n => n.complete && n.naturalWidth > 0)"), 'Artwork must load.');
-      if (width <= 390) {
-        assert.ok(await p.evaluate(`document.querySelector('.deck-intro-copy').getBoundingClientRect().width >= ${width * .7}`), 'Phone copy must use a readable share of the viewport.');
+  for (const deck of decks) {
+    for (const width of [320, 390, 768, 1024]) {
+      for (const theme of ['light', 'dark']) {
+        const p = await page(deck.path + '?view=read', width, theme);
+        assert.equal(await p.evaluate("[...document.querySelectorAll('section.deck-slide')].filter(n => n.getBoundingClientRect().height > 0).length"), deck.slides.length);
+        assert.ok(await p.evaluate("[...document.querySelectorAll('section.deck-slide img')].every(n => n.complete && n.naturalWidth > 0)"), `Artwork must load on ${deck.name}.`);
+        if (width <= 390) {
+          assert.ok(await p.evaluate(`document.querySelector('.deck-intro-copy').getBoundingClientRect().width >= ${width * .7}`), 'Phone copy must use a readable share of the viewport.');
+        }
+        await overflow(p);
+        await p.close();
       }
-      await overflow(p);
-      await p.screenshot(`career-deck-reading-${width}-${theme}`, true);
-      await p.close();
     }
   }
   for (const javascript of [true, false]) {
-    const p = await page('/career-deck/', 390, 'light', javascript);
+    const p = await page('/career-deck/industry/', 390, 'light', javascript);
     assert.equal(await p.evaluate("[...document.querySelectorAll('section.deck-slide')].filter(n => n.getBoundingClientRect().height > 0).length"), 6, 'Phones and browsers without JavaScript must expose all six sections.');
     await overflow(p);
     await p.close();
   }
-  console.log('PASS Responsive reading layouts, both themes, and JavaScript fallback.');
+  console.log('PASS Responsive reading layouts, both themes, and JavaScript fallback across all 3 decks.');
   for (const width of [390, 1280]) {
     const p = await page('/career-deck/one-page/', width);
     assert.equal(await p.evaluate("document.querySelectorAll('[data-summary-proof]').length"), 3);
@@ -216,28 +242,34 @@ try {
     await p.close();
   }
   console.log('PASS One-page summary on mobile and desktop.');
-  for (const size of [[1440, 1000], [1280, 720]]) {
-    const p = await page('/career-deck/', size[0], 'light', true, size[1]);
-    await p.until("document.body.classList.contains('is-presenting')");
-    for (const id of ['introduction', 'journey', 'research', 'industry', 'fit', 'first-90-days']) {
-      await p.evaluate(`location.hash = '/${id}'`);
-      await p.until(`document.querySelector('section.deck-slide.present')?.id === '${id}'`);
-      const clipped = await p.evaluate(`(() => {
-        const slide = document.querySelector('section.deck-slide.present'), box = slide.getBoundingClientRect();
-        return [...slide.querySelectorAll('h1,h2,h3,p,li,figure,footer')].filter(n => {
-          if (!n.getClientRects().length || n.closest('aside.notes')) return false;
-          const r = n.getBoundingClientRect();
-          return r.bottom > box.bottom + 3 || r.right > box.right + 3 || r.left < box.left - 3;
-        }).map(n => n.textContent.slice(0, 80));
-      })()`);
-      if (size[0] === 1440) await p.screenshot(`career-deck-${id}`);
-      assert.deepEqual(clipped, [], `${id} must fit at ${size.join('×')}.`);
+  for (const deck of decks) {
+    for (const size of [[1440, 1000], [1280, 720]]) {
+      const p = await page(deck.path, size[0], 'light', true, size[1]);
+      await p.until("document.body.classList.contains('is-presenting')");
+      for (const id of deck.slides) {
+        await p.evaluate(`location.hash = '/${id}'`);
+        await p.until(`document.querySelector('section.deck-slide.present')?.id === '${id}'`);
+        const clipped = await p.evaluate(`(() => {
+          const slide = document.querySelector('section.deck-slide.present'), box = slide.getBoundingClientRect();
+          return [...slide.querySelectorAll('h1,h2,h3,p,li,figure,footer')].filter(n => {
+            if (!n.getClientRects().length || n.closest('aside.notes')) return false;
+            const r = n.getBoundingClientRect();
+            return r.bottom > box.bottom + 3 || r.right > box.right + 3 || r.left < box.left - 3;
+          }).map(n => n.textContent.slice(0, 80));
+        })()`);
+        if (size[0] === 1440) await p.screenshot(`career-deck-${deck.name}-${id}`);
+        assert.deepEqual(clipped, [], `${deck.name}/${id} must fit at ${size.join('×')}.`);
+      }
+      await p.close();
     }
-    await p.close();
   }
-  console.log('PASS All slides fit desktop and laptop screens.');
+  console.log('PASS All slides across Industry, Research, and Consulting fit desktop and laptop screens.');
   await mkdir(output, { recursive: true });
-  for (const [path, filename] of [['/career-deck/?print-pdf', 'vicky-feliren-career-deck.pdf'], ['/career-deck/one-page/', 'vicky-feliren-one-page.pdf']]) {
+  const pdfJobs = [
+    ...decks.map(d => [d.path + '?print-pdf', d.pdf, d.slides.length]),
+    ['/career-deck/one-page/', 'vicky-feliren-one-page.pdf', 1]
+  ];
+  for (const [path, filename, expectedPages] of pdfJobs) {
     const p = await page(path);
     if (path.includes('print-pdf')) await p.until("document.querySelector('.career-document')?.dataset.pdfReady === 'true'");
     await p.cdp('Emulation.setEmulatedMedia', { media: 'print' });
@@ -258,7 +290,7 @@ try {
         }).map(node => ({section: container.id || 'summary', text: node.textContent.slice(0, 70)}));
       });
     })()`);
-    assert.deepEqual(printOverflow, [], 'Printed content must fit inside its page.');
+    assert.deepEqual(printOverflow, [], `Printed content must fit inside its page (${filename}).`);
     if (!path.includes('print-pdf')) {
       assert.ok(await p.evaluate("document.querySelector('.one-page-contact').getBoundingClientRect().top >= document.querySelector('.one-page-body').getBoundingClientRect().bottom"), 'Summary contacts must follow the evidence without overlap.');
     }
@@ -266,14 +298,14 @@ try {
     const { data } = await p.cdp('Page.printToPDF', { printBackground: true, preferCSSPageSize: true });
     const pdf = Buffer.from(data, 'base64');
     const pages = (pdf.toString('latin1').match(/\/Type\s*\/Page\b/g) || []).length;
-    assert.equal(pages, path.includes('print-pdf') ? 6 : 1, 'The PDF must have the intended page count.');
+    assert.equal(pages, expectedPages, `The PDF (${filename}) must have ${expectedPages} pages.`);
     const links = [...pdf.toString('latin1').matchAll(/\/URI\s*\(([^)]*)\)/g)].map(match => match[1]);
     assert.ok(links.some(link => link.startsWith('https://vickyfeliren.com/')), 'PDF links must point to the public website.');
     assert.ok(links.every(link => /^(https:\/\/|mailto:)/.test(link)), 'PDF links must remain useful outside the local preview.');
     await writeFile(resolve(output, filename), pdf);
     await p.close();
   }
-  console.log('PASS Both PDF layouts exported.');
+  console.log('PASS All 4 PDF layouts exported (Industry, Research, Consulting, One-page).');
   if (checkSnapshots) {
     for (const url of snapshotURLs) {
       const p = await page(url);

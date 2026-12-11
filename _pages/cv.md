@@ -28,8 +28,10 @@ hide_title: true
       <span>Jakarta, Indonesia · International</span>
       <a href="https://www.linkedin.com/in/feliren/" target="_blank" rel="noreferrer">LinkedIn · /in/feliren ↗</a>
       <a href="https://scholar.google.com/citations?user=R2LVQ7AAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar ↗</a>
-      <a href="/career-deck/">Open 6-slide career deck →</a>
-      <a href="/career-deck/one-page/">One-page executive summary →</a>
+      <a href="/career-deck/industry/">Industry walking deck →</a>
+      <a href="/career-deck/research/">Research walking deck →</a>
+      <a href="/career-deck/consulting/">Consulting walking deck →</a>
+      <a href="/career-deck/one-page/">One-page summary →</a>
     </aside>
   </header>
 

@@ -1,0 +1,83 @@
+{% assign deck = site.data.career_deck_research %}
+{% assign shared = site.data.career_deck %}
+<main id="main-content" class="career-document" aria-label="Vicky Feliren — Research career walking deck">
+  <div class="slides">
+    <section class="deck-slide deck-intro" id="introduction" aria-labelledby="intro-title">
+      <div class="deck-intro-art"><img src="{{ '/assets/career-deck/navigation.webp' | relative_url }}" alt="An illustrated building junction with several paths and a blue navigation route." width="1536" height="1024" fetchpriority="high"><span class="deck-illustration-caption">Concept illustration</span></div>
+      <div class="deck-intro-copy">
+        <p class="deck-audience-tag">{{ deck.audience_tag }}</p>
+        <h1 id="intro-title">{{ deck.intro.title }}</h1>
+        <p class="deck-lead">{{ deck.intro.lead }}</p>
+        <div class="deck-person"><img src="{{ '/assets/img/profile-editorial-450.webp' | relative_url }}" alt="Vicky Feliren" width="450" height="562"><div><p class="deck-name">{{ site.data.identity.name }}</p><p>{{ deck.intro.role_line }} · {{ deck.intro.location }}</p></div></div>
+        <p class="deck-personal">{{ deck.intro.personal }}</p>
+      </div>
+      <footer class="deck-foot"><span>{{ deck.intro.roles }}</span><a href="{{ '/cv/?view=academic' | relative_url }}">View Academic CV <span aria-hidden="true">↗</span></a></footer>
+      <aside class="notes">{{ deck.intro.notes }}</aside>
+    </section>
+
+    <section class="deck-slide deck-journey" id="motivation" aria-labelledby="motivation-title">
+      <header class="deck-heading"><h2 id="motivation-title">{{ deck.motivation.title }}</h2><p>{{ deck.motivation.lead }}</p></header>
+      <div class="deck-timeline">
+        {% for item in deck.motivation.milestones %}<article><p class="deck-dates">{{ item.dates }}</p><h3>{{ item.organisation }}</h3><p class="deck-timeline-lesson">{{ item.title }}</p><p>{{ item.description }}</p></article>{% endfor %}
+      </div>
+      <figure class="deck-landscape"><img src="{{ '/assets/career-deck/landscape.webp' | relative_url }}" alt="An editorial landscape connecting an Indonesian city, a river floodplain, and the coast." width="1536" height="512"><figcaption>{{ deck.motivation.caption }}</figcaption></figure>
+      <footer class="deck-foot"><span>{{ deck.motivation.conclusion }}</span><a href="{{ '/research/' | relative_url }}">Research landscape <span aria-hidden="true">↗</span></a></footer>
+      <aside class="notes">{{ deck.motivation.notes }}</aside>
+    </section>
+
+    <section class="deck-slide deck-research" id="encp" aria-labelledby="encp-title">
+      <header class="deck-heading"><h2 id="encp-title">{{ deck.encp.title }}</h2><p class="deck-metadata">{{ deck.encp.name }} · {{ deck.encp.status }}</p></header>
+      <div class="deck-research-grid">
+        <div class="deck-research-copy"><p class="deck-lead">{{ deck.encp.problem }}</p><p>{{ deck.encp.contribution }}</p><p class="deck-scope">{{ deck.encp.scope }}</p>
+          <div class="deck-route" role="img" aria-label="A sequence of decisions, with help requested at an uncertain junction."><svg viewBox="0 0 460 115" aria-hidden="true"><path class="deck-route-line" d="M20 75H120L200 30H300L380 75H440"/><path class="deck-route-alternative" d="M200 30L240 88H320"/><circle cx="20" cy="75" r="7"/><circle cx="120" cy="75" r="7"/><circle class="deck-route-ask" cx="200" cy="30" r="10"/><circle cx="300" cy="30" r="7"/><circle cx="380" cy="75" r="7"/><circle cx="440" cy="75" r="7"/></svg><div><span>Act</span><span>Ask for help</span><span>Continue</span></div></div>
+        </div>
+        <figure class="deck-result"><figcaption>{{ deck.encp.metric_label }}</figcaption>
+          <div class="deck-bar-row"><div><span>{{ deck.encp.baseline_label }}</span><strong>{{ deck.encp.baseline }}<small>%</small></strong></div><div class="deck-bar-track"><span class="deck-bar-baseline" style="width:{{ deck.encp.baseline }}%"></span></div></div>
+          <div class="deck-bar-row"><div><span>{{ deck.encp.assisted_label }}</span><strong>{{ deck.encp.assisted }}<small>%</small></strong></div><div class="deck-bar-track"><span style="width:{{ deck.encp.assisted }}%"></span></div></div>
+          <div class="deck-bar-axis" aria-hidden="true"><span>0%</span><span>100%</span></div>
+          <p class="deck-ask-rate"><strong>{{ deck.encp.ask_rate }}<small>%</small></strong><span>{{ deck.encp.ask_label }}</span></p>
+          <p class="deck-result-context">{{ deck.encp.result_context }}</p>
+        </figure>
+      </div>
+      <div class="deck-limits"><p>{{ deck.encp.limit }}</p><p>{{ deck.encp.experiment_limit }}</p></div>
+      <footer class="deck-foot"><span>Evidence and assumptions</span><div><a href="{{ deck.encp.experiment }}">Experiment <span aria-hidden="true">↗</span></a><a href="{{ deck.encp.paper }}">arXiv Paper <span aria-hidden="true">↗</span></a><a href="{{ deck.encp.project | relative_url }}">Project <span aria-hidden="true">↗</span></a></div></footer>
+      <aside class="notes">{{ deck.encp.notes }}</aside>
+    </section>
+
+    <section class="deck-slide deck-pillars-slide" id="pillars" aria-labelledby="pillars-title">
+      <header class="deck-heading"><h2 id="pillars-title">{{ deck.pillars.title }}</h2><p class="deck-metadata">{{ deck.pillars.metadata }}</p></header>
+      <div class="deck-pillars-grid">
+        {% for item in deck.pillars.items %}
+        <article class="deck-pillar-card">
+          <p class="deck-pillar-tag">{{ item.tag }}</p>
+          <h3>{{ item.title }}</h3>
+          <p class="deck-pillar-metric">{{ item.metric }}</p>
+          <p class="deck-pillar-summary">{{ item.summary }}</p>
+          <p class="deck-pillar-detail">{{ item.detail }}</p>
+          <a class="deck-proof-link" href="{{ item.href | relative_url }}">{{ item.link_label }} <span aria-hidden="true">↗</span></a>
+        </article>
+        {% endfor %}
+      </div>
+      <footer class="deck-foot"><span>{{ deck.pillars.footer_note }}</span><div><a href="{{ '/research/' | relative_url }}">Publications <span aria-hidden="true">↗</span></a><a href="https://scholar.google.com/citations?user=R2LVQ7AAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div></footer>
+      <aside class="notes">{{ deck.pillars.notes }}</aside>
+    </section>
+
+    <section class="deck-slide deck-fit" id="record" aria-labelledby="record-title">
+      <header class="deck-heading"><h2 id="record-title">{{ deck.record.title }}</h2></header>
+      <div class="deck-fit-table">
+        {% for proof in deck.record.proofs %}<article><h3>{{ proof.title }}</h3><div><p>{{ proof.evidence }}</p><p class="deck-fit-contribution">{{ proof.contribution }}</p></div><a href="{% if proof.href contains '://' %}{{ proof.href }}{% else %}{{ proof.href | relative_url }}{% endif %}" aria-label="{{ proof.label }}"><span aria-hidden="true">↗</span></a></article>{% endfor %}
+      </div>
+      <div class="deck-growth"><h3>{{ deck.record.growth_title }}</h3><div><p>{{ deck.record.growth }}</p><p>{{ deck.record.action }}</p></div></div>
+      <footer class="deck-foot"><span>{{ deck.record.meta_summary }}</span><a href="{{ '/research/' | relative_url }}">Full Research Page <span aria-hidden="true">↗</span></a></footer>
+      <aside class="notes">{{ deck.record.notes }}</aside>
+    </section>
+
+    <section class="deck-slide deck-onboarding" id="collaboration" aria-labelledby="collaboration-title">
+      <header class="deck-heading"><h2 id="collaboration-title">{{ deck.collaboration.title }}</h2><p>{{ deck.collaboration.lead }}</p></header>
+      <div class="deck-periods">{% for period in deck.collaboration.periods %}<article><p class="deck-days"><strong>{{ period.days }}</strong><span>{{ period.unit }}</span></p><h3>{{ period.title }}</h3><ul>{% for action in period.actions %}<li>{{ action }}</li>{% endfor %}</ul><p class="deck-period-output">{{ period.output }}</p></article>{% endfor %}</div>
+      <div class="deck-invitation"><p>{{ deck.collaboration.closing }}</p><a href="mailto:{{ site.data.identity.email }}">{{ site.data.identity.email }} <span aria-hidden="true">↗</span></a></div>
+      <footer class="deck-foot"><a href="{{ shared.attribution.href }}">{{ shared.attribution.label }}</a><div><a href="{{ '/career-deck/industry/' | relative_url }}">Industry deck <span aria-hidden="true">↗</span></a><a href="{{ '/career-deck/consulting/' | relative_url }}">Consulting deck <span aria-hidden="true">↗</span></a></div></footer>
+      <aside class="notes">{{ deck.collaboration.notes }}</aside>
+    </section>
+  </div>
+</main>

@@ -120,18 +120,20 @@ work_experience:
     role: 'Senior Data Scientist / ML Engineer (promoted within 12 months)'
     engagement_type: 'Employment · Production banking and fintech ML'
     location: 'Enterprise AI engineering & consulting · Jakarta, Indonesia'
-    description: "Built and operated production machine learning systems for major Indonesian banks and payment platforms across biometric authentication, OJK-auditable alternative credit scoring, real-time fraud detection, and MLOps infrastructure."
-    problem: 'Financial institutions needed face verification that ran on CPUs and resisted spoofing during national login spikes. They also needed fair credit scoring for thin-file borrowers under OJK audit. Payment fraud checks had to finish in under a second.'
+    description: "Built and operated production machine learning systems across Tier-1 banking face e-KYC, PayLater alternative credit scoring from mobile features, real-time payment fraud detection, and MLOps infrastructure."
+    problem: 'Tier-1 banks needed CPU face e-KYC that resisted spoofing during national login surges. A PayLater application needed OJK-auditable credit scoring from mobile signals for thin-file borrowers. Payment fraud checks had to finish in under a second.'
     ownership: 'I led model optimisation, load benchmarks, deployment, and monitoring. I set reproducibility, config-pinning, and code review standards used across 5+ company products. I was promoted to Senior within 12 months.'
     outcomes:
-      - 'Deployed MobileNet biometric verification with anti-spoofing and liveness checks on CPUs, using Intel OpenVINO. It served 1M+ daily requests at 99.99% availability and 90% verification accuracy.'
-      - 'Shipped an OJK-auditable alternative credit scorecard with MLflow tracking and SHAP fairness records by demographic group. Over a 6-month window monitored by the client, loan approval efficiency rose 35% and defaults fell 25%.'
+      - 'Deployed MobileNet face biometric e-KYC with anti-spoofing and liveness checks on CPUs for Tier-1 banking, using Intel OpenVINO. It served 1M+ daily requests at 99.99% availability and 90% verification accuracy.'
+      - 'Shipped a separate OJK-auditable PayLater credit scoring service built from alternative mobile phone features, with MLflow tracking and SHAP demographic fairness records. Over a 6-month client window, loan approval efficiency rose 35% and defaults fell 25%.'
       - 'Designed a 3-stage real-time payment fraud pipeline combining rule pre-filters, XGBoost, and graph anomaly detection over Kafka and Redis. It became the internal template for later client deployments.'
       - 'Built a serverless clustering API on AWS and Kubernetes, and the client reported 40% more business leads. Built an internal PrestoDB and Metabase workflow that made productivity reporting 50% faster.'
     constraints: 'Tight CPU-only latency budgets at 1M+ daily requests. Fraud was under 0.1% of cases, and attackers kept changing tactics. Regulatory auditors were not ML specialists.'
     case_links:
-      - label: 'Biometric authentication & credit scoring'
-        href: '/usecases/biometric-authentication-credit-scoring/'
+      - label: 'Tier-1 banking face e-KYC'
+        href: '/usecases/biometric-authentication-ekyc/'
+      - label: 'PayLater alternative credit scoring'
+        href: '/usecases/alternative-credit-scoring-paylater/'
       - label: 'Real-time payment fraud pipeline'
         href: '/usecases/fraud-detection-pipeline/'
 
