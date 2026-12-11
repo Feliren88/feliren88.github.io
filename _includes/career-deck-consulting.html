@@ -1,67 +1,96 @@
 {% assign deck = site.data.career_deck_consulting %}
 {% assign shared = site.data.career_deck %}
-<main id="main-content" class="career-document" aria-label="Vicky Feliren — Consulting walking deck">
+<main id="main-content" class="career-document" aria-label="Vicky Feliren, Consulting walking deck">
   <div class="slides">
-    <section class="deck-slide deck-intro" id="introduction" aria-labelledby="intro-title">
-      <div class="deck-intro-art"><img src="{{ '/assets/career-deck/navigation.webp' | relative_url }}" alt="An illustrated building junction with several paths and a blue navigation route." width="1536" height="1024" fetchpriority="high"><span class="deck-illustration-caption">Concept illustration</span></div>
-      <div class="deck-intro-copy">
-        <p class="deck-audience-tag">{{ deck.audience_tag }}</p>
+    <section class="deck-slide deck-cover" id="introduction" aria-labelledby="intro-title">
+      <div class="deck-cover-main">
+        <p class="deck-kicker">{{ deck.kicker_prefix }}</p>
         <h1 id="intro-title">{{ deck.intro.title }}</h1>
-        <p class="deck-lead">{{ deck.intro.lead }}</p>
-        <div class="deck-person"><img src="{{ '/assets/img/profile-editorial-450.webp' | relative_url }}" alt="Vicky Feliren" width="450" height="562"><div><p class="deck-name">{{ site.data.identity.name }}</p><p>{{ deck.intro.role_line }} · {{ deck.intro.location }}</p></div></div>
-        <p class="deck-personal">{{ deck.intro.personal }}</p>
+        <p class="deck-cover-lead">{{ deck.intro.lead }}</p>
+        <div class="deck-cover-proofs">
+          {% for item in deck.intro.proofs %}
+          <div class="deck-cover-proof">
+            {% include deck-icon.html name=item.icon %}
+            <div><strong>{{ item.title }}</strong><span>{{ item.detail }}</span></div>
+          </div>
+          {% endfor %}
+        </div>
+        <footer class="deck-foot"><span>{{ deck.intro.roles }}</span><a href="{{ '/solutions/' | relative_url }}">View Offerings <span aria-hidden="true">↗</span></a></footer>
       </div>
-      <footer class="deck-foot"><span>{{ deck.intro.roles }}</span><a href="{{ '/solutions/' | relative_url }}">View Offerings <span aria-hidden="true">↗</span></a></footer>
+      <aside class="deck-cover-portrait" aria-label="Portrait of Vicky Feliren">
+        <div class="deck-cover-photo-frame"><img src="{{ '/assets/img/profile-editorial.webp' | relative_url }}" alt="Portrait of Vicky Feliren" width="800" height="1000" fetchpriority="high"></div>
+        <div class="deck-cover-id">
+          <p class="deck-name">{{ site.data.identity.name }}</p>
+          <p>{{ deck.intro.role_line }}</p>
+          <p class="deck-cover-loc">{{ deck.intro.location }}</p>
+        </div>
+      </aside>
       <aside class="notes">{{ deck.intro.notes }}</aside>
     </section>
 
     <section class="deck-slide deck-track-record" id="client-proof" aria-labelledby="client-proof-title">
-      <header class="deck-heading"><h2 id="client-proof-title">{{ deck.client_proof.title }}</h2><p>{{ deck.client_proof.lead }}</p></header>
+      <header class="deck-heading">
+        <p class="deck-kicker">{{ deck.client_proof.kicker }}</p>
+        <h2 id="client-proof-title">{{ deck.client_proof.title }}</h2>
+      </header>
+      <p class="deck-exhibit-label">Exhibit 1 · Verified systems delivered across finance and enterprise APAC</p>
       <div class="deck-metrics-grid">
         {% for item in deck.client_proof.metrics %}
         <article>
-          <p class="deck-metric-val">{{ item.value }}</p>
+          <div class="deck-metric-head">
+            <p class="deck-metric-val">{{ item.value }}</p>
+            {% include deck-icon.html name=item.icon %}
+          </div>
           <h3>{{ item.label }}</h3>
           <p>{{ item.detail }}</p>
         </article>
         {% endfor %}
       </div>
-      <div class="deck-timeline">
-        {% for m in deck.client_proof.milestones %}
-        <article>
-          <p class="deck-dates">{{ m.dates }}</p>
-          <h3>{{ m.stage }}</h3>
-          <p class="deck-timeline-lesson">{{ m.title }}</p>
-          <p>{{ m.description }}</p>
-        </article>
+      <p class="deck-exhibit-label">Exhibit 2 · Stage talks, regulatory panels, and international AI safety recognition</p>
+      <div class="deck-photo-strip">
+        {% for ph in deck.client_proof.photos %}
+        <figure class="deck-photo-card">
+          <div class="deck-photo-frame{% if ph.frame %} deck-photo-frame--{{ ph.frame }}{% elsif ph.contain %} deck-photo-frame--contain{% endif %}"><img src="{{ ph.src | relative_url }}" alt="{{ ph.alt }}" width="1200" height="900"></div>
+          <figcaption><strong>{{ ph.title }}</strong>{{ ph.caption }}</figcaption>
+        </figure>
         {% endfor %}
       </div>
-      <footer class="deck-foot"><span>{{ deck.client_proof.conclusion }}</span><a href="{{ '/usecases/' | relative_url }}">Browse {{ site.data.usecases.usecases | size }} case studies <span aria-hidden="true">↗</span></a></footer>
+      <footer class="deck-foot"><span>{{ deck.client_proof.source }}</span><a href="{{ '/usecases/' | relative_url }}">Browse {{ site.data.usecases.usecases | size }} case studies <span aria-hidden="true">↗</span></a></footer>
       <aside class="notes">{{ deck.client_proof.notes }}</aside>
     </section>
 
     <section class="deck-slide deck-offerings-slide" id="offerings" aria-labelledby="offerings-title">
-      <header class="deck-heading"><h2 id="offerings-title">{{ deck.offerings.title }}</h2><p>{{ deck.offerings.lead }}</p></header>
+      <header class="deck-heading">
+        <p class="deck-kicker">{{ deck.offerings.kicker }}</p>
+        <h2 id="offerings-title">{{ deck.offerings.title }}</h2>
+      </header>
       <div class="deck-offerings-grid">
         {% for item in deck.offerings.items %}
         <article class="deck-offering-item">
-          <p class="deck-offering-num">{{ item.num }}</p>
+          <div class="deck-offering-top">
+            <p class="deck-offering-num">{{ item.num }}</p>
+            {% include deck-icon.html name=item.icon %}
+          </div>
           <h3>{{ item.title }}</h3>
           <p>{{ item.detail }}</p>
           <a href="{{ item.href | relative_url }}">Scope details <span aria-hidden="true">↗</span></a>
         </article>
         {% endfor %}
       </div>
-      <footer class="deck-foot"><span>{{ deck.offerings.footer_note }}</span><a href="{{ '/solutions/' | relative_url }}">Full Solutions Page <span aria-hidden="true">↗</span></a></footer>
+      <div class="deck-takeaway"><strong>Engagement principle</strong><span>{{ deck.offerings.takeaway }}</span></div>
+      <footer class="deck-foot"><span>{{ deck.offerings.source }}</span><a href="{{ '/solutions/' | relative_url }}">Full Solutions Page <span aria-hidden="true">↗</span></a></footer>
       <aside class="notes">{{ deck.offerings.notes }}</aside>
     </section>
 
     <section class="deck-slide deck-proof-slide" id="flagship-delivery" aria-labelledby="flagship-delivery-title">
-      <header class="deck-heading"><h2 id="flagship-delivery-title">{{ deck.flagship_delivery.title }}</h2><p class="deck-metadata">{{ deck.flagship_delivery.metadata }}</p></header>
+      <header class="deck-heading">
+        <p class="deck-kicker">{{ deck.flagship_delivery.kicker }}</p>
+        <h2 id="flagship-delivery-title">{{ deck.flagship_delivery.title }}</h2>
+      </header>
       <div class="deck-proof-grid">
         {% for card in deck.flagship_delivery.cards %}
         <article class="deck-proof-card">
-          <p class="deck-proof-badge">{{ card.badge }}</p>
+          <p class="deck-proof-badge">{{ card.exhibit }}</p>
           <h3>{{ card.title }}</h3>
           <figure class="deck-proof-visual"><img class="uc-flow-img" src="{{ card.image_light | relative_url }}" data-src-light="{{ card.image_light | relative_url }}" data-src-dark="{{ card.image | relative_url }}" alt="{{ card.alt }}" width="1320" height="600"></figure>
           <p class="deck-proof-summary">{{ card.summary }}</p>
@@ -70,24 +99,59 @@
         </article>
         {% endfor %}
       </div>
-      <footer class="deck-foot"><span>{{ deck.flagship_delivery.footer_note }}</span><div><a href="{{ '/usecases/banking-call-center-agentic-ai/' | relative_url }}">Agentic AI case <span aria-hidden="true">↗</span></a><a href="{{ '/usecases/share-of-voice-forecasting/' | relative_url }}">Forecasting case <span aria-hidden="true">↗</span></a></div></footer>
+      <div class="deck-takeaway"><strong>Delivery standard</strong><span>{{ deck.flagship_delivery.takeaway }}</span></div>
+      <footer class="deck-foot"><span>{{ deck.flagship_delivery.source }}</span><div><a href="{{ '/usecases/banking-call-center-agentic-ai/' | relative_url }}">Agentic AI case <span aria-hidden="true">↗</span></a><a href="{{ '/usecases/share-of-voice-forecasting/' | relative_url }}">Forecasting case <span aria-hidden="true">↗</span></a></div></footer>
       <aside class="notes">{{ deck.flagship_delivery.notes }}</aside>
     </section>
 
     <section class="deck-slide deck-fit" id="credibility" aria-labelledby="credibility-title">
-      <header class="deck-heading"><h2 id="credibility-title">{{ deck.credibility.title }}</h2></header>
-      <div class="deck-fit-table">
-        {% for proof in deck.credibility.proofs %}<article><h3>{{ proof.title }}</h3><div><p>{{ proof.evidence }}</p><p class="deck-fit-contribution">{{ proof.contribution }}</p></div><a href="{{ proof.href | relative_url }}" aria-label="{{ proof.label }}"><span aria-hidden="true">↗</span></a></article>{% endfor %}
+      <header class="deck-heading">
+        <p class="deck-kicker">{{ deck.credibility.kicker }}</p>
+        <h2 id="credibility-title">{{ deck.credibility.title }}</h2>
+      </header>
+      <div class="deck-cred-split">
+        <div class="deck-fit-table">
+          {% for proof in deck.credibility.proofs %}
+          <article>
+            {% include deck-icon.html name=proof.icon %}
+            <h3>{{ proof.title }}</h3>
+            <div><p>{{ proof.evidence }}</p><p class="deck-fit-contribution">{{ proof.contribution }}</p></div>
+            <a href="{{ proof.href | relative_url }}" aria-label="{{ proof.label }}"><span aria-hidden="true">↗</span></a>
+          </article>
+          {% endfor %}
+        </div>
+        <div class="deck-cred-photos">
+          {% for ph in deck.credibility.photos %}
+          <figure class="deck-photo-card">
+            <div class="deck-photo-frame{% if ph.frame %} deck-photo-frame--{{ ph.frame }}{% elsif ph.contain %} deck-photo-frame--contain{% endif %}"><img src="{{ ph.src | relative_url }}" alt="{{ ph.alt }}" width="1200" height="900"></div>
+            <figcaption><strong>{{ ph.title }}</strong>{{ ph.caption }}</figcaption>
+          </figure>
+          {% endfor %}
+        </div>
       </div>
-      <div class="deck-growth"><h3>{{ deck.credibility.growth_title }}</h3><div><p>{{ deck.credibility.growth }}</p><p>{{ deck.credibility.action }}</p></div></div>
-      <footer class="deck-foot"><span>{{ deck.credibility.meta_summary }}</span><div><a href="{{ '/solutions/#speaking-evidence' | relative_url }}">Speaking &amp; Media <span aria-hidden="true">↗</span></a><a href="{{ '/experience/' | relative_url }}">Experience <span aria-hidden="true">↗</span></a></div></footer>
+      <footer class="deck-foot"><span>{{ deck.credibility.source }}</span><div><a href="{{ '/solutions/#speaking-evidence' | relative_url }}">Speaking &amp; Media <span aria-hidden="true">↗</span></a><a href="{{ '/experience/' | relative_url }}">Experience <span aria-hidden="true">↗</span></a></div></footer>
       <aside class="notes">{{ deck.credibility.notes }}</aside>
     </section>
 
     <section class="deck-slide deck-onboarding" id="engagement-model" aria-labelledby="engagement-model-title">
-      <header class="deck-heading"><h2 id="engagement-model-title">{{ deck.engagement.title }}</h2><p>{{ deck.engagement.lead }}</p></header>
-      <div class="deck-periods">{% for period in deck.engagement.periods %}<article><p class="deck-days"><strong>{{ period.days }}</strong><span>{{ period.unit }}</span></p><h3>{{ period.title }}</h3><ul>{% for action in period.actions %}<li>{{ action }}</li>{% endfor %}</ul><p class="deck-period-output">{{ period.output }}</p></article>{% endfor %}</div>
-      <div class="deck-invitation"><p>{{ deck.engagement.closing }}</p><a href="mailto:{{ site.data.identity.email }}">{{ site.data.identity.email }} <span aria-hidden="true">↗</span></a></div>
+      <header class="deck-heading">
+        <p class="deck-kicker">{{ deck.engagement.kicker }}</p>
+        <h2 id="engagement-model-title">{{ deck.engagement.title }}</h2>
+      </header>
+      <div class="deck-periods">
+        {% for period in deck.engagement.periods %}
+        <article>
+          <div class="deck-period-head">
+            <p class="deck-days"><strong>{{ period.days }}</strong><span>{{ period.unit }}</span></p>
+            {% include deck-icon.html name=period.icon %}
+          </div>
+          <h3>{{ period.title }}</h3>
+          <ul>{% for action in period.actions %}<li>{{ action }}</li>{% endfor %}</ul>
+          <p class="deck-period-output">{{ period.output }}</p>
+        </article>
+        {% endfor %}
+      </div>
+      <div class="deck-invitation"><p>{{ deck.engagement.closing }}</p><a href="mailto:{{ site.data.identity.email }}">{{ deck.engagement.cta_label }} <span aria-hidden="true">↗</span></a></div>
       <footer class="deck-foot"><a href="{{ shared.attribution.href }}">{{ shared.attribution.label }}</a><a href="{{ '/contact/?type=consulting#enquiry-composer' | relative_url }}">Start a scoped enquiry <span aria-hidden="true">↗</span></a></footer>
       <aside class="notes">{{ deck.engagement.notes }}</aside>
     </section>

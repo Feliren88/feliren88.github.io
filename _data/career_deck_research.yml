@@ -1,182 +1,210 @@
 # Research Career Walking Deck — Sequential Decisions Under Uncertainty
-# Target audience: Professors, PhD supervisors, research directors, and AI safety labs.
+# MBB / Academic Action-Title structure + real paper figures & photos + strict no-ai-slop edit.
 
-track_label: 'Research · Sequential Decisions Under Uncertainty'
-audience_tag: 'For professors and research labs'
+kicker_prefix: 'RESEARCH WALKING DECK · FOR PROFESSORS & LABS'
 
 intro:
-  title: 'I study when AI should act, verify, or ask for help.'
-  lead: 'Applied researcher bringing production ML experience to sequential decision-making under uncertainty and multimodal reliability.'
-  location: 'Indonesia · Open worldwide'
+  title: 'Studying when sequential AI should act, verify, or defer to a human.'
+  lead: 'Applied researcher bringing 5+ years of production ML engineering to route-level conformal prediction, multilingual VLM safety, and multispectral Earth observation.'
   role_line: 'Applied Scientist · MDataSc (Monash, GPA 4.0/4.0)'
-  personal: 'Published in ACL, IEEE GRSL, and Remote Sensing of Environment, alongside open Southeast Asian multimodal benchmarks.'
-  roles: 'Open to fully funded PhD programmes and research collaborations worldwide.'
+  location: 'Indonesia · Open to PhD & Lab Collaboration'
+  roles: 'Open to fully funded PhD programmes and joint research collaborations worldwide.'
+  proofs:
+    - icon: 'book'
+      title: 'First-author ENCP preprint & MDataSc thesis (2026)'
+      detail: 'Route-level conformal calibration across 4 VLN policies, 3 scores, and 2 benchmarks (arXiv:2609.17499).'
+    - icon: 'globe'
+      title: 'Peer-reviewed venues across NLP & Earth observation'
+      detail: 'ACL 2025 (Main), ACL 2026, Findings of AACL-IJCNLP 2026, IEEE GRSL Q1 (first author), RSE (IF 11.4).'
+    - icon: 'award'
+      title: 'AI safety & open-science recognition'
+      detail: 'Apart Research Global South AI Safety APAC Winner (2026), Issued Patent IDS000010594, IEEE IGARSS 2026 reviewer.'
   notes: >-
-    I am Vicky Feliren. My research sits at the intersection of sequential
-    decision-making under uncertainty, conformal calibration, and multimodal AI
-    reliability. Before returning to postgraduate research at Monash University,
-    where I completed my Master of Data Science with a 4.0 GPA, I spent several
-    years deploying ML systems in banking, remote sensing, and enterprise
-    forecasting. Those real deployments motivate my core scientific question:
-    when an agent’s actions change the evidence it sees next, how should
-    uncertainty govern when it acts, gathers more evidence, or defers to a human?
+    I am Vicky Feliren. My research investigates sequential decision-making
+    under uncertainty, conformal calibration, and multimodal AI reliability.
+    I hold a Master of Data Science from Monash University (GPA 4.0/4.0) and
+    bring five years of production ML engineering directly into my empirical
+    methodology.
 
 motivation:
-  title: 'Real deployment failures shaped every research question I pursue.'
-  lead: 'Production banking, satellite sensor shifts, and Southeast Asian benchmarks exposed where confident models fail silently.'
-  conclusion: 'Each environment made the cost of miscalibrated confidence concrete.'
-  caption: 'Editorial illustration of the settings behind my research. Roles overlapped in time.'
+  kicker: '01 · RESEARCH MOTIVATION & ACADEMIC PRESENCE'
+  title: 'Real deployment failures in banking, satellites, and Southeast Asia drove my research agenda.'
   milestones:
-    - dates: '2021–2023'
-      organisation: 'Production Banking ML'
-      title: 'Costly errors at scale'
-      description: 'High-volume biometrics and regulated credit showed why accuracy without calibration is fragile.'
-    - dates: '2022–2025'
+    - icon: 'cpu'
+      dates: '2021–2023'
+      organisation: 'Regulated Finance ML'
+      title: 'Overconfidence costs money'
+      description: 'Tier-1 e-KYC and PayLater credit scoring showed why point accuracy without calibrated uncertainty fails audits.'
+    - icon: 'eye'
+      dates: '2022–2025'
       organisation: 'Monash University'
-      title: 'Distribution and sensor shift'
-      description: 'First-author flood segmentation tested zero-shot transfer from 10m Sentinel-2 to 3m PlanetScope.'
-    - dates: '2024–2026'
+      title: 'Sensor and domain shift'
+      description: 'First-author flood mapping tested zero-shot transfer from 10m Sentinel-2 to 3m PlanetScope across 6,112 km².'
+    - icon: 'globe'
+      dates: '2024–2026'
       organisation: 'SEACrowd Collective'
-      title: 'Hidden cultural blind spots'
-      description: 'Co-led 100+ annotators across 11 countries, exposing gaps in English-centric VLM benchmarks.'
-    - dates: '2025–2026'
+      title: 'Non-English blind spots'
+      description: 'Co-led 100+ annotators across 11 countries, documenting cultural failures missed by English VLM benchmarks.'
+    - icon: 'shield'
+      dates: '2025–2026'
       organisation: 'Uncertainty & AI Safety'
       title: 'Calibrated stopping rules'
-      description: 'Developed route-level conformal prediction (ENCP), multilingual VLM steering, and goal-hijack probes.'
+      description: 'Built ENCP route calibration, multilingual VLM steering, and conformal goal-hijack probes.'
+  photos:
+    - src: '/assets/img/speaking/monash-encp-poster-presentation.webp'
+      alt: 'Vicky Feliren presenting the ENCP Vision-and-Language Navigation research poster at Monash University Indonesia.'
+      title: 'Monash ENCP Poster Presentation'
+      caption: 'Presented route-level conformal prediction methodology and R2R/REVERIE results (Nov 2026).'
+      contain: false
+    - src: '/assets/img/speaking/iisf-2024-panel-discussion.webp'
+      alt: 'Vicky Feliren speaking on the IISF 2024 Virtual Academic Dialogue panel on mining biodiversity remote sensing.'
+      title: 'IISF 2024 Academic Dialogue'
+      caption: 'Panellist representing the Monash spatial intelligence hub that won Most Visionary Research.'
+      contain: true
+    - src: '/assets/img/speaking/ai-safety-india-winners-talk.webp'
+      alt: 'AI Safety India Hackathon Winners talk poster featuring Vicky Feliren on multilingual VLM abstention.'
+      title: 'AI Safety India Invited Talk'
+      caption: 'Presented Asia-Pacific winning multilingual cross-modal conflict and steering study (Jul 2026).'
+      contain: true
+  source: 'Source · Monash University Indonesia research archive, IISF 2024, and AI Safety India Community Events.'
   notes: >-
-    My research trajectory grew directly out of deployment pain points. In
-    banking, silent overconfidence carries regulatory and financial cost. At
-    Monash, mapping floods across sensors showed how quickly models degrade
-    under resolution shift. With SEACrowd across eleven Southeast Asian
-    countries, we documented how mainstream multimodal evaluations miss local
-    languages and cultural context. That led directly to my current focus on
-    calibrated stopping rules and mechanistic reliability signals.
+    Every question I study traces back to a real failure mode. Regulated finance
+    exposed the cost of overconfident errors. Satellite flood mapping exposed
+    sensor shift. SEACrowd across eleven countries exposed non-English blind
+    spots. The three photos show this work presented at Monash, IISF, and AI
+    Safety India.
 
 encp:
-  title: 'ENCP calibrates uncertainty across whole navigation routes.'
-  name: 'Episode-Normalised Conformal Prediction (ENCP)'
-  status: 'First author · arXiv:2609.17499 · MDataSc Thesis (2026)'
-  problem: 'In sequential navigation, one confident wrong turn alters every future observation.'
-  contribution: 'I rescaled step scores and calibrated the maximum score per episode to establish route-level help-seeking thresholds.'
-  scope: 'Evaluated across 4 VLN policies, 3 nonconformity scores, and 2 benchmarks (R2R and REVERIE).'
-  metric_label: 'Navigation route success'
+  kicker: '02 · FLAGSHIP METHOD · ARXIV:2609.17499'
+  title: 'ENCP calibrates whole-route thresholds, lifting DUET R2R success from 71.2% to 91.1% with help.'
+  figure: '/assets/img/encp-vln/fig-teaser.png'
+  figure_alt: 'Three-panel ENCP paper teaser showing wrong-action observation shift, episode-max simultaneous route coverage, and prediction-set help-seeking trigger.'
+  metric_label: 'EXHIBIT 2 · DUET ON R2R (PERFECT SIMULATED OPERATOR)'
   baseline: 71.2
   assisted: 91.1
   ask_rate: 32.3
-  baseline_label: 'Without help'
-  assisted_label: 'With simulated help'
-  ask_label: 'Of steps requested help'
-  result_context: 'DUET on R2R · Perfect simulated oracle assistant'
-  limit: 'Finite-sample coverage requires exchangeability across calibration and test episodes. Distribution shift requires re-checking this assumption.'
-  experiment_limit: 'Assisted success is an empirical simulation result; the formal coverage guarantee applies to calibrated thresholds rather than post-intervention trajectories.'
+  baseline_label: 'Autonomous baseline (without help)'
+  assisted_label: 'ENCP help-seeking (with simulated operator)'
+  ask_context: 'Of steps triggered an operator query across 4 policies, 3 scores, and 2 benchmarks (R2R, REVERIE).'
+  assumptions_title: 'Stated assumptions and experimental boundaries'
+  limit: 'Exchangeability assumption. Finite-sample simultaneous route coverage requires calibration and test episodes to be exchangeable; severe trajectory shift requires recalibration.'
+  experiment_limit: 'Simulation boundary. Assisted success (91.1%) is an empirical result with a perfect simulated oracle, not a formal post-intervention coverage certificate or human-user study.'
   paper: 'https://arxiv.org/abs/2609.17499'
   experiment: 'https://arxiv.org/html/2609.17499v1#S6.SS3'
   project: '/encp-vln/'
+  source: 'Source · Feliren et al., Episode-Normalised Conformal Prediction for Vision-and-Language Navigation (arXiv:2609.17499, Sec. VI-C).'
   notes: >-
-    ENCP is my first-author preprint and master’s thesis contribution. Standard
-    step-level conformal methods break when actions induce temporal dependence
-    along a trajectory. By rescaling step uncertainty scores and calibrating
-    over the episode maximum, ENCP retains a clean finite-sample route
-    interpretation under episode exchangeability. In a separate simulated
-    help-seeking experiment with DUET on R2R, route success rose from 71.2% to
-    91.1% while querying assistance on 32.3% of steps. I state both the
-    exchangeability assumption and the simulation boundary explicitly.
+    Exhibit 1 is the actual teaser figure from my first-author ENCP preprint.
+    Panel (a) shows how one confident wrong turn alters every subsequent
+    observation. Panel (b) calibrates the episode-level maximum score for
+    simultaneous route coverage under episode exchangeability. Panel (c) triggers
+    an operator query whenever the prediction set widens beyond threshold. In
+    simulation on DUET/R2R, success rose from 71.2% to 91.1% while querying on
+    32.3% of steps.
 
 pillars:
-  title: 'Three empirical pillars across multilingual safety, regional VLMs, and Earth observation.'
-  metadata: 'Peer-reviewed publications, open benchmarks, and AI safety studies'
+  kicker: '03 · EMPIRICAL SAFETY, MULTILINGUAL & GEOSPATIAL STUDIES'
+  title: 'Empirical evidence across activation probing, multilingual VLM steering, and multispectral vision.'
+  exhibits:
+    - title: 'EXHIBIT 3 · GOAL HIJACK PROBE (QWEN2.5-0.5B-INSTRUCT, LAYER 12)'
+      src: '/assets/img/goal-hijack-probe/hijack-detection-scores.webp'
+      alt: 'Histogram of layer-12 linear probe scores separating clean, benign-prefix control, and attacked prompts with conformal threshold tau at alpha equals 0.05.'
+      caption: 'Deconfounded AUC 0.998 with conformal benign FPR 0.029 against a 0.05 target; benign-prefix control caught a naive detector.'
+      dark: false
+    - title: 'EXHIBIT 4 · APART RESEARCH APAC WINNER (2026)'
+      src: '/assets/img/speaking/apart-sprints-apac-winner.webp'
+      alt: 'Apart Research Global South AI Safety Hackathon Asia Pacific Winner notice for multilingual VLM abstention.'
+      caption: 'Selected from 217 projects. 10,260 tests across 9 VLMs; 0.92 Telugu conflict probe; EN-fit steering cuts text overrides to zero.'
+      dark: false
   items:
-    - tag: 'Apart Research APAC Winner · 2026'
+    - tag: 'AI SAFETY · APART RESEARCH APAC WINNER'
       title: 'Multilingual VLM cross-modal conflict'
-      metric: '10,260 tests · 0.92 probe'
-      summary: 'Co-first author auditing 9 open VLMs across English, Hindi, and Telugu under conflicting captions and images.'
-      detail: 'Residual-stream probes decode conflict at 0.92 accuracy in Telugu; an English-fit steering vector cuts text overrides to zero on abstention-amenable models.'
+      summary: 'Paired perception-control benchmark across English, Hindi, and Telugu (9 VLMs). Conflict remains linearly decodable and steerable across languages.'
       href: '/usecases/multilingual-vlm-crossmodal-conflict/'
-      link_label: 'Read conflict study'
-    - tag: 'ACL 2025 · ACL 2026 · AACL-IJCNLP 2026'
-      title: 'Southeast Asian multimodal benchmarks and probes'
-      metric: '1.28M images · AUC 0.998'
-      summary: 'Data pipeline lead on SEA-VL (11 languages, 100+ annotators), diffusion lead on GG-EZ (>98% global retention), and CommonLID contributor.'
-      detail: 'Also built Goal Hijack Probe on Qwen2.5 hidden states with conformal false-alarm calibration (deconfounded AUC 0.998, benign FPR 0.029).'
+      link_label: 'Conflict study'
+    - tag: 'NLP & MULTIMODAL · ACL 2025 / ACL 2026'
+      title: 'SEA-VL, GG-EZ & CommonLID'
+      summary: 'Co-led 100+ annotators for SEA-VL (1.28M images, 11 languages), led diffusion arm in GG-EZ (>98% global retention), and benchmarked 109-language LID.'
       href: '/usecases/sea-vl-benchmark/'
-      link_label: 'Read SEA-VL case'
-    - tag: 'IEEE GRSL Q1 · RSE IF 11.4 · Patent'
-      title: 'Multispectral Earth observation deep learning'
-      metric: '0.815 IoU · 37 global sites'
-      summary: 'First author of ProCANet (progressive cross-attention for RGB and NIR flood mapping; 6,112 km² zero-shot PlanetScope transfer).'
-      detail: 'Co-authored global mining segmentation using the NASA/IBM Prithvi foundation model and invented patented pond-detection method IDS000010594.'
+      link_label: 'SEA-VL case'
+    - tag: 'EARTH OBSERVATION · IEEE GRSL Q1 · RSE'
+      title: 'ProCANet floods & Prithvi mining'
+      summary: 'First-author ProCANet (0.815 IoU on Sen1Floods11, 6,112 km² zero-shot PlanetScope transfer), 37 global mining sites (IF 11.4), and Patent IDS000010594.'
       href: '/usecases/procaenet-flood-segmentation/'
-      link_label: 'Read ProCANet case'
-  footer_note: 'All publications, code, and limitations are documented openly on the Research page.'
+      link_label: 'ProCANet case'
+  source: 'Source · arXiv preprints, ACL Anthology, IEEE Xplore, Remote Sensing of Environment, and Goal Hijack Probe logs.'
   notes: >-
-    Alongside ENCP, my research spans three complementary empirical pillars.
-    First, multilingual AI safety: our Asia-Pacific winning Apart Research study
-    ran 10,260 evaluations across nine VLMs and showed that conflict signals are
-    linearly decodable and steerable across languages. Second, open regional
-    benchmarks with SEACrowd published at ACL and AACL-IJCNLP, paired with my
-    conformal goal-hijack probing work. Third, multispectral Earth observation
-    published as first author in IEEE GRSL and co-authored in Remote Sensing of
-    Environment.
+    Exhibit 3 shows real probe-score distributions from my Goal Hijack Probe
+    experiment, where adding a benign-prefix control exposed a shortcut in a
+    naive detector and conformal calibration kept false alarms at 2.9%. Exhibit
+    4 documents our Asia-Pacific winning Apart Research study on multilingual
+    VLM cross-modal conflict, alongside my ACL and IEEE GRSL publications.
 
 record:
-  title: 'Independent research execution from formulation to peer review.'
+  kicker: '04 · SCHOLARLY FOUNDATION & OPEN AGENDA'
+  title: 'Independent research execution from formal bounds to multi-country datasets.'
   proofs:
-    - title: 'Academic foundation'
-      evidence: 'MDataSc (Monash University, GPA 4.0/4.0, WAM 84.769) and BCompSc (Monash, NTU Singapore exchange).'
-      contribution: 'BlueDot Technical AI Safety cohort (2026); Monash Inaugural Welcome Scholarship recipient.'
+    - icon: 'book'
+      title: 'Academic training'
+      evidence: 'Master of Data Science, Monash University (GPA 4.0/4.0, WAM 84.769); Bachelor of Computer Science, Monash (NTU Singapore exchange).'
+      contribution: 'Monash Inaugural Welcome Scholarship; BlueDot Technical AI Safety cohort (2026); Facebook-Udacity Deep Learning scholar.'
       href: '/cv/?view=academic'
       label: 'View Academic CV'
-    - title: 'Open science and consortia'
-      evidence: 'Coordinated 100+ annotators across 11 countries (SEACrowd) and 500+ GB pipelines (Monash, UQ, UCL, Nottingham).'
-      contribution: 'Comfortable building clean datasets, ablations, and reproducible codebases across distributed labs.'
+    - icon: 'globe'
+      title: 'Distributed research engineering'
+      evidence: 'Coordinated 100+ annotators across 11 countries (SEACrowd) and built 500+ GB Earth Engine pipelines (Monash, UQ, UCL, Nottingham).'
+      contribution: 'Ships clean experimental harnesses, strong baselines, ablations, and public evaluation suites.'
       href: '/research/'
-      label: 'Explore publications'
-    - title: 'Scholarly service and talks'
-      evidence: 'IEEE IGARSS 2026 reviewer, Monash PGIE industry judge, IISF 2024 Most Visionary Research award.'
-      contribution: 'Presented research at AI Safety India, Monash University, Bank Indonesia, and Bina Nusantara University.'
+      label: 'Explore research page'
+    - icon: 'award'
+      title: 'Peer review & service'
+      evidence: 'Reviewer for IEEE IGARSS 2026; Monash PGIE industry judge; IISF 2024 Most Visionary Research team member.'
+      contribution: 'Mentored 5 university capstone teams through IBM SkillsBuild and DBS Foundation Coding Camp.'
       href: 'https://scholar.google.com/citations?user=R2LVQ7AAAAAJ&hl=en'
       label: 'Google Scholar'
-  growth_title: 'Open doctoral research agenda'
-  growth: 'Calibrated decision-making, abstention, and tool-use reliability for sequential multimodal agents under distribution shift.'
-  action: 'Investigating how internal model representations and conformal bounds can work together when agent actions shift future evidence.'
-  meta_summary: 'ORCID 0000-0003-3306-8426 · ACL Anthology · IEEE Xplore · Semantic Scholar'
+  growth_title: 'Open doctoral agenda'
+  growth: 'Calibrated abstention, tool-use verification, and representation probing for sequential multimodal agents under shift.'
+  action: 'Investigating how internal activation signals and finite-sample conformal bounds combine when agent actions alter future distributions.'
+  source: 'ORCID 0000-0003-3306-8426 · ACL Anthology · IEEE Xplore · Semantic Scholar · DBLP'
   notes: >-
-    For a professor or research director evaluating lab fit, I bring both
-    independent formulation and strong research engineering. I have coordinated
-    international annotation efforts, built multi-hundred-gigabyte geospatial
-    pipelines, reviewed for IEEE IGARSS, and written first-author theory and
-    empirical papers. My open research agenda focuses on uniting internal model
-    signals with finite-sample calibration for sequential multimodal agents.
+    For faculty evaluating doctoral or research-lab fit, I pair formal
+    problem framing with strong empirical engineering. I have built
+    multi-hundred-gigabyte geospatial pipelines, coordinated 100+ annotators
+    across eleven countries, reviewed for IEEE IGARSS, and written first-author
+    work stating every assumption explicitly.
 
 collaboration:
-  title: 'How I contribute to a research group in the first year.'
-  lead: 'A realistic research rhythm for doctoral supervision, visiting research, or joint publications.'
+  kicker: '05 · FIRST-YEAR LAB CONTRIBUTION'
+  title: 'A practical first-year research cadence from baseline audit to peer-reviewed release.'
   periods:
-    - days: 'M1–3'
+    - icon: 'target'
+      days: 'M1–3'
       unit: 'Months'
-      title: 'Scope and reproduce'
+      title: 'Audit baselines & confounds'
       actions:
-        - 'Align with the lab’s core agenda, open benchmarks, and theoretical assumptions.'
-        - 'Reproduce key baselines and audit confounds or calibration failures.'
-      output: 'Shared research memo and clean reproducible baseline.'
-    - days: 'M4–6'
+        - 'Align with the lab’s open benchmarks, theoretical assumptions, and priority failure regimes.'
+        - 'Reproduce baseline models and test for shortcut confounds or calibration breakdowns.'
+      output: 'Output · Research memo and reproducible baseline suite.'
+    - icon: 'chart'
+      days: 'M4–6'
       unit: 'Months'
-      title: 'Method and stress tests'
+      title: 'Develop & stress-test method'
       actions:
-        - 'Develop a grounded method combining uncertainty calibration with agent or probe signals.'
-        - 'Run controlled ablations across shift, multilingual, and failure-case regimes.'
-      output: 'Defensible empirical results with honest boundary conditions.'
-    - days: 'M7–12'
+        - 'Pair finite-sample calibration with internal model signals for sequential multimodal decisions.'
+        - 'Run controlled ablations under distribution shift, multilingual conflict, and budget limits.'
+      output: 'Output · Empirical results with explicit boundary conditions.'
+    - icon: 'book'
+      days: 'M7–12'
       unit: 'Months'
-      title: 'Publish and release'
+      title: 'Submit & open-source'
       actions:
-        - 'Draft a peer-reviewed submission targeting top ML, NLP, or AI safety venues.'
-        - 'Release reproducible code, datasets, and evaluation suites for the community.'
-      output: 'Submitted manuscript and open-source research artefacts.'
-  closing: 'Exploring a PhD candidate, visiting researcher, or joint study? Let’s talk.'
+        - 'Draft a peer-reviewed submission targeting top ML, NLP, or AI safety conferences.'
+        - 'Release reproducible code, evaluation datasets, and negative-control checks.'
+      output: 'Output · Submitted manuscript and public artefacts.'
+  closing: 'Exploring a PhD candidate, visiting researcher, or joint paper?'
+  cta_label: 'vickyfeliren@gmail.com'
   notes: >-
-    In a doctoral or research collaboration, I start by reproducing the group’s
-    key baselines and checking hidden confounds in the evaluation protocol. Over
-    months four to six, I iterate on a tightly scoped method with controlled
-    ablations and explicit assumption checks. By the end of the first year, the
-    goal is a well-validated submission and open, reproducible artefacts.
+    In the first year of a doctoral programme or research collaboration, I begin
+    by reproducing baselines and auditing evaluation confounds, then build and
+    stress-test a tightly scoped method, and finish with a peer-reviewed
+    submission and open reproducible artefacts.

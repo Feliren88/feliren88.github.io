@@ -1,196 +1,211 @@
 # Industry Career Walking Deck — Applied Scientist & AI Engineer
-# Target audience: Hiring managers, engineering directors, technical recruiters, and HR.
+# MBB Action-Title structure + verified photographic & architecture exhibits + strict no-ai-slop edit.
 
-track_label: 'Industry · Applied Scientist & AI Engineer'
-audience_tag: 'For hiring managers and HR'
+kicker_prefix: 'CAREER WALKING DECK · INDUSTRY TRACK'
 
 intro:
-  title: 'I build reliable AI systems for high-stakes decisions.'
-  lead: 'Applied Scientist and AI Engineer with 5+ years shipping production ML, agentic workflows, forecasting, and model evaluation.'
-  location: 'Indonesia · Open worldwide'
+  title: 'Production AI built for high-stakes scale, audits, and clear failure bounds.'
+  lead: 'Lead and Senior AI Engineer and Applied Scientist with 5+ years shipping banking ML, agentic workflows, PayLater credit scoring, and multi-market forecasting.'
   role_line: 'Applied Scientist & AI Engineer'
-  personal: 'I bridge production engineering and applied research so teams deploy AI that holds up beyond the prototype.'
+  location: 'Jakarta · Open worldwide'
   roles: 'Open to Lead / Senior AI Engineer, ML Engineer, and Applied Scientist roles.'
+  proofs:
+    - icon: 'cpu'
+      title: '1M+ daily inferences at 99.99% availability'
+      detail: 'CPU face biometric e-KYC for Tier-1 banking plus separate PayLater mobile credit scoring (+35% approval efficiency, -25% defaults).'
+    - icon: 'workflow'
+      title: 'US$1.1M banking agents & 6-market APAC forecasting'
+      detail: 'End-to-end LangGraph call-centre workflows and split-conformal Share of Voice forecasts (-40% reporting latency).'
+    - icon: 'award'
+      title: 'Issued Patent IDS000010594 & peer-reviewed papers'
+      detail: 'ACL 2025/2026, IEEE GRSL Q1, Remote Sensing of Environment (IF 11.4), MDataSc GPA 4.0/4.0, 12 international awards.'
   notes: >-
-    I am Vicky Feliren, an Applied Scientist and AI Engineer with more than five
-    years of experience shipping production machine learning and enterprise AI
-    systems. My work spans banking biometrics, OJK-auditable credit scoring,
-    agentic call-centre automation, real-time fraud detection, and multi-market
-    forecasting. I combine production engineering ownership with applied
-    research in uncertainty calibration and evaluation so models stay reliable
-    after launch.
+    I am Vicky Feliren, a Lead and Senior AI Engineer and Applied Scientist with
+    more than five years delivering production machine learning systems. My work
+    spans Tier-1 banking face e-KYC handling over one million daily CPU
+    inferences, a US$1.1M banking call-centre AI agent programme, OJK-auditable
+    PayLater credit scoring, and calibrated APAC forecasting.
 
 track_record:
-  title: 'Five years shipping AI under real latency, audit, and scale constraints.'
-  lead: 'Selected systems I have designed, built, and validated across finance, enterprise, and research.'
+  kicker: '01 · TRACK RECORD & EXTERNAL PROOF'
+  title: 'Five years delivering regulated banking ML, enterprise forecasting, and independent talks.'
   metrics:
-    - value: '1M+ / day'
+    - icon: 'cpu'
+      value: '1M+ / day'
       label: 'Tier-1 banking face e-KYC'
-      detail: 'CPU OpenVINO service at 99.99% reported availability during login surges.'
-    - value: 'US$1.1M'
-      label: 'Banking call-centre AI agents'
-      detail: 'End-to-end LangGraph workflows with policy grounding and human handoff.'
-    - value: '6 markets'
-      label: 'APAC enterprise forecasting'
-      detail: 'Conformal Share of Voice ranges for a Fortune 500 beauty client.'
-    - value: '1 patent'
-      label: 'Issued patent and publications'
-      detail: 'Patent IDS000010594 plus papers in ACL, IEEE GRSL, and RSE.'
-  milestones:
-    - dates: '2021–2023'
-      stage: 'Production Banking ML'
-      title: 'Scale and regulation'
-      description: 'Delivered 1M+ daily Tier-1 e-KYC, PayLater mobile credit scoring, and sub-second fraud checks.'
-    - dates: '2023–2025'
-      stage: 'Remote Sensing & Patent'
-      title: 'Lead AI Scientist'
-      description: 'Built patented satellite pond detection (IDS000010594) and a domain AI chatbot.'
-    - dates: '2025'
-      stage: 'Enterprise AI & Agents'
-      title: 'Senior Data Scientist'
-      description: 'Built banking call-centre AI agents, 6-market APAC forecasting, and engineering standards.'
-    - dates: 'Dec 2025–Now'
-      stage: 'Independent Practice'
-      title: 'Applied AI & Evaluation'
-      description: 'Lead applied AI builds, win AI safety hackathons, and speak on reliability and privacy.'
-  conclusion: 'Verified engineering delivery backed by peer-reviewed evaluation methods.'
+      detail: 'OpenVINO CPU service running at 99.99% availability and 90% accuracy under national login peaks.'
+    - icon: 'workflow'
+      value: 'US$1.1M'
+      label: 'Banking call-centre agents'
+      detail: 'Stateful LangGraph workflows with curated policy RAG, typed tool boundaries, and human handoff.'
+    - icon: 'chart'
+      value: '6 markets'
+      label: 'APAC conformal forecasting'
+      detail: 'Fortune 500 Share of Voice system cutting reporting latency 40% and speeding planning cycles 30%.'
+    - icon: 'shield'
+      value: '+35% / -25%'
+      label: 'PayLater mobile underwriting'
+      detail: 'Higher approval efficiency and lower defaults over a 6-month client window under OJK auditability.'
+  photos:
+    - src: '/assets/img/speaking/bank-indonesia-data-privacy-talk.webp'
+      alt: 'Vicky Feliren speaking on stage at Bank Indonesia on Safeguarding Data, Privacy and Analytics.'
+      title: 'Bank Indonesia Invited Talk'
+      caption: 'Spoke on data privacy, synthetic data, and responsible analytics governance (Oct 2024).'
+      contain: false
+    - src: '/assets/img/speaking/microsoft-azure-apac-winner.webp'
+      alt: 'Microsoft Azure Virtual Hackathon APAC Regional Champion official winner announcement.'
+      title: 'Microsoft Azure APAC Champion'
+      caption: 'Won the APAC-wide Grab travel-time challenge with an H3 + XGBoost ETA API built in 48 hours.'
+      frame: 'contain-light'
+    - src: '/assets/img/speaking/monash-muse-data-science-panel.webp'
+      alt: 'Monash University Indonesia MuSE panel flyer featuring Vicky Feliren on cross-sector data science.'
+      title: 'Monash MuSE Industry Panel'
+      caption: 'Invited industry panellist explaining how ML practice differs across banking, consulting, and research.'
+      frame: 'contain'
+  source: 'Source · Production monitoring records, Issued Patent IDS000010594, and verified public event archives.'
   notes: >-
-    Here is the summary of what I have shipped over the past five years. In
-    banking, I optimised face verification on CPUs for over one million daily
-    requests at 99.99% availability and delivered OJK-auditable credit scoring.
-    I built end-to-end AI agent workflows for a US$1.1M banking call-centre
-    automation programme and delivered calibrated forecasting across six APAC
-    markets for a Fortune 500 client. Earlier, I served as Lead AI Scientist on
-    an issued remote-sensing patent and co-authored papers at ACL, IEEE GRSL, and
-    Remote Sensing of Environment.
+    This slide puts quantitative production delivery next to independent
+    external recognition. Across finance and enterprise APAC, I have built CPU
+    e-KYC for over a million daily requests, a US$1.1M banking agentic workflow,
+    a 6-market conformal forecasting pipeline, and OJK-auditable PayLater
+    scoring. Outside project delivery, I have spoken at Bank Indonesia, won the
+    Microsoft Azure APAC hackathon, and joined Monash industry panels.
 
 production_systems:
-  title: 'Banking AI built for scale, audits, and safe human handoff.'
-  metadata: 'Flagship production and enterprise AI systems'
+  kicker: '02 · FLAGSHIP PRODUCTION SYSTEMS'
+  title: 'Stateful banking agents and CPU face e-KYC built to hold up under compliance and load.'
   cards:
-    - badge: 'Agentic AI · US$1.1M programme'
+    - exhibit: 'EXHIBIT 1 · AGENTIC AI (US$1.1M PROGRAMME)'
       title: 'Banking call-centre AI agent workflows'
       image: '/assets/img/usecases/banking-call-center-agentic-ai.webp'
       image_light: '/assets/img/usecases/banking-call-center-agentic-ai-light.webp'
-      alt: 'Pipeline diagram for banking call-centre agentic AI from enquiry intake through LangGraph router and policy RAG to grounded reply or human handoff.'
-      summary: 'Designed stateful LangGraph workflows coordinating intent triage, curated policy RAG, typed tool interfaces, LangSmith trace audits, and structured specialist handoff.'
+      alt: 'Architecture blueprint for banking call-centre AI agents using LangGraph routing, policy RAG, LangSmith audit, and human handoff.'
+      summary: 'Replaced fragile single-prompt chatbots with explicit LangGraph state graphs grounded in bank policy documents and typed service APIs.'
       points:
-        - 'Explicit state transitions prevented uncontrolled agent loops under banking compliance rules.'
-        - 'Escalation passed verified context and case summaries directly to human specialists.'
+        - 'Separated read-only lookups from state-changing actions with schema checks and bounded retries.'
+        - 'Routed ambiguous or regulated intents to human specialists with a concise verified case summary and LangSmith trace.'
       href: '/usecases/banking-call-center-agentic-ai/'
       link_label: 'Read agentic AI case'
-    - badge: 'Tier-1 Banking e-KYC · 1M+ daily requests'
-      title: 'CPU face biometrics and anti-spoofing'
+    - exhibit: 'EXHIBIT 2 · TIER-1 BANKING E-KYC (1M+ DAILY REQUESTS)'
+      title: 'CPU face biometrics, anti-spoofing, and liveness'
       image: '/assets/img/usecases/biometric-authentication-ekyc.webp'
       image_light: '/assets/img/usecases/biometric-authentication-ekyc-light.webp'
-      alt: 'Pipeline diagram for Tier-1 banking face biometric e-KYC on OpenVINO CPUs with anti-spoofing and sync/async load testing.'
-      summary: 'Optimised MobileNet with Intel OpenVINO for Tier-1 banking e-KYC verification and anti-spoofing under national login surges, plus built a separate PayLater mobile credit scorecard.'
+      alt: 'Architecture blueprint for Tier-1 banking face biometric e-KYC optimised with MobileNet and OpenVINO on CPUs.'
+      summary: 'Optimised MobileNet under Intel OpenVINO on CPU servers to verify national onboarding and login traffic without GPU cost spikes.'
       points:
-        - 'e-KYC reached 99.99% availability and 90% accuracy at 1M+ daily requests on CPUs.'
-        - 'Separate PayLater mobile credit scoring raised approval efficiency 35% and cut defaults 25%.'
+        - 'Sustained 99.99% reported availability and 90% verification accuracy across 1M+ daily requests.'
+        - 'Ran synchronous and asynchronous JMeter load suites across verification, anti-spoofing, and liveness modules before launch.'
       href: '/usecases/biometric-authentication-ekyc/'
       link_label: 'Read face e-KYC case'
-  footer_note: 'Client identities remain confidential under NDA. Metrics reflect verified project records.'
+  takeaway: 'Explicit state boundaries, CPU runtime optimisation, and pre-launch load testing prevent production failures when real traffic arrives.'
+  source: 'Source · Delivered enterprise and banking production systems; client identities remain confidential under NDA.'
   notes: >-
-    Two systems show how I approach high-stakes AI. First, for a US$1.1M banking
-    call-centre programme, I built explicit LangGraph agent workflows rather
-    than unconstrained autonomous loops. Every step was grounded in curated bank
-    policy, traced in LangSmith, and wired to escalate cleanly to human
-    specialists. Second, for production banking authentication and lending, I
-    optimised face verification on CPUs with OpenVINO to serve more than one
-    million daily requests at 99.99% availability, alongside an OJK-auditable
-    credit scorecard that raised approval efficiency by 35% and reduced defaults
-    by 25% over a six-month monitored window.
+    Both exhibits show how I engineer AI for regulated environments. On the
+    left, explicit LangGraph state machines and LangSmith trace logging make
+    multi-step banking call-centre automation auditable and safe to escalate. On
+    the right, OpenVINO CPU optimisation and JMeter load testing kept Tier-1
+    banking e-KYC at 99.99% uptime through national traffic surges.
 
 decision_intelligence:
-  title: 'Calibrated forecasting and sub-second fraud detection.'
-  status: 'Decision intelligence and real-time ML systems'
-  lead: 'Replaced delayed monthly spreadsheets with conformal forecasts across 6 APAC markets and designed 3-stage streaming fraud checks.'
-  scale: '6'
-  scale_label: 'APAC markets covered by conformal forecasts'
-  target: '-40%'
-  target_label: 'Reporting latency reduction vs spreadsheets'
-  target_note: 'Conformal intervals targeted 90% rolling-holdout coverage. Diagrams are schematic.'
-  outcome: 'Commercial planning cycles ran 30% faster, and the 3-stage Kafka and Redis fraud design became the team template.'
-  source: '/usecases/share-of-voice-forecasting/'
-  source_secondary: '/usecases/fraud-detection-pipeline/'
-  steps:
-    - title: 'Structured pipelines'
-      description: 'BigQuery and dbt for batch forecasting; Kafka streams and Redis features for sub-second scoring.'
-    - title: 'Models and uncertainty'
-      description: 'XGBoost, split-conformal intervals, SHAP explanations, and graph anomaly detection.'
-    - title: 'Operational decisions'
-      description: 'Defensible budget ranges for finance leads and real-time fraud routing under 1 second.'
+  kicker: '03 · UNDERWRITING & DECISION INTELLIGENCE'
+  title: 'Auditable PayLater credit scoring and calibrated APAC forecasts tie ML directly to business metrics.'
+  cards:
+    - exhibit: 'EXHIBIT 3 · PAYLATER UNDERWRITING (+35% APPROVALS, -25% DEFAULTS)'
+      title: 'Alternative credit scoring from mobile phone features'
+      image: '/assets/img/usecases/alternative-credit-scoring-paylater.webp'
+      image_light: '/assets/img/usecases/alternative-credit-scoring-paylater-light.webp'
+      alt: 'Architecture blueprint for PayLater alternative credit scoring using mobile signals, MLflow, SHAP fairness checks, and OJK-auditable scorecard.'
+      summary: 'Built a separate PayLater application scoring service using consented mobile transaction, behavioural, and device signals for thin-file borrowers.'
+      points:
+        - 'Converted calibrated logistic models into an OJK-auditable points scorecard with SHAP demographic fairness records.'
+        - 'Raised loan approval efficiency 35% and lowered defaults 25% over a 6-month client-monitored window.'
+      href: '/usecases/alternative-credit-scoring-paylater/'
+      link_label: 'Read PayLater credit case'
+    - exhibit: 'EXHIBIT 4 · FORTUNE 500 APAC FORECASTING (6 MARKETS, -40% LATENCY)'
+      title: 'Share of Voice forecasting with split-conformal intervals'
+      image: '/assets/img/usecases/share-of-voice-forecasting.webp'
+      image_light: '/assets/img/usecases/share-of-voice-forecasting-light.webp'
+      alt: 'Architecture blueprint for APAC Share of Voice forecasting using BigQuery, dbt, XGBoost, split-conformal intervals, and planning dashboards.'
+      summary: 'Replaced late monthly spreadsheets with automated BigQuery, dbt, XGBoost, and split-conformal intervals across 6 APAC markets and 4 ad platforms.'
+      points:
+        - 'Expanded from 1 to 3 countries in 2 months; cut reporting latency 40% and sped planning cycles 30%.'
+        - 'Paired 90% rolling-holdout interval targets with SHAP driver views finance leads could audit.'
+      href: '/usecases/share-of-voice-forecasting/'
+      link_label: 'Read APAC forecasting case'
+  takeaway: 'Also designed a sub-second 3-stage Kafka and Redis payment fraud pipeline (rules, XGBoost, graph anomaly) adopted as an internal deployment template.'
+  source: 'Source · Production PayLater monitoring window (6 months) and Fortune 500 APAC forecasting rollout.'
   notes: >-
-    Beyond banking agents and biometrics, I have built decision-intelligence
-    pipelines across batch and real-time environments. For a Fortune 500 beauty
-    client, I built a BigQuery, dbt, XGBoost, and split-conformal forecasting
-    pipeline across six APAC markets. It cut reporting latency by 40% and sped
-    up planning cycles by 30%. On real-time payments, I designed a three-stage
-    Kafka and Redis fraud pipeline combining rule pre-filters, XGBoost scoring,
-    and graph anomaly detection within a sub-second approval budget.
+    Exhibit 3 shows my separate PayLater credit scoring service, built from
+    alternative mobile signals and converted into an OJK-auditable points
+    scorecard with SHAP fairness documentation. Exhibit 4 shows the 6-market
+    APAC forecasting pipeline where split-conformal ranges gave media and
+    finance directors defensible budget intervals.
 
 how_i_work:
-  title: 'How I take AI from ambiguous problem to reliable service.'
+  kicker: '04 · OPERATING MODEL & TECHNICAL STACK'
+  title: 'Full-stack ML ownership paired with formal evaluation and clear stakeholder communication.'
   proofs:
-    - title: 'End-to-end engineering'
-      evidence: 'Python, PyTorch, LangGraph, XGBoost, BigQuery, dbt, Spark, Kafka, Vertex AI, AWS, and Kubernetes.'
-      contribution: 'Owned data pipelines, inference optimisation, CI/CD standards, and production handoff.'
+    - icon: 'layers'
+      title: 'Production ML & data systems'
+      evidence: 'Python, PyTorch, LangGraph, XGBoost, BigQuery, dbt, Spark, Kafka, Redis, OpenVINO, Vertex AI, AWS, Kubernetes.'
+      contribution: 'Owned pipelines, inference optimisation, code-review standards, and reproducibility practices across 5+ products.'
       href: '/usecases/'
-      label: 'Browse 24 case studies'
-    - title: 'Evaluation and safety'
-      evidence: 'Conformal calibration, LangSmith tracing, prompt-override probes (AUC 0.998), and multilingual VLM audits.'
-      contribution: 'Measures silent failure modes and sets clear rules for when a human steps in.'
+      label: 'Browse all 24 case studies'
+    - icon: 'shield'
+      title: 'Evaluation & reliability engineering'
+      evidence: 'Conformal calibration, LangSmith trace audits, prompt-hijack probing (AUC 0.998), and multilingual VLM stress tests.'
+      contribution: 'Finds silent failure slices across languages and shifts before users hit them in production.'
       href: '/research/'
       label: 'Explore evaluation work'
-    - title: 'Stakeholder clarity'
-      evidence: 'OJK fairness audits, Fortune 500 executive reviews, Bank Indonesia invited talk, and press commentary.'
-      contribution: 'Explains model trade-offs, uncertainty ranges, and risk clearly to non-technical leaders.'
+    - icon: 'users'
+      title: 'Cross-functional & regulatory alignment'
+      evidence: 'OJK fairness audits, Fortune 500 executive demos, Bank Indonesia invited talk, and ASEAN AI regulation press commentary.'
+      contribution: 'Explains model assumptions, latency trade-offs, and risk bounds cleanly to executives and auditors.'
       href: '/experience/'
       label: 'Read full experience'
-  growth_title: 'Target role and team fit'
-  growth: 'Lead / Senior AI Engineer, ML Engineer, or Applied Scientist roles building dependable systems in production.'
-  action: 'Best fit for teams that value end-to-end ownership, strong baselines, honest evaluation, and measurable user impact.'
-  stack_summary: 'MDataSc (Monash, GPA 4.0/4.0) · BCompSc (Monash) · 12 international awards'
+  growth_title: 'Target role and stack'
+  growth: 'Lead / Senior AI Engineer, ML Engineer, or Applied Scientist roles shipping high-consequence systems.'
+  action: 'MDataSc (Monash, GPA 4.0/4.0) · BCompSc (Monash) · Promoted to Senior within 12 months · 12 international awards.'
+  source: 'Source · Verified engineering record across 24 documented case studies and public publications.'
   notes: >-
-    Hiring managers usually ask how I operate inside a team. First, I own the
-    full vertical slice from data pipelines and model training to cloud serving
-    and observability. Second, my research background shows up directly in
-    evaluation: calibrated intervals, trace logging, and stress testing across
-    languages and adversarial prompts. Third, I communicate clearly with
-    regulators, product leads, and finance teams so technical trade-offs turn
-    into aligned decisions.
+    Hiring managers want to know how I operate day to day. I own the complete
+    vertical slice from data engineering and model training to serving and
+    observability, back every release with concrete failure-mode evaluation, and
+    translate model trade-offs cleanly for product, finance, and compliance
+    stakeholders.
 
 onboarding:
-  title: 'How I ramp into a new engineering or applied science team.'
-  lead: 'A proposed 90-day plan shaped around your baselines, architecture, and error costs.'
+  kicker: '05 · FIRST 90 DAYS EXECUTION PLAN'
+  title: 'A concrete 90-day ramp built around reproducible baselines, measured gains, and clean handoff.'
   periods:
-    - days: '30'
+    - icon: 'target'
+      days: '01–30'
       unit: 'Days'
-      title: 'Map the system and baseline'
+      title: 'Audit system and baseline'
       actions:
-        - 'Learn the product metric, error costs, data contracts, and serving constraints.'
-        - 'Reproduce the current production baseline and audit its failure slices.'
-      output: 'Verified baseline and prioritised bottleneck map.'
-    - days: '60'
+        - 'Map the core product metric, error costs, latency limits, and upstream data contracts.'
+        - 'Reproduce the current production baseline and isolate its highest-cost failure slices.'
+      output: 'Output · Reproducible baseline and ranked bottleneck map.'
+    - icon: 'workflow'
+      days: '31–60'
       unit: 'Days'
-      title: 'Ship a measured upgrade'
+      title: 'Build a measured upgrade'
       actions:
-        - 'Build and benchmark one high-leverage model, agent workflow, or evaluation improvement.'
-        - 'Stress-test latency, edge cases, and subgroup reliability in offline and shadow runs.'
-      output: 'Reviewed candidate backed by clear ablation evidence.'
-    - days: '90'
+        - 'Ship one high-leverage model, agent workflow, or evaluation improvement against the baseline.'
+        - 'Benchmark latency, subgroup accuracy, and failure behaviour in offline and shadow runs.'
+      output: 'Output · Reviewed candidate backed by ablation data.'
+    - icon: 'shield'
+      days: '61–90'
       unit: 'Days'
-      title: 'Deploy and harden'
+      title: 'Deploy and standardise'
       actions:
-        - 'Ship to production with trace observability, drift checks, and escalation guardrails.'
-        - 'Document model cards, runbooks, and reusable patterns for the wider team.'
-      output: 'Dependable production capability your team can extend.'
-  closing: 'Hiring for a Lead / Senior AI Engineer or Applied Scientist? Let’s talk.'
+        - 'Launch to production with trace observability, drift alerts, and clear human-escalation rules.'
+        - 'Write concise model cards, runbooks, and reusable evaluation checks for the team.'
+      output: 'Output · Monitored production service owned by the team.'
+  closing: 'Hiring for a Lead / Senior AI Engineer or Applied Scientist?'
+  cta_label: 'vickyfeliren@gmail.com'
   notes: >-
-    In the first thirty days, I focus on understanding the product decision,
-    reproducing the baseline, and mapping where current models fail. By day
-    sixty, I aim to deliver a bounded, high-leverage improvement backed by
-    ablation and latency numbers. By day ninety, I ship it with observability,
-    escalation guardrails, and clean documentation so the whole engineering
-    organisation benefits.
+    In the first thirty days I establish a reproducible baseline and map where
+    current models fail. By day sixty I deliver a bounded improvement verified
+    against that baseline. By day ninety I harden deployment with monitoring,
+    escalation guardrails, and clear runbooks.

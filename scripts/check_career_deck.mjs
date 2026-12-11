@@ -17,7 +17,7 @@ const singleProcess = process.argv.includes('--single-process');
 const checkSnapshots = process.argv.includes('--snapshots');
 const snapshotURLs = new Set(['preview.html', 'one-page-preview.html'].map(name => pathToFileURL(resolve(root, 'docs/career-deck', name)).href));
 const output = exportFiles ? resolve(root, 'assets/career-deck') : tmpdir();
-const mime = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.woff2': 'font/woff2', '.pdf': 'application/pdf' };
+const mime = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2', '.pdf': 'application/pdf' };
 // Request interception keeps verification offline while preserving public PDF links.
 const origin = 'https://vickyfeliren.com';
 let chrome;
@@ -220,7 +220,7 @@ try {
         assert.equal(await p.evaluate("[...document.querySelectorAll('section.deck-slide')].filter(n => n.getBoundingClientRect().height > 0).length"), deck.slides.length);
         assert.ok(await p.evaluate("[...document.querySelectorAll('section.deck-slide img')].every(n => n.complete && n.naturalWidth > 0)"), `Artwork must load on ${deck.name}.`);
         if (width <= 390) {
-          assert.ok(await p.evaluate(`document.querySelector('.deck-intro-copy').getBoundingClientRect().width >= ${width * .7}`), 'Phone copy must use a readable share of the viewport.');
+          assert.ok(await p.evaluate(`document.querySelector('.deck-cover-main').getBoundingClientRect().width >= ${width * .7}`), 'Phone copy must use a readable share of the viewport.');
         }
         await overflow(p);
         await p.close();
@@ -277,7 +277,7 @@ try {
     await p.cdp('Emulation.setDeviceMetricsOverride', { width: 816, height: 1056, deviceScaleFactor: 1, mobile: false });
     await p.evaluate('new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))');
     if (path.includes('print-pdf')) {
-      assert.equal(await p.evaluate("getComputedStyle(document.querySelector('section.deck-slide')).paddingLeft"), '68px', 'The PDF must preserve slide gutters.');
+      assert.equal(await p.evaluate("getComputedStyle(document.querySelector('section.deck-slide:not(.deck-cover)')).paddingLeft"), '56px', 'The PDF must preserve slide gutters.');
     }
     const printOverflow = await p.evaluate(`(() => {
       const containers = [...document.querySelectorAll('section.deck-slide, .career-one-page')];
