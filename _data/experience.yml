@@ -36,16 +36,19 @@ work_experience:
     role: 'Senior Data Scientist · Founding Technical Member, Jakarta Office'
     engagement_type: 'Employment · Enterprise AI consulting'
     location: 'Global AI & data consultancy · Founding technical member, Jakarta office'
-    description: "As the first technical hire in Jakarta, I established the office's ML engineering foundation from scratch and delivered forecasting, calibrated uncertainty, and RAG evaluation systems for Fortune 500 clients across APAC."
-    problem: 'Media and finance leaders across APAC planned with late monthly spreadsheets and single-number estimates. They used these to set regional budgets, commit ad inventory, and plan liquidity.'
-    ownership: 'I was the Jakarta office’s first and only technical hire. I owned scoping, BigQuery and dbt pipelines, and modelling. I also owned split-conformal calibration, Vertex AI deployment, and Streamlit planning tools. I walked stakeholders through results and set the office’s code review and reproducibility standards.'
+    description: "As the first technical hire in Jakarta, I established the office's ML engineering foundation from scratch and delivered APAC forecasting, banking call-centre AI agent workflows (US$1.1M project), and RAG evaluation systems for enterprise clients."
+    problem: 'Enterprise clients across APAC faced slow manual workflows and uncalibrated single-number forecasts in regional media planning, financial liquidity, and high-volume banking call centres.'
+    ownership: 'I was the Jakarta office’s first technical hire. I owned scoping, BigQuery and dbt pipelines, forecasting with split-conformal calibration, LangGraph agentic workflows, and Vertex AI deployment. I walked stakeholders through results and set the office’s code review and reproducibility standards.'
     outcomes:
+      - 'Built AI agent workflows for end-to-end banking call-centre automation in a US$1.1M enterprise project, combining stateful routing, policy-grounded retrieval, and structured human handoff.'
       - 'Delivered a Share of Voice forecasting system with calibrated intervals (90% coverage target) and SHAP driver explanations. It covered 6 APAC markets, 5 categories, 4 divisions, and 4 platforms. It grew from 1 to 3 countries in 2 months.'
       - 'Against the old monthly spreadsheets, reporting latency fell 40% and commercial planning cycles ran 30% faster.'
       - 'Delivered 2 more Fortune 500 forecasting projects in parallel 2-week sprints, with model cards at handoff. One forecast media reach and CPM. The other forecast liquidity ranges from financial transactions.'
       - 'Built a RAG proof of concept with human fact-checking and LangSmith tracing of prompts.'
-    constraints: 'Hundreds of short, noisy time series and 2-week executive sprints. Commercial teams needed ranges they could explain and defend to finance leaders.'
+    constraints: 'Strict banking compliance boundaries, hundreds of short noisy time series, and 2-week executive sprints requiring auditable outputs.'
     case_links:
+      - label: 'Banking call-centre AI agents'
+        href: '/usecases/banking-call-center-agentic-ai/'
       - label: 'APAC Share of Voice forecasting'
         href: '/usecases/share-of-voice-forecasting/'
       - label: 'Parallel Fortune 500 forecasting sprints'

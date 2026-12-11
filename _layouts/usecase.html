@@ -53,10 +53,12 @@ layout: default
         | replace: 'accuracy_pct', 'Accuracy (%)'
         | replace: 'global_benchmark_retention_pct', 'Global quality retained (%)'
         | replace: 'output_hijack_success_rate_pct', 'Unsteered hijack rate (%)'
+        | replace: 'building_window_s', 'Building window (s)'
+        | replace: 'site_window_s', 'Site window (s)'
+        | replace: 'watermark_s', 'Watermark (s)'
         | replace: '_pct', ' (%)'
         | replace: '_km2', ' (km²)'
         | replace: '_gb', ' (GB)'
-        | replace: '_s', ' (s)'
         | replace: '_', ' ' %}
       <span class="uc-metric-pill">
         <strong>{{ pair[1] }}</strong>

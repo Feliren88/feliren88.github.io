@@ -337,6 +337,141 @@ usecases:
     href: "/solutions/#production-ml-engineering"
   - label: AI Reliability & Evaluation
     href: "/solutions/#ai-reliability-evaluation"
+- id: banking-call-center-agentic-ai
+  title: Agentic AI workflows for banking call-centre automation
+  category: production
+  tags:
+  - Agentic AI
+  - LangGraph
+  - RAG
+  - Banking
+  - Tool Calling
+  - Human-in-the-Loop
+  - LangSmith
+  - Guardrails
+  venue: Senior Data Scientist, Founding Technical Member (2025)
+  role: Senior Data Scientist / Lead AI Engineer
+  keywords:
+  - Agentic AI
+  - Banking call centre
+  - LangGraph
+  - Call-centre automation
+  - Human-in-the-loop escalation
+  - Enterprise AI
+  hook: |-
+    I built AI agent workflows for end-to-end banking call-centre automation in
+    a US$1.1M enterprise project. The design combined stateful routing,
+    policy-grounded retrieval, tool execution, and structured escalation to human
+    specialists.
+  situation: |-
+    Retail banking call centres process high daily volumes of customer enquiries
+    covering accounts, cards, fee rules, service requests, and dispute steps.
+    Frontline agents often search across scattered internal policy manuals and
+    core banking tools while customers wait on the line. Long handling times and
+    uneven policy lookup raise operating costs and hurt customer trust.
+
+    An enterprise bank commissioned a US$1.1M (IDR 20B) programme to automate
+    end-to-end call-centre workflows with AI agents. The goal was to resolve
+    routine multi-step requests accurately while giving human specialists clean
+    context for complex or regulated cases.
+  complication: |-
+    Banking customer service carries strict privacy, audit, and compliance
+    obligations. A hallucinated fee rule, an unverified account action, or a
+    prompt override creates direct financial and regulatory exposure. Single-turn
+    chatbots break down on realistic calls because enquiries shift mid-dialogue,
+    require identity verification before action, and span several backend checks.
+
+    Moreover, unconstrained autonomous agents can loop on tools or reply
+    confidently when retrieved policy text is incomplete. Therefore, the workflow
+    needed explicit state transitions, grounded tool schemas, and deterministic
+    rules for handing off to a human agent.
+  resolution:
+    agent_orchestration: |-
+      I designed stateful multi-step agent workflows in LangGraph to coordinate
+      intent triage, clarification, retrieval, and backend tool calls. Rather
+      than relying on one free-form prompt, the graph separated conversation
+      state into explicit nodes with typed inputs and bounded retry paths.
+
+      Incoming requests first passed through an intent and verification router.
+      Routine informational enquiries routed to policy retrieval, while
+      account-specific or multi-step requests moved through structured slot
+      collection before calling downstream service actions.
+    policy_grounding_and_tools: |-
+      The agent retrieved bank procedures and product terms through a
+      retrieval-augmented generation layer tied to curated internal knowledge
+      sources. Responses stayed grounded in cited policy passages so answers
+      matched current bank rules rather than model memory.
+
+      For operational requests, the workflow exposed validated tool interfaces
+      with strict schema checks and permission boundaries. Separating read-only
+      lookups from state-changing actions reduced the blast radius of any
+      misclassified user request.
+    guardrails_and_human_handoff: |-
+      High-risk intents, missing policy evidence, failed tool checks, and
+      repeated user clarifications triggered a structured handoff to human
+      call-centre specialists. Escalation passed a concise case summary,
+      verified customer context, and attempted steps directly to the specialist
+      queue.
+
+      This design kept customers from repeating information after escalation. It
+      also constrained the automated agent to operating regimes where policy
+      grounding and tool verification remained reliable.
+    evaluation_and_observability: |-
+      I instrumented multi-step execution traces and prompt versions using
+      LangSmith. Every conversation turn recorded retrieved passages, router
+      branches, tool arguments, and escalation outcomes for audit and debugging.
+
+      Scenario-based regression tests evaluated routine queries, multi-turn
+      clarifications, out-of-policy requests, and adversarial prompts. Human
+      domain reviewers checked factual accuracy and compliance wording before
+      workflow updates moved forward.
+  tech_stack:
+    frameworks:
+    - Python
+    - LangGraph
+    - LangChain
+    capabilities:
+    - Agentic workflows
+    - RAG
+    - Structured tool calling
+    - Guardrails
+    - Human-in-the-loop escalation
+    observability:
+    - LangSmith
+    - Prompt versioning
+    - Trace evaluation
+    cloud:
+    - GCP (Vertex AI, BigQuery)
+  metrics:
+    project_scale: US$1.1M (IDR 20B)
+    workflow_scope: End-to-end call centre
+    sector: Enterprise banking
+  impact: |-
+    The workflow architecture provided a structured blueprint for automating
+    end-to-end banking call-centre enquiries without sacrificing auditability or
+    human oversight. Combining explicit LangGraph state machines, grounded
+    policy retrieval, and trace logging gave engineering and risk teams clear
+    visibility into every automated step.
+
+    Delivering this architecture inside a US$1.1M enterprise banking engagement
+    also established reusable patterns for multi-step agent evaluation, tool
+    boundaries, and safe human escalation.
+  work_type: Enterprise AI consulting system
+  domains:
+  - financial-services
+  - enterprise-ai
+  - production-ml
+  - ai-reliability-safety
+  ownership_note: Senior Data Scientist and founding technical member in Jakarta. Designed and built the multi-step AI agent workflows, state routing, retrieval grounding, escalation structure, and trace evaluation setup for the banking call-centre automation project.
+  tradeoffs: Chose explicit stateful LangGraph workflows with typed tool boundaries and mandatory human-escalation nodes over unconstrained autonomous agent loops. Explicit state transitions require more upfront workflow design, yet they make compliance audits, failure tracing, and safe fallback predictable in regulated banking operations.
+  limitations: Enterprise consulting delivery (2025) for an anonymised banking client (US$1.1M, converted from IDR 20 billion at BI JISDOR). Client identity, internal banking API topologies, and call-deflection metrics remain confidential under NDA. Architectural details in this draft are framed at the workflow level for public review.
+  related_solutions:
+  - label: Agentic AI & Tool-Using Workflows
+    href: "/solutions/#agentic-ai-workflows"
+  - label: AI Reliability & Evaluation
+    href: "/solutions/#ai-reliability-evaluation"
+  - label: Production ML & AI Engineering
+    href: "/solutions/#production-ml-engineering"
 - id: fraud-detection-pipeline
   title: Real-time fraud detection pipeline
   category: production

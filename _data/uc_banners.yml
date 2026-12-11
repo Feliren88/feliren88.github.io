@@ -19,6 +19,8 @@ commonlid-language-identification:
   alt: "End-to-end pipeline diagram: CommonCrawl text (code-switched · romanized) → Production LID stack (fastText · GlotLID · OpenLID) → Stratified eval (noise regimes isolated) → Failure map (guidance for LLM corpora)"
 share-of-voice-forecasting:
   alt: "End-to-end pipeline diagram: SimilarWeb + Traackr (competitive intel) + Client media data (BigQuery · dbt) → XGBoost (SHAP-validated forecasts) → Split conformal (distribution-free intervals) → Planning dashboards (Streamlit · APAC markets)"
+banking-call-center-agentic-ai:
+  alt: "End-to-end pipeline diagram: Customer enquiry (banking call centre) → LangGraph router (intent · state · slots) → Policy RAG + tools (curated KB · typed APIs) → Grounded reply (audited · logged) + Human handoff (context + case summary)"
 biometric-authentication-credit-scoring:
   alt: "End-to-end pipeline diagram: Login surge traffic (major bank clients) → MobileNet · OpenVINO (CPU-optimised runtime) → Verification API (sync + async load-tested) → Credit scorecard (points-based · explainable)"
 fraud-detection-pipeline:

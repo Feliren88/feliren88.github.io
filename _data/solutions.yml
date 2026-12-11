@@ -80,14 +80,14 @@ offerings:
       - "Escalation and abstention policy specifying when a human takes over"
       - "Safety review covering prompt overrides, retrieval failures, and cost limits"
     evidence:
+      - label: "End-to-end banking call-centre AI agent workflows (US$1.1M enterprise project)"
+        href: "/usecases/banking-call-center-agentic-ai/"
       - label: "ENCP route-level calibration for sequential agents (arXiv 2026)"
         href: "/usecases/vln-conformal-prediction/"
       - label: "Goal Hijack Probe for prompt-override detection (AUC 0.998)"
         href: "/usecases/goal-hijack-probe/"
       - label: "Multilingual VLM cross-modal conflict and abstention audit"
         href: "/usecases/multilingual-vlm-crossmodal-conflict/"
-      - label: "RAG proof of concept with human verification and LangSmith tracing"
-        href: "/usecases/share-of-voice-forecasting/"
     cta_label: "Discuss an agentic AI system"
     cta_href: "/contact/?type=consulting&topic=agentic-ai-workflows#enquiry-composer"
 

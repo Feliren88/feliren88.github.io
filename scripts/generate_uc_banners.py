@@ -269,6 +269,26 @@ SPECS = [
     metrics=[("Calibrated", "coverage-guaranteed intervals"), ("Faster", "stakeholder reporting")],
   ),
   dict(
+    id="banking-call-center-agentic-ai",
+    chip="SENIOR DATA SCIENTIST",
+    lanes=["INTAKE", "AGENT GRAPH", "GROUNDING", "RESOLUTION"],
+    cols=[
+      [("Customer enquiry", "banking call centre", "in")],
+      [("LangGraph router", "intent · state · slots", "proc")],
+      [("Policy RAG + tools", "curated KB · typed APIs", "proc")],
+      [("Grounded reply", "audited · logged", "out"),
+       ("Human handoff", "context + case summary", "out")],
+    ],
+    edges=[
+      ((0, 0), (1, 0)),
+      ((1, 0), (2, 0)),
+      ((2, 0), (3, 0)),
+      ((2, 0), (3, 1)),
+    ],
+    loop=dict(frm=(2, 0), to=(1, 0), label="LangSmith traces · human review"),
+    metrics=[("Audit-ready", "stateful banking agents")],
+  ),
+  dict(
     id="biometric-authentication-credit-scoring",
     chip="LEAD ML ENGINEER",
     lanes=["TRAFFIC", "INFERENCE", "SERVICE", "CREDIT"],

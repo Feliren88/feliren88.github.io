@@ -334,7 +334,7 @@ try {
       });
       return results;
     })()`);
-    assert.equal(filterCounts['all'], 22);
+    assert.equal(filterCounts['all'], 23);
     for (const k of ['financial-services', 'enterprise-ai', 'production-ml', 'decision-intelligence', 'computer-vision', 'geospatial-intelligence', 'ai-reliability-safety', 'research-innovation']) {
       assert.ok(filterCounts[k] >= 2, `Filter ${k} should return matching cases, got ${filterCounts[k]}`);
     }
