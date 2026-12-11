@@ -28,7 +28,7 @@ municipal-waste-forecasting:
 demand-forecasting-consulting:
   alt: "End-to-end pipeline diagram: Data triage (quality audit · BigQuery) → XGBoost · Prophet (fit per problem) → Client validation (sign-off vs intuition) → Documented handoff (model card · retraining)"
 hakktaxi-ride-share:
-  alt: "End-to-end pipeline diagram: Trip logs + Weather feed + POI density → H3 hex features (temporal + spatial) → XGBoost surge (per-cell demand) → Demand heatmap (driver positioning)"
+  alt: "End-to-end pipeline diagram: Trip logs + Weather feed + POI density → H3 hex features (temporal + spatial) → XGBoost model (travel time per trip) → ETA in HakkTaxi (Azure Maps API)"
 telehealthmonitor-edge-ai:
   alt: "End-to-end pipeline diagram: Camera feed (chest-region video) → Pose + optical flow (respiratory-rate estimate) → On-device INT8 (ARM CPU · FP32→INT8) → 2G vitals uplink (vital signs only · no video)"
 community-ivr-voice-ai:

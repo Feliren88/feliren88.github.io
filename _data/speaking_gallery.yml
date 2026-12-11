@@ -9,7 +9,7 @@
   dates: '24 JUL 2026'
   title: 'Multilingual Vision-Language Models under Cross-Modal Conflict'
   organiser: 'AI Safety India · Apart Research Winners Live Talk'
-  detail: 'Live research talk presenting our Asia-Pacific winning multilingual VLM abstention and activation-steering study.'
+  detail: 'Live talk on our Asia-Pacific winning study of abstention and activation steering in multilingual VLMs.'
   image: '/assets/img/speaking/ai-safety-india-winners-talk.webp'
   width: 800
   height: 800
@@ -23,7 +23,7 @@
   dates: 'JUL 2026'
   title: 'Asia-Pacific Regional Winner, Global South AI Safety Hackathon'
   organiser: 'Apart Research (Apart Sprints)'
-  detail: 'Selected as an Asia-Pacific regional winner ($1,000 prize) out of 217 projects across Latin America, Africa, and Asia.'
+  detail: 'Named an Asia-Pacific regional winner ($1,000 prize) from 217 projects across Latin America, Africa, and Asia.'
   image: '/assets/img/speaking/apart-sprints-apac-winner.webp'
   width: 956
   height: 1126
@@ -37,7 +37,7 @@
   dates: '19 NOV 2026'
   title: 'Evaluasi AI dan Safety (Obrolan Dwimingguan #11)'
   organiser: 'SERTAI.ID · Komunitas AI Safety Indonesia'
-  detail: 'Invited speaker session covering practical AI evaluation methods, failure modes, and safety practices.'
+  detail: 'Invited talk on practical AI evaluation methods, failure modes, and safety practices.'
   image: '/assets/img/speaking/sertai-ai-evaluation-safety.webp'
   width: 800
   height: 800
@@ -50,7 +50,7 @@
   dates: 'OCT 2024'
   title: 'Safeguarding Data, Privacy and Analytics'
   organiser: 'Bank Indonesia · Invited Talk'
-  detail: 'Invited session at Bank Indonesia covering data synthesis, privacy safeguards, and responsible analytics governance.'
+  detail: 'Invited talk at Bank Indonesia on data synthesis, privacy safeguards, and governance for analytics.'
   image: '/assets/img/speaking/bank-indonesia-data-privacy-talk.webp'
   width: 1200
   height: 900
@@ -64,7 +64,7 @@
   dates: '15 OCT 2026'
   title: 'Sebelum Kamu Tekan Enter (AI Safety dari Sisi Pengguna)'
   organiser: 'JagaData.AI × SERTAI.ID'
-  detail: 'Online seminar speaker on user-facing AI safety alongside Dr. Fajri Koto (MBZUAI / Cambridge) and Damar Juniarto (PIKAT).'
+  detail: 'Online seminar on AI safety from the user’s side, with Dr. Fajri Koto (MBZUAI / Cambridge) and Damar Juniarto (PIKAT).'
   image: '/assets/img/speaking/jagadata-sertai-ai-safety.webp'
   width: 1200
   height: 1200
@@ -76,7 +76,7 @@
   dates: '28 OCT 2026'
   title: 'JSC Hands-on Workshop, Google Analytics 101'
   organiser: 'Jakarta Smart City (Government Initiative)'
-  detail: 'Invited workshop instructor guiding participants on reading analytics data and extracting operational insights.'
+  detail: 'Invited workshop on reading analytics data and turning it into operational insights.'
   image: '/assets/img/speaking/jsc-hands-on-workshop-ga101.webp'
   width: 900
   height: 1200
@@ -87,7 +87,7 @@
   dates: 'NOV 2026'
   title: 'ENCP, Episode-Normalized Conformal Prediction for VLN'
   organiser: 'Monash University Indonesia'
-  detail: 'Research poster presentation showcasing route-level conformal prediction for vision-and-language navigation.'
+  detail: 'Poster on route-level conformal prediction for vision-and-language navigation.'
   image: '/assets/img/speaking/monash-encp-poster-presentation.webp'
   width: 900
   height: 1200
@@ -100,7 +100,7 @@
   dates: 'NOV 2026'
   title: 'Ngoding Santai Bareng Python Indonesia'
   organiser: 'I-FEST Universitas Tadulako × PyPalu'
-  detail: 'Invited Multimodal AI and Data Science speaker for a Python Indonesia community workshop alongside Juan Intan Kanggrawan.'
+  detail: 'Invited speaker on multimodal AI and data science at a Python Indonesia community workshop, with Juan Intan Kanggrawan.'
   image: '/assets/img/speaking/ifest-pypalu-python-workshop.webp'
   width: 900
   height: 1200
@@ -111,7 +111,7 @@
   dates: '16 MAY 2025'
   title: 'MuSE, How Data Science Differs in Each Sector'
   organiser: 'Monash University Indonesia'
-  detail: 'Campus speaker session comparing applied data science across banking, consulting, government, and research.'
+  detail: 'Campus talk comparing applied data science in banking, consulting, government, and research.'
   image: '/assets/img/speaking/monash-muse-data-science-panel.webp'
   width: 1200
   height: 1200
@@ -119,12 +119,25 @@
   event_url: 'https://www.monash.edu/indonesia/students/muse/how-data-science-differs-in-each-sector'
   event_label: 'Event page'
 
+- id: 'iisf-2024-panel-discussion'
+  type: 'Speaker'
+  dates: '2024'
+  title: 'Virtual Academic Dialogue, Indonesia International Sustainability Forum'
+  organiser: 'IISF 2024 · Energy Academy Indonesia (ECADIN)'
+  detail: 'Panel on AI and remote sensing for mining biodiversity impact. Our Monash hub won Most Visionary Research.'
+  image: '/assets/img/speaking/iisf-2024-panel-discussion.webp'
+  width: 1200
+  height: 800
+  alt: 'Vicky Feliren speaking on a three-person panel at the Virtual Academic Dialogue for the Indonesia International Sustainability Forum 2024 with ECADIN'
+  event_url: 'https://www.monash.edu/indonesia/news/mining-spatial-data-intelligence-research-hub-wins-most-visionary-research-at-iisf-2024'
+  event_label: 'Monash news'
+
 - id: 'microsoft-azure-apac-winner'
   type: 'Hackathon Winner'
   dates: 'AUG 2020'
   title: 'Microsoft Azure Virtual Hackathon APAC, Regional Champion'
   organiser: 'Microsoft Asia News Center · Grab Challenge (Team Hakk.AI)'
-  detail: 'Featured by Microsoft as Regional Champion of the Grab Challenge for HakkTaxi ride-share travel time prediction.'
+  detail: 'Microsoft named Team Hakk.AI the regional champion of the Grab Challenge for HakkTaxi, which predicts ride-share travel times.'
   image: '/assets/img/speaking/microsoft-azure-apac-winner.webp'
   width: 1200
   height: 1043

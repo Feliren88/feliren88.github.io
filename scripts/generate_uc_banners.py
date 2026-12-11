@@ -156,7 +156,7 @@ SPECS = [
     ],
     edges=[((0, 0), (1, 0)), ((0, 1), (1, 0)), ((0, 2), (1, 0)),
            ((1, 0), (2, 0)), ((2, 0), (3, 0))],
-    metrics=[("Continental scale", "Earth Engine corpus")],
+    metrics=[("Mining sites worldwide", "Earth Engine corpus")],
   ),
   dict(
     id="aquaculture-pond-detection",
@@ -256,7 +256,7 @@ SPECS = [
   ),
   dict(
     id="share-of-voice-forecasting",
-    chip="ARTEFACT",
+    chip="SENIOR DATA SCIENTIST",
     lanes=["DATA", "MODEL", "UNCERTAINTY", "DELIVERY"],
     cols=[
       [("SimilarWeb + Traackr", "competitive intel", "in"),
@@ -270,7 +270,7 @@ SPECS = [
   ),
   dict(
     id="biometric-authentication-credit-scoring",
-    chip="GDP LABS",
+    chip="LEAD ML ENGINEER",
     lanes=["TRAFFIC", "INFERENCE", "SERVICE", "CREDIT"],
     cols=[
       [("Login surge traffic", "major bank clients", "in")],
@@ -283,7 +283,7 @@ SPECS = [
   ),
   dict(
     id="fraud-detection-pipeline",
-    chip="GDP LABS",
+    chip="LEAD ML ENGINEER",
     lanes=["INGESTION", "PRE-FILTER", "DETECTION", "DECISIONS"],
     cols=[
       [("Kafka stream", "Redis online features", "in")],
@@ -297,7 +297,7 @@ SPECS = [
   ),
   dict(
     id="municipal-waste-forecasting",
-    chip="JAKARTA SMART CITY",
+    chip="DATA SCIENTIST",
     lanes=["CITIZEN DATA", "FORECASTING", "CAUSAL CHECK", "OPERATIONS"],
     cols=[
       [("JAKI · Qlue reports", "citywide citizen data", "in")],
@@ -310,7 +310,7 @@ SPECS = [
   ),
   dict(
     id="demand-forecasting-consulting",
-    chip="ARTEFACT",
+    chip="SENIOR DATA SCIENTIST",
     lanes=["TRIAGE", "MODELLING", "VALIDATION", "HANDOFF"],
     cols=[
       [("Data triage", "quality audit · BigQuery", "in")],
@@ -330,8 +330,8 @@ SPECS = [
        ("Weather feed", None, "in"),
        ("POI density", None, "in")],
       [("H3 hex features", "temporal + spatial", "proc")],
-      [("XGBoost surge", "per-cell demand", "proc")],
-      [("Demand heatmap", "driver positioning", "out")],
+      [("XGBoost model", "travel time per trip", "proc")],
+      [("ETA in HakkTaxi", "Azure Maps API", "out")],
     ],
     edges=[((0, 0), (1, 0)), ((0, 1), (1, 0)), ((0, 2), (1, 0)),
            ((1, 0), (2, 0)), ((2, 0), (3, 0))],

@@ -2,7 +2,7 @@
 layout: page
 title: "Solutions & Capabilities"
 subtitle: "Practical AI engineering, decision intelligence, and applied research"
-description: "Explore how Vicky Feliren helps organisations design, evaluate, govern, and deploy reliable machine learning systems across AI evaluation, production ML, forecasting, computer vision, prototyping, technical enablement, and AI governance."
+description: "Explore how Vicky Feliren helps organisations design, evaluate, govern, and deploy reliable machine learning systems across AI evaluation, production ML, agentic AI, forecasting, computer vision, prototyping, team training, and AI governance."
 permalink: /solutions/
 redirect_from:
   - /services/
@@ -17,7 +17,7 @@ extra_css: /css/portfolio-modern.css
       <p class="mp-lead">{{ sol.intro.lead }}</p>
       <div class="mp-actions">
         <a class="btn btn-primary" href="/contact/?type=consulting#enquiry-composer" data-track="solutions_hero_cta">Discuss your AI project</a>
-        <a class="mp-text-link" href="/usecases/">Explore verified case studies →</a>
+        <a class="mp-text-link" href="/usecases/">See the case studies →</a>
       </div>
     </div>
     <aside class="uc-hero-proof" aria-label="Engagement approach">
@@ -31,7 +31,7 @@ extra_css: /css/portfolio-modern.css
   </header>
 
   <div class="note-block sol-note" role="note">
-    <span class="note-badge">Scope &amp; Fit</span>
+    <span class="note-badge">Scope and fit</span>
     <p>{{ sol.intro.note }}</p>
   </div>
 
@@ -39,13 +39,13 @@ extra_css: /css/portfolio-modern.css
     {% for item in sol.offerings %}
     <a href="#{{ item.id }}">{{ item.title }}</a>
     {% endfor %}
-    <a href="#speaking-evidence">Speaking &amp; Award Proof</a>
+    <a href="#speaking-evidence">Talks and awards</a>
   </nav>
 
   <section class="mp-section sol-section" aria-labelledby="sol-list-title">
     <header class="mp-section-head">
-      <div><h2 id="sol-list-title">Professional offerings</h2></div>
-      <p>{{ sol.offerings | size }} capability areas backed by deployed production systems, Fortune 500 consulting work, patented methods, regional AI governance commentary, and peer-reviewed publications.</p>
+      <div><h2 id="sol-list-title">What I offer</h2></div>
+      <p>Each of these {{ sol.offerings | size }} areas links to work I have done. That includes production systems, consulting projects, a patent, press commentary, and published papers.</p>
     </header>
 
     <div class="sol-list">
@@ -66,13 +66,13 @@ extra_css: /css/portfolio-modern.css
 
         <div class="sol-columns">
           <div>
-            <h4>Potential scope</h4>
+            <h4>Scope</h4>
             <ul>
               {% for s in item.scope %}<li>{{ s }}</li>{% endfor %}
             </ul>
           </div>
           <div>
-            <h4>Illustrative deliverables</h4>
+            <h4>Example deliverables</h4>
             <ul>
               {% for d in item.deliverables %}<li>{{ d }}</li>{% endfor %}
             </ul>
@@ -80,7 +80,7 @@ extra_css: /css/portfolio-modern.css
         </div>
 
         <div class="sol-evidence">
-          <span>Demonstrated in my work</span>
+          <span>Where I have done this</span>
           <div class="sol-evidence-links">
             {% for ev in item.evidence %}
             <a href="{{ ev.href }}"{% if ev.href contains 'http' %} target="_blank" rel="noreferrer"{% endif %}>{{ ev.label }} <span aria-hidden="true">{% if ev.href contains 'http' %}↗{% else %}→{% endif %}</span></a>
@@ -94,20 +94,20 @@ extra_css: /css/portfolio-modern.css
 
   <section class="mp-section sol-speaking-section" id="speaking-evidence" aria-labelledby="sol-speaking-title">
     <header class="mp-section-head">
-      <div><h2 id="sol-speaking-title">Speaking, workshops and competition evidence</h2></div>
-      <p>Official event posters, hands-on workshops, research poster presentation, and competition winner recognition across AI safety, data science, and Python communities. Click any poster to view full resolution.</p>
+      <div><h2 id="sol-speaking-title">Talks, workshops, and awards</h2></div>
+      <p>Posters and announcements from my talks, workshops, and competition wins. They span AI safety, data science, and Python communities. Select a poster to open it at full size.</p>
     </header>
     {% include speaking-gallery.html heading_level="h3" %}
   </section>
 
   <section class="mp-section sol-closing" aria-labelledby="sol-closing-title">
     <header class="mp-section-head">
-      <div><h2 id="sol-closing-title">Need an independent assessment or hands-on builder?</h2></div>
-      <p>Share the decision, system, or bottleneck your team is working on. We can determine quickly whether a focused consulting engagement, technical partnership, or full-time role makes sense.</p>
+      <div><h2 id="sol-closing-title">Need an outside review, or someone to build it?</h2></div>
+      <p>Tell me the decision, system, or bottleneck your team is working on. We can quickly see whether consulting, a partnership, or a full-time role fits.</p>
     </header>
     <div class="mp-actions">
-      <a class="btn btn-primary" href="/contact/?type=consulting#enquiry-composer" data-track="solutions_bottom_cta">Start a scoped conversation →</a>
-      <a class="btn btn-secondary" href="/experience/">Review professional experience</a>
+      <a class="btn btn-primary" href="/contact/?type=consulting#enquiry-composer" data-track="solutions_bottom_cta">Start a conversation →</a>
+      <a class="btn btn-secondary" href="/experience/">See my experience</a>
     </div>
   </section>
 </article>

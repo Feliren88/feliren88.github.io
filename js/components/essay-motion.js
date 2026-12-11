@@ -181,7 +181,7 @@
         ['Banking AI systems', 'I led engineering for banking AI handling 1M+ checks a day.', 'On the busiest days, the AI systems checked more than 1M logins. I kept them available 99.99% of the time and made sure staff could trace every decision during an audit.'],
         ['Published research', 'I have led a reviewed paper and a navigation preprint.', 'My flood-mapping paper appeared in IEEE GRSL. The navigation preprint develops coverage across a whole route, while collaborative papers study Southeast Asian images and 109 languages online.'],
         ['Southeast Asian data', 'I built the AI system that cleaned 1.28M images for research.', 'The finished collection covers 11 languages. More than 50 researchers across 5 countries contributed images, and my AI system removed duplicates and unusable files.'],
-        ['Recognition', 'My work has won twice in Asia-Pacific and placed in the global top 3.', 'Judges have recognised my work in ride demand, remote health, climate research, community access, and AI safety. These projects received 12 awards and scholarships.'],
+        ['Recognition', 'My work has won twice in Asia-Pacific and placed in the global top 3.', 'Judges have recognised my work in travel time prediction, remote health, climate research, community access, and AI safety. These projects received 12 awards and scholarships.'],
         ['Leadership', 'I hold 1 patent and have taught or reviewed work from 1,000+ students.', 'I also review scientific papers and have evaluated more than 50 technical projects. I look for sound methods, clear evidence, and decisions the team can defend.']]
     }
   };

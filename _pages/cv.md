@@ -13,8 +13,8 @@ hide_title: true
     <div>
       <h1>Vicky Feliren</h1>
       <p class="cv-role-sub">AI Engineer · Applied Scientist · Consultant</p>
-      <p data-cv-summary="industry">AI engineer, applied scientist, and consultant with 5+ years of experience building and operating production machine learning systems across banking, Fortune 500 APAC consulting, civic logistics, and satellite intelligence. Combines end-to-end engineering ownership with calibrated uncertainty methods and peer-reviewed research.</p>
-      <p data-cv-summary="academic" hidden>Applied scientist and AI researcher investigating sequential decision making under uncertainty, conformal prediction, multilingual vision-language reliability, and multimodal remote sensing. Published across ACL, IEEE Geoscience and Remote Sensing Letters, and Remote Sensing of Environment, alongside 5+ years of production ML engineering and issued patent IDS000010594.</p>
+      <p data-cv-summary="industry">AI engineer, applied scientist, and consultant with 5+ years of experience building and running production ML systems across banking, Fortune 500 APAC consulting, civic logistics, and satellite monitoring. Combines end-to-end engineering with calibrated uncertainty methods and peer-reviewed research.</p>
+      <p data-cv-summary="academic" hidden>Applied scientist studying sequential decisions under uncertainty, conformal prediction, multilingual vision-language reliability, and multimodal remote sensing. Published in ACL, IEEE Geoscience and Remote Sensing Letters, and Remote Sensing of Environment, with 5+ years of production ML engineering and Patent IDS000010594.</p>
 
       <div class="cv-pathway-bar" role="group" aria-label="Select CV pathway">
         <button type="button" class="filter-pill is-active" data-cv-mode="industry" aria-pressed="true">Industry Résumé</button>
@@ -134,10 +134,10 @@ hide_title: true
 
     <!-- Patent, Teaching & Speaking -->
     <section class="cv-section" id="research-service" data-order-industry="5" data-order-academic="4">
-      <header><h2>Patent, teaching &amp; speaking</h2></header>
+      <header><h2>Patent, teaching, and talks</h2></header>
       <div class="cv-columns">
         <div>
-          <p class="column-title">ISSUED PATENT</p>
+          <p class="column-title">Issued patent</p>
           {% for item in site.data.experience.patents %}
           <article class="cv-mini">
             <time>{{ item.dates }}</time>
@@ -148,7 +148,7 @@ hide_title: true
           {% endfor %}
         </div>
         <div>
-          <p class="column-title">TEACHING &amp; ADVISING</p>
+          <p class="column-title">Teaching and advising</p>
           {% for item in site.data.experience.teaching %}
           <article class="cv-mini">
             <time>{{ item.dates }}</time>
@@ -159,7 +159,7 @@ hide_title: true
           {% endfor %}
         </div>
         <div>
-          <p class="column-title">INVITED TALKS</p>
+          <p class="column-title">Talks and panels</p>
           {% for item in site.data.experience.talks %}
           <article class="cv-mini">
             <time>{{ item.dates }}</time>
@@ -173,7 +173,7 @@ hide_title: true
 
     <!-- Recognition & Peer Review Service -->
     <section class="cv-section" id="recognition" data-order-industry="7" data-order-academic="5">
-      <header><h2>Awards &amp; scholarly service</h2></header>
+      <header><h2>Awards and service</h2></header>
       <div class="cv-recognition-body">
         <div class="cv-awards">
           {% for key in site.data.awards %}
@@ -190,7 +190,7 @@ hide_title: true
           {% endfor %}
         </div>
         <div class="cv-service">
-          <p class="column-title">PEER REVIEW &amp; PROFESSIONAL SERVICE</p>
+          <p class="column-title">Peer review and judging</p>
           {% for item in site.data.awards.service %}
           <article>
             <h3>{{ item.role }}</h3>
@@ -203,9 +203,9 @@ hide_title: true
   </div>
 
   <footer class="cv-footer cv-no-print">
-    <p>Interested in working together on an engineering role, consulting engagement, or research collaboration?</p>
+    <p>Looking to discuss an engineering role, consulting project, or research collaboration?</p>
     <a class="btn btn-primary" href="/contact/">Discuss an opportunity</a>
-    <a class="btn btn-secondary" href="/usecases/">Explore selected work</a>
+    <a class="btn btn-secondary" href="/usecases/">See case studies</a>
   </footer>
 </article>
 

@@ -1,5 +1,5 @@
 ---
-wip_notice: Each case study separates the operational or scientific problem, my specific technical contribution, measured outcomes, and current limitations or deployment status.
+wip_notice: Use the filters to narrow the list by domain. Each label shows the type of work, from production system to prototype.
 featured_summaries:
   vln-conformal-prediction:
     hook: ENCP uses whole routes to set a navigation agent’s threshold for asking for help.
@@ -9,10 +9,10 @@ featured_summaries:
     limit: The preprint requires exchangeability. Reordering calibration and test routes must leave their probabilities unchanged. Therefore, changed routes require checking this assumption.
   multilingual-vlm-crossmodal-conflict:
     hook: Models can follow a false caption despite retaining internal evidence for the visual answer.
-    problem: An image and its caption can contradict each other. However, tests in English may miss failures in other languages.
-    method: We compared answers with and without false captions. Then we used internal model signals to guide models towards withholding answers.
+    problem: An image and its caption can contradict each other. Tests in English may miss how models fail in other languages.
+    method: We compared answers with and without false captions. Then we used internal model signals to steer models towards withholding an answer.
     evidence: We ran 10,260 tests across 9 models and 3 languages. An internal classifier identified image-versus-text choices with 0.92 accuracy in Telugu.
-    limit: For models able to withhold answers, steering reduced text overrides to zero in tested languages. However, transfer to more languages and guarantees on answer reliability remain open.
+    limit: For models able to withhold answers, steering cut text overrides to zero in the tested languages. Transfer to more languages is still open, as is any guarantee on answer reliability.
   goal-hijack-probe:
     hook: Internal model signals can reveal attempts to override the user’s task, even when the answer stays unchanged.
     problem: Attackers add competing instructions to a prompt. However, checking only the answer misses attempts that fail to change it.
@@ -20,29 +20,29 @@ featured_summaries:
     evidence: The original threshold flagged 25.8% of harmless prompts in a new format. Adding representative calibration inputs reduced the overall rate to 4.5%.
     limit: These tests use 1 model family and template-based attacks. Moreover, a classifier using only prompt text nearly matched the internal detector.
   biometric-authentication-credit-scoring:
-    hook: Production biometric verification and OJK-auditable credit scoring supporting 1M+ daily banking requests at 99.99% uptime.
-    problem: A major Indonesian bank needed CPU-fast face verification during national login surges and fair credit models for borrowers with thin bureau records.
-    method: I optimised MobileNet under Intel OpenVINO with JMeter load tests, and converted logistic credit models into OJK-interpretable scorecards with SHAP fairness checks.
-    evidence: Supported 1M+ daily requests at 99.99% availability and 90% verification accuracy. Credit approval efficiency rose 35% and defaults fell 25% over a 6-month client window.
-    limit: Delivered as Lead ML Engineer within GDP Labs for an anonymised banking client. Metrics reflect the client-monitored production window.
+    hook: Face verification and OJK-auditable credit scoring for a bank, serving 1M+ requests a day at 99.99% uptime.
+    problem: A major Indonesian bank needed fast face verification on CPUs during national login surges. It also needed fair credit models for borrowers with little credit history.
+    method: I optimised MobileNet with Intel OpenVINO and load-tested it with JMeter. I turned logistic credit models into scorecards OJK auditors could read, with SHAP fairness checks.
+    evidence: The service handled 1M+ requests a day at 99.99% availability and 90% verification accuracy. Over a 6-month client window, approval efficiency rose 35% and defaults fell 25%.
+    limit: I delivered this as Lead ML Engineer for an unnamed bank. The figures come from the client's monitoring in production.
   share-of-voice-forecasting:
-    hook: Replaced delayed monthly media spreadsheets with calibrated forecasts and uncertainty ranges across 6 APAC markets for a Fortune 500 client.
-    problem: Regional media directors waited 3 to 4 weeks for retrospective spreadsheets and lacked defensible uncertainty bounds for budget allocation.
-    method: As Artefact Jakarta’s first technical hire, I built a BigQuery, dbt, XGBoost, split-conformal, SHAP, and Vertex AI forecasting workflow.
-    evidence: Expanded from 1 to 3 countries in 2 months across 6 APAC markets, cutting reporting latency by 40% and accelerating planning cycles by 30% against a 90% coverage target.
-    limit: The 90% figure is the rolling-holdout interval coverage target. Client identity and commercial budget figures remain anonymised under consulting confidentiality.
+    hook: For a Fortune 500 client, I replaced late monthly spreadsheets with calibrated forecast ranges in 6 APAC markets.
+    problem: Regional media directors waited 3 to 4 weeks for spreadsheets that only looked backwards. They had no uncertainty bounds they could defend when allocating budget.
+    method: As the founding technical hire for the Jakarta office, I built the forecasting workflow. It used BigQuery, dbt, XGBoost, split-conformal intervals, SHAP, and Vertex AI.
+    evidence: The system covered 6 APAC markets and grew from 1 to 3 countries in 2 months. Reporting latency fell 40%, and planning cycles ran 30% faster.
+    limit: The intervals target 90% coverage on rolling holdouts. The client and its budgets stay confidential.
   fraud-detection-pipeline:
-    hook: Designed a 3-stage real-time streaming pipeline catching account takeover, synthetic identities, and merchant collusion within a 1-second budget.
-    problem: A high-volume payments platform faced sub-second approval limits, <0.1% fraud prevalence, and adversaries adapting faster than static rules.
-    method: I combined fast rule filters, XGBoost transaction scoring, and graph anomaly detection backed by Kafka event ingestion and precomputed Redis features.
-    evidence: Reduced fraudulent approvals and chargeback exposure in production, and became GDP Labs’ internal architecture template for subsequent fraud deployments.
-    limit: Client-specific transaction volumes and financial loss totals remain confidential under enterprise NDA.
+    hook: I designed a 3-stage streaming pipeline to flag account takeover, synthetic identities, and merchant collusion within 1 second.
+    problem: A high-volume payments platform had to approve transactions in under a second. Fraud was under 0.1% of traffic, and attackers adapted faster than static rules.
+    method: Rule filters screen transactions first. XGBoost scoring and graph anomaly detection follow. Kafka streams the events, and Redis serves precomputed features.
+    evidence: In production, it reduced fraudulent approvals and chargeback exposure. The engineering team then adopted it as the template for later fraud deployments.
+    limit: Transaction volumes and loss totals are confidential under the client's NDA.
   procaenet-flood-segmentation:
-    hook: First-author multispectral cross-attention model generating basin-scale flood maps within hours for a region of 25M+ residents.
-    problem: Manual GIS flood mapping takes days or weeks, arriving too late for the first 72 hours of disaster routing, while RGB models confuse dark soil with water.
-    method: I designed ProCANet with dual RGB and near-infrared encoders linked by multi-scale progressive cross-attention at every skip connection.
-    evidence: Reached 0.815 IoU and 0.898 F1 on Sen1Floods11 (IEEE GRSL Q1), and transferred zero-shot to 3m PlanetScope imagery across 6,112 km² (0.659 IoU vs NDWI reference).
-    limit: Optical + NIR bands remain partially affected by dense tropical cloud cover; PlanetScope holdout evaluation used NDWI-derived water references.
+    hook: As first author, I built a model that maps floods across a basin of 25M+ residents within hours.
+    problem: Manual GIS flood maps take days or weeks. They arrive too late for routing in the first 72 hours. RGB-only models also confuse dark soil with water.
+    method: I designed ProCANet with separate RGB and near-infrared encoders. Multi-scale progressive cross-attention links them at every skip connection.
+    evidence: It reached 0.815 IoU and 0.898 F1 on Sen1Floods11 (IEEE GRSL Q1). Without retraining, it scored 0.659 IoU on 3m PlanetScope imagery across 6,112 km², against an NDWI reference.
+    limit: Dense tropical cloud still blocks part of the optical and near-infrared signal. The PlanetScope test used water references derived from NDWI.
 categories:
 - id: uncertainty
   label: Uncertainty & Decisions
@@ -82,7 +82,7 @@ categories:
     '
 usecases:
 - id: biometric-authentication-credit-scoring
-  title: Biometric authentication and alternative credit scoring at scale (GDP Labs)
+  title: Biometric authentication and alternative credit scoring at scale
   category: production
   tags:
   - Biometrics
@@ -93,8 +93,8 @@ usecases:
   - Fintech
   - MLOps
   - Regulatory Compliance
-  venue: GDP Labs (GLAIR.ai), Senior Data Scientist / ML Engineer (2021, 2023)
-  role: Lead ML Engineer, Promoted to Senior within 12 months
+  venue: Senior Data Scientist / ML Engineer (2021 to 2023)
+  role: Lead ML Engineer (promoted to Senior within 12 months)
   keywords:
   - Face biometrics
   - Anti-spoofing
@@ -104,8 +104,8 @@ usecases:
   - MLflow
   - Financial inclusion
   hook: |-
-    The service handled more than 1 million daily inferences at 99.99% uptime.
-    Moreover, credit scores covered borrowers with little formal history.
+    The face verification service handled more than 1 million daily inferences at
+    99.99% uptime. The credit scores covered borrowers with little formal history.
   situation: |-
     A major Indonesian bank needed face-based identity checks that could handle
     national login peaks. It also wanted to assess borrowers with little credit
@@ -203,16 +203,16 @@ usecases:
     while meeting OJK requirements. Moreover, the face-checking service protected
     millions of users from fake-face attacks at 99.99% availability. This matched
     the service availability commitment of a Tier 4 data centre for ML inference.
-  work_type: Production Banking System
+  work_type: Production banking system
   domains:
   - financial-services
   - enterprise-ai
   - production-ml
   - computer-vision
   - ai-reliability-safety
-  ownership_note: Lead ML Engineer at GDP Labs (GLAIR.ai), promoted to Senior within 12 months. Owned CPU inference optimisation, JMeter synchronous/asynchronous load benchmarking, credit scorecard conversion, SHAP fairness documentation, and MLOps reproducibility standards adopted across 5+ company products.
+  ownership_note: Lead ML Engineer, promoted to Senior within 12 months. Owned CPU inference optimisation, JMeter synchronous/asynchronous load benchmarking, credit scorecard conversion, SHAP fairness documentation, and MLOps reproducibility standards adopted across 5+ products.
   tradeoffs: Chose MobileNet optimised with Intel OpenVINO on CPUs over heavier GPU backbones to meet strict bank latency and infrastructure cost limits during 1M+ daily login peaks. Converted probabilistic credit outputs into a points-based scorecard paired with SHAP attributions so non-specialist OJK auditors could inspect every decision factor.
-  limitations: Completed commercial engagement at GDP Labs; client identity and absolute portfolio values remain confidential. Reported credit efficiency (+35%) and default reduction (-25%) were measured over the client-monitored 6-month post-deployment window.
+  limitations: Completed commercial banking engagement; client identity and absolute portfolio values remain confidential. Reported credit efficiency (+35%) and default reduction (-25%) were measured over the client-monitored 6-month post-deployment window.
   related_solutions:
   - label: Production ML & AI Engineering
     href: "/solutions/#production-ml-engineering"
@@ -221,7 +221,7 @@ usecases:
   - label: AI Reliability & Evaluation
     href: "/solutions/#ai-reliability-evaluation"
 - id: share-of-voice-forecasting
-  title: Share of Voice forecasting system, Fortune 500 APAC (Artefact)
+  title: Share of Voice forecasting system, Fortune 500 APAC
   category: production
   tags:
   - Forecasting
@@ -231,7 +231,7 @@ usecases:
   - dbt
   - MLOps
   - Uncertainty Quantification
-  venue: Artefact, Senior Data Scientist (Feb 2025, Nov 2025)
+  venue: Senior Data Scientist, Founding Technical Member (Feb to Nov 2025)
   role: Lead ML Engineer (Founding Technical Member, Jakarta Office)
   keywords:
   - Share of voice
@@ -321,15 +321,15 @@ usecases:
     countries within 2 months. Moreover, conformal prediction showed both the
     estimate and its uncertainty. This made the forecasts suitable for budget
     decisions.
-  work_type: Enterprise AI Consulting System
+  work_type: Enterprise AI consulting system
   domains:
   - enterprise-ai
   - production-ml
   - decision-intelligence
   - ai-reliability-safety
-  ownership_note: Sole technical contributor and founding technical member of Artefact’s Jakarta office. Owned end-to-end data engineering (BigQuery, dbt), XGBoost modelling, split-conformal calibration, Vertex AI pipeline setup, Streamlit commercial views, RAG PoC evaluation, and office engineering standards.
+  ownership_note: Sole technical contributor and founding technical member of the Jakarta office. Owned end-to-end data engineering (BigQuery, dbt), XGBoost modelling, split-conformal calibration, Vertex AI pipeline setup, Streamlit commercial views, RAG PoC evaluation, and office engineering standards.
   tradeoffs: Selected gradient-boosted trees (XGBoost) with split conformal prediction and SHAP explanations over deep sequence models because hundreds of market-category-platform series were short and sparse, and media directors needed defensible uncertainty intervals rather than black-box point estimates.
-  limitations: Completed consulting delivery at Artefact (2025) for an anonymised Fortune 500 beauty company. The 90% prediction-interval figure represents the rolling-holdout coverage target tracked in evaluation.
+  limitations: Completed enterprise consulting delivery (2025) for an anonymised Fortune 500 beauty company. The 90% prediction-interval figure represents the rolling-holdout coverage target tracked in evaluation.
   related_solutions:
   - label: Forecasting & Decision Intelligence
     href: "/solutions/#forecasting-decision-intelligence"
@@ -338,7 +338,7 @@ usecases:
   - label: AI Reliability & Evaluation
     href: "/solutions/#ai-reliability-evaluation"
 - id: fraud-detection-pipeline
-  title: Real-time fraud detection pipeline (GDP Labs)
+  title: Real-time fraud detection pipeline
   category: production
   tags:
   - Fraud Detection
@@ -348,10 +348,10 @@ usecases:
   - Kafka
   - Redis
   - Fintech
-  venue: GDP Labs (GLAIR.ai), Lead ML Engineer (2021, 2023)
+  venue: Lead ML Engineer (2021 to 2023)
   role: Lead ML Engineer
   hook: |-
-    I designed 1 real-time pipeline to detect account takeover, synthetic
+    I designed a real-time pipeline to detect account takeover, synthetic
     identities, and merchant collusion.
   situation: |-
     A high-volume payments platform faced 3 forms of fraud. Attackers took over
@@ -403,22 +403,22 @@ usecases:
     The system reduced fraudulent approvals and chargeback costs while protecting
     users and platform revenue. Moreover, its 3-stage design became the internal
     template for later fraud systems across the client portfolio.
-  work_type: Production Fintech System
+  work_type: Production fintech system
   domains:
   - financial-services
   - enterprise-ai
   - production-ml
   - decision-intelligence
-  ownership_note: Lead ML Engineer at GDP Labs (GLAIR.ai). Designed the 3-stage cascaded detection architecture, Kafka-to-Redis real-time feature serving split, and continuous retraining loop with fraud operations analysts.
+  ownership_note: Lead ML Engineer. Designed the 3-stage cascaded detection architecture, Kafka-to-Redis real-time feature serving split, and continuous retraining loop with fraud operations analysts.
   tradeoffs: Running graph network analysis on every transaction would breach the sub-second payment SLA. Cascading fast deterministic rules, XGBoost tabular scoring, and graph anomaly detection alongside precomputed Redis rolling aggregates preserved sub-second latency while still catching multi-account collusion rings.
-  limitations: Completed commercial deployment at GDP Labs for an anonymised payments platform; exact chargeback savings and request rates remain protected under client confidentiality.
+  limitations: Completed commercial deployment for an anonymised payments platform; exact chargeback savings and request rates remain protected under client confidentiality.
   related_solutions:
   - label: Production ML & AI Engineering
     href: "/solutions/#production-ml-engineering"
   - label: AI Reliability & Evaluation
     href: "/solutions/#ai-reliability-evaluation"
 - id: demand-forecasting-consulting
-  title: Demand and audience forecasting for financial and media clients (Artefact)
+  title: Demand and audience forecasting for financial and media clients
   category: production
   tags:
   - Demand Forecasting
@@ -426,7 +426,7 @@ usecases:
   - Consulting
   - Financial Services
   - Media
-  venue: Artefact, Senior Data Scientist (2025)
+  venue: Senior Data Scientist (2025)
   role: Lead Data Scientist
   hook: |-
     I delivered 2 forecasting systems for Fortune 500 clients in 2-week consulting
@@ -470,13 +470,13 @@ usecases:
     Meanwhile, the finance client could set liquidity buffers from transaction
     ranges that reflected uncertainty. I delivered both systems on schedule with
     full handoff to client teams.
-  work_type: Enterprise Consulting Sprints
+  work_type: Enterprise consulting sprints
   domains:
   - financial-services
   - enterprise-ai
   - production-ml
   - decision-intelligence
-  ownership_note: Lead Data Scientist at Artefact. Simultaneously owned technical modelling, stakeholder reconciliation, and handoff documentation across two parallel 2-week Fortune 500 sprints (media inventory and financial services liquidity).
+  ownership_note: Lead Data Scientist. Simultaneously owned technical modelling, stakeholder reconciliation, and handoff documentation across two parallel 2-week Fortune 500 sprints (media inventory and financial services liquidity).
   tradeoffs: Under a strict 2-week kickoff-to-executive-demo constraint, prioritised clean domain constraints, calibrated uncertainty ranges, and complete handoff documentation (model cards, feature dictionaries, retraining guides) over brittle architectural complexity.
   limitations: Short-horizon consulting deliveries handed off to internal client teams at sign-off; ongoing post-handoff operational metrics remain internal to each Fortune 500 client.
   related_solutions:
@@ -485,7 +485,7 @@ usecases:
   - label: Production ML & AI Engineering
     href: "/solutions/#production-ml-engineering"
 - id: municipal-waste-forecasting
-  title: Municipal waste logistics forecasting, Jakarta Smart City
+  title: Municipal waste logistics forecasting
   category: production
   tags:
   - Time Series Forecasting
@@ -494,7 +494,7 @@ usecases:
   - LSTM
   - Causal Inference
   - Policy Analysis
-  venue: Jakarta Smart City, Data Scientist (Jan 2021, June 2021)
+  venue: Data Scientist (Jan to Jun 2021)
   role: Lead Data Scientist
   hook: |-
     I forecast Jakarta’s waste so collection routes could follow demand throughout
@@ -569,12 +569,12 @@ usecases:
     causal study provided evidence on the plastic bag ban and a method for testing
     future city policies. I presented the first-authored paper internationally at
     an IEEE-sponsored conference.
-  work_type: Civic Production Analytics & Published Study
+  work_type: Civic production analytics and published study
   domains:
   - production-ml
   - decision-intelligence
   - research-innovation
-  ownership_note: Lead Data Scientist at Jakarta Smart City and First Author on the resulting IEEE ICISS 2021 policy evaluation paper. Owned district forecasting models, Tableau logistics dashboards, and econometric difference-in-differences analysis.
+  ownership_note: Lead Data Scientist and First Author on the resulting IEEE ICISS 2021 policy evaluation paper. Owned district forecasting models, Tableau logistics dashboards, and econometric difference-in-differences analysis.
   tradeoffs: Selected Facebook Prophet as the primary operational forecaster over LSTM networks across most districts because logistics planners required interpretable holiday (Lebaran, Christmas) and monsoon components across noisy civic sensor series.
   limitations: District sensor records varied in reporting completeness, and citizen complaint analysis reflected reporting platforms (JAKI and Qlue) mitigated by mobility and control-category adjustments.
   related_solutions:
@@ -603,8 +603,8 @@ usecases:
   - Sentinel-2
   - Sen1Floods11
   hook: |-
-    I built flood maps within hours for a basin of 25 million people, achieving
-    state-of-the-art results.
+    I built a model that maps floods within hours for a basin of 25 million people.
+    It reached 0.815 IoU on the Sen1Floods11 benchmark.
   situation: |-
     Disaster teams need flood maps to plan routes and supplies. However, manual
     GIS work, which maps and analyses locations, takes days or weeks. That delay
@@ -678,7 +678,7 @@ usecases:
     role: Primary research host (A/Prof Risqi U. Saputra)
   - institution: University of Indonesia
     role: Domain validation
-  work_type: Peer-Reviewed Applied Research (IEEE GRSL Q1)
+  work_type: Peer-reviewed applied research (IEEE GRSL Q1)
   domains:
   - computer-vision
   - geospatial-intelligence
@@ -713,8 +713,8 @@ usecases:
   - SAR
   - Geospatial foundation models
   hook: |-
-    We published the first use of a geospatial foundation model to map mining
-    footprints at continental scale.
+    We mapped mining footprints at 37 sites worldwide. It was the first published
+    use of the Prithvi geospatial foundation model for this task.
   situation: |-
     Regulators need accurate mining boundaries to check compliance and plan land
     rehabilitation. In Australia, GIS analysts took months to map each region’s
@@ -775,7 +775,7 @@ usecases:
     role: Annotation and domain expertise
   - institution: University of Nottingham
     role: Annotation and domain expertise
-  work_type: Peer-Reviewed Applied Research (RSE Q1, IF 11.4)
+  work_type: Peer-reviewed applied research (RSE Q1, IF 11.4)
   domains:
   - computer-vision
   - geospatial-intelligence
@@ -798,7 +798,7 @@ usecases:
   - Change Detection
   - Time-Series Satellite
   - Patent
-  venue: Filed Patent IDS000010594, Issued June 2025
+  venue: Patent IDS000010594, issued June 2025
   role: Lead AI Scientist
   keywords:
   - Aquaculture detection
@@ -855,7 +855,7 @@ usecases:
     hours of a new satellite pass. This gives them evidence before field surveys.
     Moreover, the alerts support agencies protecting biodiversity and carbon
     stocks in Indonesia and Vietnam.
-  work_type: Issued Patent (IDS000010594)
+  work_type: Issued patent (IDS000010594)
   domains:
   - computer-vision
   - geospatial-intelligence
@@ -1012,7 +1012,7 @@ usecases:
     visual perception. The next goal is to add coverage guarantees. These would
     bound error risk when the model answers or withholds an answer under stated
     assumptions.
-  work_type: Award-Winning Research Benchmark (APAC Winner)
+  work_type: Research benchmark (APAC regional winner)
   domains:
   - ai-reliability-safety
   - computer-vision
@@ -1048,8 +1048,8 @@ usecases:
   - Benchmark
   - Cultural representation
   hook: |-
-    We built SEA-VL, an ACL 2025 benchmark measuring GPT-4V’s failures on
-    Southeast Asian culture.
+    We built SEA-VL, an ACL 2025 benchmark that tests how well vision-language
+    models handle Southeast Asian culture.
   situation: |-
     Leading vision-language models interpret images and text together. However,
     they rely mainly on English and Western image-text data. Southeast Asia spans
@@ -1101,7 +1101,7 @@ usecases:
     localisation gaps across a region exceeding 700 million people. Moreover, ACL
     2025 accepted the work as a main-conference paper.
   team_scale: 50+ researchers across 5+ countries
-  work_type: Peer-Reviewed Benchmark (ACL 2025 Main)
+  work_type: Peer-reviewed benchmark (ACL 2025 Main)
   domains:
   - computer-vision
   - ai-reliability-safety
@@ -1225,7 +1225,7 @@ usecases:
     Tests also showed transfer to a second benchmark. In closed-loop tests, a
     person answered only flagged steps. This recovered most of the gap to full
     supervision with far fewer queries.
-  work_type: First-Author Research Preprint (arXiv 2026)
+  work_type: First-author research preprint (arXiv 2026)
   domains:
   - decision-intelligence
   - ai-reliability-safety
@@ -1319,7 +1319,7 @@ usecases:
     adaptation. It retained more than 98% of global quality while improving
     Southeast Asian performance. Therefore, the result strengthens the case for
     localisation in commercial AI labs.
-  work_type: Peer-Reviewed Research (Findings of AACL-IJCNLP 2026)
+  work_type: Peer-reviewed research (Findings of AACL-IJCNLP 2026)
   domains:
   - computer-vision
   - research-innovation
@@ -1389,7 +1389,7 @@ usecases:
     model datasets across Southeast Asia. Moreover, the evaluation protocol gives
     future benchmarks a clear method for testing real web data. This supports
     tests of languages with little available training data.
-  work_type: Peer-Reviewed Benchmark (ACL 2026)
+  work_type: Peer-reviewed benchmark (ACL 2026)
   domains:
   - ai-reliability-safety
   - research-innovation
@@ -1547,7 +1547,7 @@ usecases:
     group-conditional calibration to address the suffix coverage gap.
 
     I also want to develop a detector that the model can use on itself.
-  work_type: Independent Research Prototype
+  work_type: Independent research prototype
   domains:
   - ai-reliability-safety
   - research-innovation
@@ -1560,7 +1560,7 @@ usecases:
   - label: Applied Research & Technical Prototyping
     href: "/solutions/#applied-research-prototyping"
 - id: spark-kafka-energy-forecasting
-  title: Batch-to-Streaming Energy Forecasting with Spark ML and Kafka
+  title: Batch-to-streaming energy forecasting with Spark ML and Kafka
   category: production
   tags:
   - Apache Spark
@@ -1569,8 +1569,8 @@ usecases:
   - Spark ML
   - Event-Time Processing
   - PySpark
-  venue: Personal Project, 2026
-  role: Solo Builder
+  venue: Personal project, 2026
+  role: Solo builder
   link: https://github.com/Feliren88/big_data
   keywords:
   - Spark ML pipelines
@@ -1686,7 +1686,7 @@ usecases:
     from faults and occupancy changes absent from the features. Therefore, the
     next model needs these signals. Another tuning pass on the same inputs cannot
     supply them.
-  work_type: Engineering Reference Architecture
+  work_type: Engineering reference architecture
   domains:
   - production-ml
   - decision-intelligence
@@ -1750,7 +1750,7 @@ usecases:
     methods:
     - Deep learning segmentation
     - mixed-methods policy analysis
-  work_type: Peer-Reviewed Policy Study (AQUA Q2)
+  work_type: Peer-reviewed policy study (AQUA Q2)
   domains:
   - geospatial-intelligence
   - decision-intelligence
@@ -1839,70 +1839,68 @@ usecases:
     complaint systems. Moreover, the method can test food-container bans, producer
     responsibility, and other city policies. I presented the work to more than 500
     international attendees at IEEE-sponsored ICISS 2021.
-  work_type: Peer-Reviewed Policy Study (IEEE ICISS)
+  work_type: Peer-reviewed policy study (IEEE ICISS)
   domains:
   - decision-intelligence
   - research-innovation
-  ownership_note: First Author (Jakarta Smart City, published at IEEE ICISS 2021). Built the NLP complaint taxonomy over 100,000+ JAKI and Qlue civic records and designed the difference-in-differences causal estimator with COVID-19 mobility controls.
+  ownership_note: First Author (published at IEEE ICISS 2021). Built the NLP complaint taxonomy over 100,000+ JAKI and Qlue civic records and designed the difference-in-differences causal estimator with COVID-19 mobility controls.
   tradeoffs: Used non-plastic municipal waste complaints on the same platforms as an internal control group alongside Google Community Mobility covariates to isolate the July 2020 retail bag ban from concurrent pandemic lockdowns.
   limitations: Measures citizen-reported waste complaints rather than direct physical tonnage audits across every informal disposal stream.
   related_solutions:
   - label: Forecasting & Decision Intelligence
     href: "/solutions/#forecasting-decision-intelligence"
 - id: hakktaxi-ride-share
-  title: 'HakkTaxi: ride-share demand prediction (Microsoft Azure APAC Hackathon)'
+  title: 'HakkTaxi: ride-share travel time prediction (Microsoft Azure APAC Hackathon)'
   category: applied
   tags:
   - Gradient Boosting
-  - Geospatial Clustering
-  - Demand Prediction
-  - Azure ML
+  - Travel Time Prediction
+  - Geospatial Features
+  - Azure Maps
   - Real-Time
   - Hackathon
   venue: Microsoft Azure Virtual Hackathon APAC, Regional Champion (2020)
   role: Lead ML Engineer
   duration_hours: 48
   keywords:
-  - Ride-hailing demand prediction
-  - Jakarta
-  - Geospatial clustering
+  - Ride-hailing travel time prediction
+  - ETA prediction
+  - Grab challenge
   - Azure Maps
   - Gradient boosting
   hook: |-
-    I built a Jakarta ride-demand heatmap in 48 hours. Then the project won the
-    Microsoft Azure APAC regional championship.
+    In 48 hours, my team built HakkTaxi, an app that predicts ride-share travel
+    times. It won the Microsoft Azure APAC regional championship.
   situation: |-
-    Jakarta ride demand rises during commutes, Friday evenings, and rain. However,
-    drivers reacted to surge signals that were already 5 to 10 minutes late. A map
-    forecasting demand 15–30 minutes ahead could help drivers move sooner.
-    Therefore, it could shorten surges and make earnings more predictable.
+    Grab set a challenge at the Microsoft Azure Virtual Hackathon APAC to predict
+    ride-share travel times accurately. Millions of passengers use Grab every
+    day. An accurate arrival time is a large part of a good ride.
   complication: |-
-    The 48-hour competition left no time to obtain private trip records.
-    Therefore, I built a demand signal from proxy data, historical totals,
-    weather, and static place density. It had to work across Jakarta’s varied
-    geography. Office clusters in the central business district, university
-    campuses, market districts, and transit hubs had different demand patterns.
-    The model needed to capture these patterns without fitting too closely to
-    training data.
+    The 48-hour competition left no time to obtain private trip records. I had
+    to build travel time features from historical trip totals, weather, and
+    place density instead. The model also had to generalise across areas with
+    very different traffic, without fitting too closely to the training data.
 
-    Moreover, I had to demonstrate the system in 5 minutes to judges without
-    technical backgrounds. It also faced commercial scrutiny from Microsoft
-    product leaders on the jury.
+    I then had to demonstrate the system in 5 minutes to judges without
+    technical backgrounds. Microsoft product leaders on the jury also judged its
+    commercial value.
   resolution:
     architecture: |-
-      In 48 hours, I built an XGBoost demand model. It used trip history,
-      weather, and point-of-interest density within H3 hexagonal map cells. Time
-      features covered hour, weekday, holidays, and rolling demand. Moreover,
-      place features covered offices, transit, and entertainment. Then Azure
-      Maps displayed the live demand heatmap.
+      In 48 hours, I built an XGBoost model that predicts travel time. It used
+      trip history, weather, and point-of-interest density within H3 hexagonal
+      map cells. Time features covered hour, weekday, holidays, and rolling
+      demand. The HakkTaxi app let riders book a trip and track its time
+      against our API, which we built with Azure Maps.
     competition_result: |-
-      We competed against teams across Southeast Asia and Australia. Then we won
-      Regional Champion across APAC. An international jury assessed the project,
-      including Microsoft engineering and product leaders.
+      Team Hakk.AI had members from Indonesia, Sri Lanka, and the Philippines.
+      We competed against teams across Southeast Asia and Australia. We won the
+      Grab challenge and became regional champion across APAC. An international
+      jury assessed the project, including Microsoft engineering and product
+      leaders.
   tech_stack:
     cloud:
-    - Microsoft Azure (Azure ML
-    - Azure Maps)
+    - Azure ML
+    - Azure Maps
     model:
     - XGBoost
     - gradient boosting
@@ -1918,24 +1916,23 @@ usecases:
     competition_scope: Asia Pacific Region
     placement: 1st Place (Regional Champion)
   impact: |-
-    We delivered the full system, from data collection to a live map, within 48
-    hours. Then validation showed a 6-second margin of error for ETA, the
-    estimated arrival time. Moreover, the project won 1st place across APAC
-    against leading applied ML teams in the region.
-  work_type: 48-Hour Hackathon Prototype (APAC Champion)
+    We delivered the full system, from data collection to a working app, within
+    48 hours. Validation showed a 6-second margin of error for the estimated
+    arrival time. The project won 1st place across APAC.
+  work_type: 48-hour hackathon prototype (APAC champion)
   domains:
   - decision-intelligence
   - geospatial-intelligence
-  ownership_note: Lead ML Engineer. Built the H3 hexagonal demand feature pipeline, XGBoost spatial forecaster, and live Azure Maps heatmap in 48 hours; won 1st Place Regional Champion at the Microsoft Azure Virtual Hackathon APAC (2020).
-  tradeoffs: Constructed proxy spatiotemporal demand signals from H3 point-of-interest density, weather, and historical trip aggregates when proprietary ride-hail logs were unavailable under a 48-hour deadline.
-  limitations: 48-hour competition prototype validated on historical/proxy trip data rather than a deployed commercial dispatch integration.
+  ownership_note: Lead ML Engineer on Team Hakk.AI. Built the H3 hexagonal feature pipeline and the XGBoost travel time model in 48 hours, served through an Azure Maps API. Won 1st Place Regional Champion at the Microsoft Azure Virtual Hackathon APAC (2020).
+  tradeoffs: Built proxy spatiotemporal features from H3 point-of-interest density, weather, and historical trip totals, because proprietary ride-hail logs were unavailable under a 48-hour deadline.
+  limitations: A 48-hour competition prototype, validated on historical and proxy trip data. It was never integrated with a commercial dispatch system.
   related_solutions:
   - label: Forecasting & Decision Intelligence
     href: "/solutions/#forecasting-decision-intelligence"
   - label: Applied Research & Technical Prototyping
     href: "/solutions/#applied-research-prototyping"
 - id: telehealthmonitor-edge-ai
-  title: 'TeleHealthMonitor: Edge AI for remote patient monitoring (CamvsCovid)'
+  title: 'TeleHealthMonitor: edge AI for remote patient monitoring (CamvsCovid)'
   category: applied
   tags:
   - Edge AI
@@ -1944,7 +1941,7 @@ usecases:
   - GDPR Compliance
   - Low Bandwidth
   - Hackathon
-  venue: CamvsCovid, Cambridge Judge Business School, Top 3 Globally (2020)
+  venue: CamvsCovid, Cambridge Judge Business School, top 3 globally (2020)
   role: Lead ML Engineer
   duration_hours: 72
   keywords:
@@ -1955,8 +1952,8 @@ usecases:
   - Indonesia
   - GDPR
   hook: |-
-    We monitored COVID-19 vital signs over 2G while keeping video on the phone.
-    Then the project placed in Cambridge’s global top 3.
+    We monitored COVID-19 vital signs over 2G and kept the video on the phone.
+    The project placed in Cambridge’s global top 3.
   situation: |-
     During the early 2020 COVID-19 surge, Indonesian hospitals needed to monitor
     high-risk patients at home. Standard systems required broadband and medical
@@ -2009,7 +2006,7 @@ usecases:
     challenge. It showed that privacy-compliant vital-sign monitoring could run on
     ordinary 2019 phones over 2G. Moreover, the design applies to other health
     deployments with strict bandwidth and hardware limits.
-  work_type: 72-Hour Hackathon Prototype (Cambridge Top 3)
+  work_type: 72-hour hackathon prototype (Cambridge top 3)
   domains:
   - computer-vision
   - production-ml
@@ -2022,7 +2019,7 @@ usecases:
   - label: Production ML & AI Engineering
     href: "/solutions/#production-ml-engineering"
 - id: community-ivr-voice-ai
-  title: 'Community IVR: Voice AI for offline communities (Cal Hacks 8.0)'
+  title: 'Community IVR: voice AI for offline communities (hack:now, Cal Hacks)'
   category: applied
   tags:
   - NLP
@@ -2031,7 +2028,7 @@ usecases:
   - Accessibility
   - Low-Resource
   - Hackathon
-  venue: Cal Hacks 8.0, UC Berkeley, Best Community Track (2020)
+  venue: hack:now, Cal Hacks, UC Berkeley, Best Community Track (2020)
   role: Lead ML Engineer
   duration_hours: 36
   keywords:
@@ -2087,24 +2084,24 @@ usecases:
     language: Indonesian + Javanese/Sundanese dialect variants
   metrics:
     placement: Best Community Track
-    competition: Cal Hacks 8.0, UC Berkeley
+    competition: hack:now, Cal Hacks, UC Berkeley
     target_demographic: 40% of Indonesians without smartphones
   impact: |-
     The service addressed a gap affecting the estimated 40% of Indonesians without
     smartphones. Then it won Best Community Track at UC Berkeley’s Cal Hacks.
     Moreover, its basic-phone, speech, and knowledge-graph design can serve other
     regions with limited smartphone and internet access.
-  work_type: 36-Hour Hackathon Prototype (Cal Hacks Winner)
+  work_type: 36-hour hackathon prototype (Cal Hacks winner)
   domains:
   - research-innovation
-  ownership_note: Lead ML Engineer. Designed the PSTN/2G telephone voice and DTMF keypad assistant with dialect-aware Indonesian ASR and a curated public-health knowledge graph; won Best Community Track at UC Berkeley Cal Hacks 8.0 (2020).
+  ownership_note: Lead ML Engineer. Designed the PSTN/2G telephone voice and DTMF keypad assistant with dialect-aware Indonesian ASR and a curated public-health knowledge graph; won Best Community Track at hack:now, Cal Hacks, UC Berkeley (2020).
   tradeoffs: Combined familiar DTMF keypad fallbacks with free-speech Indonesian ASR and a structured knowledge graph so callers without smartphones or internet could retrieve verified regional health and aid rules.
   limitations: 36-hour hackathon prototype demonstrating offline civic accessibility rather than a permanently funded national hotline.
   related_solutions:
   - label: Applied Research & Technical Prototyping
     href: "/solutions/#applied-research-prototyping"
 - id: aicity-qwen-vl
-  title: Qwen VL Fine-tuning for AI City Challenge 2026 Track 2
+  title: Qwen2.5-VL fine-tuning for AI City Challenge 2026, Track 2
   category: applied
   tags:
   - Vision-Language Models
@@ -2194,7 +2191,7 @@ usecases:
     training of small added weights, data that fit memory, isolated dependencies,
     and an automated pipeline. Moreover, the outputs include adapted weights and a
     reusable caption-training workflow.
-  work_type: Competition Engineering Workflow
+  work_type: Competition engineering workflow
   domains:
   - computer-vision
   - production-ml
@@ -2207,7 +2204,7 @@ usecases:
   - label: Production ML & AI Engineering
     href: "/solutions/#production-ml-engineering"
 - id: llm-d-inference-scheduler
-  title: Contributing to llm-d/inference-scheduler, Kubernetes LLM Inference Scheduling
+  title: Contributing to llm-d/inference-scheduler, Kubernetes scheduling for LLM inference
   category: ongoing
   tags:
   - Open Source Contribution
@@ -2293,7 +2290,7 @@ usecases:
     models at scale. The project combines Gateway API, Envoy, and routing that
     considers reusable KV-cache entries. Moreover, this work builds practical
     knowledge of distributed machine-learning systems.
-  work_type: Planned Open-Source Contribution (In Progress)
+  work_type: Planned open-source contribution
   domains:
   - production-ml
   ownership_note: Prospective open-source contributor currently setting up local Kind/Kubernetes simulation and studying Envoy ext-proc, Gateway API, and KV-cache-aware vLLM routing in Go 1.24+.
@@ -2433,7 +2430,7 @@ awards:
     placement: Top 3 Globally (15 finalist teams)
     year: 2020
     project: TeleHealthMonitor
-  - title: Cal Hacks 8.0, UC Berkeley
+  - title: hack:now, Cal Hacks, UC Berkeley
     placement: Best Community Track
     year: 2020
     project: Community IVR

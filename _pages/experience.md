@@ -12,8 +12,8 @@ extra_css: /css/about.css
 <article class="cv-page exp-page">
   <header class="cv-hero exp-hero">
     <div>
-      <h1>Experience built across production systems, consulting, and applied research.</h1>
-      <p>Over 5+ years of industry, consulting, freelance, and research engineering work, I have owned machine learning systems from data pipelines and uncertainty calibration through regulatory audit and production operations. My postgraduate research deepens that practical foundation rather than replacing it.</p>
+      <h1>Production ML, consulting, and applied research since 2021.</h1>
+      <p>I have spent 5+ years in industry, consulting, freelance, and research roles. I have owned the full life of a model across data pipelines, uncertainty calibration, regulatory audit, and production operations. My postgraduate research builds on that practical work.</p>
       <div class="about-story-actions exp-hero-actions">
         <a class="btn btn-primary" href="/contact/?type=hiring#enquiry-composer" data-track="exp_discuss_role">Discuss a role or project</a>
         <a class="btn btn-secondary" href="/cv/?view=industry" data-track="exp_industry_cv">Industry résumé</a>
@@ -30,17 +30,17 @@ extra_css: /css/about.css
   </header>
 
   <nav class="cv-nav" aria-label="Experience sections">
-    <a href="#professional-roles">Roles &amp; Ownership</a>
-    <a href="#venture-orientation">Product &amp; Venture Fit</a>
+    <a href="#professional-roles">Roles</a>
+    <a href="#venture-orientation">Building from zero</a>
     <a href="#education">Education</a>
-    <a href="#speaking-media">Speaking &amp; Press</a>
-    <a href="#teaching-enablement">Teaching &amp; Patent</a>
-    <a href="#recognition">Awards &amp; Service</a>
+    <a href="#speaking-media">Talks and press</a>
+    <a href="#teaching-enablement">Patent and teaching</a>
+    <a href="#recognition">Awards and service</a>
   </nav>
 
   <!-- Industry-first professional experience narrative -->
   <section class="cv-section" id="professional-roles" aria-labelledby="exp-roles-title">
-    <header><h2 id="exp-roles-title">Professional roles &amp; technical ownership</h2></header>
+    <header><h2 id="exp-roles-title">Roles and what I owned</h2></header>
     <div class="exp-role-list">
       {% for item in site.data.experience.work_experience %}
       <article class="exp-role-card">
@@ -58,16 +58,16 @@ extra_css: /css/about.css
         {% if item.problem %}
         <dl class="exp-role-grid">
           <div>
-            <dt>Context &amp; problem</dt>
+            <dt>Problem</dt>
             <dd>{{ item.problem }}</dd>
           </div>
           <div>
-            <dt>Responsibilities owned</dt>
+            <dt>What I owned</dt>
             <dd>{{ item.ownership }}</dd>
           </div>
           {% if item.constraints %}
           <div>
-            <dt>Constraints managed</dt>
+            <dt>Constraints</dt>
             <dd>{{ item.constraints }}</dd>
           </div>
           {% endif %}
@@ -78,7 +78,7 @@ extra_css: /css/about.css
 
         {% if item.outcomes %}
         <div class="exp-outcomes">
-          <h4>Observed outcomes &amp; delivered systems</h4>
+          <h4>Outcomes</h4>
           <ul>
             {% for out in item.outcomes %}<li>{{ out }}</li>{% endfor %}
           </ul>
@@ -99,21 +99,21 @@ extra_css: /css/about.css
 
   <!-- Entrepreneurial, founding-team, and product orientation -->
   <section class="cv-section" id="venture-orientation" aria-labelledby="exp-venture-title">
-    <header><h2 id="exp-venture-title">Building from zero &amp; venture readiness</h2></header>
+    <header><h2 id="exp-venture-title">Building from zero</h2></header>
     <div class="exp-venture-body">
-      <p class="exp-lead-copy">I am interested in opportunities where technical depth, independent problem-solving, and practical execution contribute to building useful products and durable organisations.</p>
+      <p class="exp-lead-copy">I am interested in early-stage work that builds useful products and lasting organisations.</p>
       <div class="exp-venture-grid">
         <article class="card--mini">
-          <h3>Zero-to-one engineering setup</h3>
-          <p>As the first technical hire in Artefact’s Jakarta office, I established data pipelines, model evaluation standards, versioned code review practices, and client delivery workflows from scratch.</p>
+          <h3>Setting up from zero</h3>
+          <p>I was the first technical hire in Artefact’s Jakarta office. I set up its data pipelines, model evaluation standards, versioned code review, and client delivery workflow.</p>
         </article>
         <article class="card--mini">
-          <h3>Rapid validation under constraints</h3>
-          <p>Built and shipped complete end-to-end prototypes within 36 to 72 hours across international challenges at Microsoft APAC (Regional Champion), Cambridge (Top 3), and UC Berkeley (Best Community Track).</p>
+          <h3>Fast prototypes under deadline</h3>
+          <p>I have shipped working prototypes in 36 to 72 hours at international challenges. Results include Microsoft APAC regional champion, Cambridge top 3, and Best Community Track at UC Berkeley.</p>
         </article>
         <article class="card--mini">
-          <h3>Commercial &amp; regulatory realism</h3>
-          <p>Experienced translating model trade-offs for media directors, bank risk teams, and OJK regulatory auditors, ensuring technical architectures align with unit economics and compliance.</p>
+          <h3>Explaining trade-offs to non-specialists</h3>
+          <p>I have explained model trade-offs to media directors, bank risk teams, and OJK auditors. Each design had to fit both the unit economics and the regulations.</p>
         </article>
       </div>
     </div>
@@ -121,7 +121,7 @@ extra_css: /css/about.css
 
   <!-- Education -->
   <section class="cv-section" id="education" aria-labelledby="exp-edu-title">
-    <header><h2 id="exp-edu-title">Education &amp; advanced training</h2></header>
+    <header><h2 id="exp-edu-title">Education and training</h2></header>
     <div class="cv-list cv-list--compact">
       {% for item in site.data.experience.education %}
       <article>
@@ -138,22 +138,22 @@ extra_css: /css/about.css
 
   <!-- Speaking & Media Coverage -->
   <section class="cv-section" id="speaking-media" aria-labelledby="exp-media-title">
-    <header><h2 id="exp-media-title">Speaking &amp; media coverage</h2></header>
+    <header><h2 id="exp-media-title">Talks and press</h2></header>
     <div class="exp-media-split">
       <div>
-        <p class="column-title">PRESS COVERAGE</p>
+        <p class="column-title">Press coverage</p>
         <div class="cv-mini-list">
           {% for article in site.data.media %}
           <article class="cv-mini">
             <time>{{ article.date | slice: 0, 7 }}</time>
             <h3><a href="{{ article.url }}" target="_blank" rel="noreferrer">{{ article.headline }} ↗</a></h3>
-            <p>Featured commentary in {{ article.publisher }}</p>
+            <p>Commentary in {{ article.publisher }}</p>
           </article>
           {% endfor %}
         </div>
       </div>
       <div>
-        <p class="column-title">INVITED TALKS &amp; PANELS</p>
+        <p class="column-title">Talks and panels</p>
         <div class="cv-mini-list">
           {% for item in site.data.experience.talks %}
           <article class="cv-mini">
@@ -168,8 +168,8 @@ extra_css: /css/about.css
 
     <div class="sp-subsection" id="speaking-posters">
       <div class="sp-subsection-head">
-        <h3>Event posters &amp; competition evidence</h3>
-        <p>Verified posters from invited talks, workshops, research presentations, and the Apart Research APAC regional win. Open any image for full resolution.</p>
+        <h3>Event posters and award notices</h3>
+        <p>Posters from my talks, workshops, and research presentations, plus the Apart Research APAC win notice. Select any image to open it at full size.</p>
       </div>
       {% include speaking-gallery.html heading_level="h4" %}
     </div>
@@ -177,10 +177,10 @@ extra_css: /css/about.css
 
   <!-- Patent & Teaching -->
   <section class="cv-section" id="teaching-enablement" aria-labelledby="exp-teach-title">
-    <header><h2 id="exp-teach-title">Issued patent &amp; technical teaching</h2></header>
+    <header><h2 id="exp-teach-title">Patent and teaching</h2></header>
     <div class="exp-media-split">
       <div>
-        <p class="column-title">ISSUED PATENT</p>
+        <p class="column-title">Issued patent</p>
         {% for item in site.data.experience.patents %}
         <article class="cv-mini">
           <time>{{ item.dates }}</time>
@@ -191,7 +191,7 @@ extra_css: /css/about.css
         {% endfor %}
       </div>
       <div>
-        <p class="column-title">TEACHING &amp; CAPSTONE ADVISING (1,000+ STUDENTS)</p>
+        <p class="column-title">Teaching and capstone advising (1,000+ students)</p>
         {% for item in site.data.experience.teaching %}
         <article class="cv-mini">
           <time>{{ item.dates }}</time>
@@ -206,7 +206,7 @@ extra_css: /css/about.css
 
   <!-- Awards & Scholarly Service -->
   <section class="cv-section" id="recognition" aria-labelledby="exp-rec-title">
-    <header><h2 id="exp-rec-title">Awards, scholarships &amp; service</h2></header>
+    <header><h2 id="exp-rec-title">Awards, scholarships, and service</h2></header>
     <div class="cv-recognition-body">
       <div class="cv-awards">
         {% for key in site.data.awards %}
@@ -223,7 +223,7 @@ extra_css: /css/about.css
         {% endfor %}
       </div>
       <div class="cv-service">
-        <p class="column-title">PEER REVIEW &amp; TECHNICAL JUDGING</p>
+        <p class="column-title">Peer review and technical judging</p>
         {% for item in site.data.awards.service %}
         <article>
           <h3>{{ item.role }}</h3>
@@ -235,7 +235,7 @@ extra_css: /css/about.css
   </section>
 
   <footer class="cv-footer">
-    <p>Explore tailored CV pathways or discuss a role, consulting project, or collaboration.</p>
+    <p>Read the industry or academic CV, or get in touch about a role or project.</p>
     <a class="btn btn-primary" href="/contact/">Work with me</a>
     <a class="btn btn-secondary" href="/cv/?view=industry">Industry résumé</a>
     <a class="btn btn-secondary" href="/cv/?view=academic">Academic CV</a>

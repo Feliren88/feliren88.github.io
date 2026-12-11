@@ -20,11 +20,11 @@ layout-class: page writings-page
 
 <section class="writings-lead" id="featured-essays" aria-labelledby="writings-essays-title">
   <h2 id="writings-essays-title">Featured interactive essay</h2>
-  <p class="section-note">I write about how technical decisions meet real operating environments, covering model reliability, calibrated stopping rules, infrastructure risk, and regional AI across Southeast Asia.</p>
+  <p class="section-note">I write about model reliability, calibrated stopping rules, infrastructure risk, and regional AI in Southeast Asia.</p>
   <div class="essay-feature-block essay-feature-block--single">
     <a class="essay-feature" href="/essays/knowing-when-you-dont-know/">
       <span class="essay-feature-title">Knowing when you don't know is the core safety property</span>
-      <span class="essay-feature-desc">An interactive visual essay on why trustworthy AI deployment depends on recognising weak support, stopping error cascades early, and routing consequential choices to human review.</span>
+      <span class="essay-feature-desc">An interactive visual essay on spotting weak evidence early, stopping error cascades, and routing hard calls to a human.</span>
       <span class="read-more">Read the interactive essay →</span>
     </a>
   </div>
@@ -33,7 +33,7 @@ layout-class: page writings-page
 {% if site.data.features %}
 <section class="features-section" id="press-coverage" aria-labelledby="writings-press-title">
   <h2 id="writings-press-title">Press commentary</h2>
-  <p class="section-note">Featured perspective in regional business and technology press on AI governance, compliance duties, and operational risk across Southeast Asia.</p>
+  <p class="section-note">Commentary in regional business and technology press on AI rules, compliance duties, and operational risk in Southeast Asia.</p>
   <div class="features-grid" style="margin-top:0.9rem">
     {% for feature in site.data.features %}
     <div class="feature-card{% if feature.image %} feature-card--has-img{% endif %}">
@@ -76,14 +76,14 @@ layout-class: page writings-page
       <span class="medium-badge" style="margin-left:0">@feliren</span>
     </a>
   </h2>
-  <p class="section-note">Published articles spanning production AI engineering, decision intelligence, technology resilience, and personal reflections.</p>
+  <p class="section-note">Articles on production AI engineering, decision intelligence, infrastructure outages, and personal notes.</p>
 
   <div class="filter-bar" role="group" aria-label="Filter articles by category" style="margin-top:0.9rem">
-    <button type="button" class="filter-pill is-active" data-filter="professional">Engineering &amp; Research</button>
-    <button type="button" class="filter-pill" data-filter="Engineering">AI Engineering</button>
-    <button type="button" class="filter-pill" data-filter="Research">Applied Research</button>
-    <button type="button" class="filter-pill" data-filter="Personal">Personal Reflections</button>
-    <button type="button" class="filter-pill" data-filter="all">All Articles</button>
+    <button type="button" class="filter-pill is-active" data-filter="professional">Engineering and research</button>
+    <button type="button" class="filter-pill" data-filter="Engineering">AI engineering</button>
+    <button type="button" class="filter-pill" data-filter="Research">Applied research</button>
+    <button type="button" class="filter-pill" data-filter="Personal">Personal notes</button>
+    <button type="button" class="filter-pill" data-filter="all">All articles</button>
   </div>
   <p class="th-count" id="thought-count" role="status" aria-live="polite" aria-atomic="true"></p>
 
@@ -130,23 +130,23 @@ layout-class: page writings-page
 <div class="writings-divider"></div>
 
 <section id="editorial-roadmap" aria-labelledby="writings-roadmap-title">
-  <h2 id="writings-roadmap-title">Upcoming editorial roadmap</h2>
+  <h2 id="writings-roadmap-title">Upcoming topics</h2>
   <div class="note-block" role="note" style="margin-top:0.85rem;margin-bottom:1.1rem">
-    <span class="note-badge">Planned Topics</span>
-    <p>Working topics in preparation across enterprise AI engineering, decision intelligence, and regional deployment. Listed transparently as forthcoming themes rather than published articles.</p>
+    <span class="note-badge">Planned topics</span>
+    <p>Topics I am preparing on enterprise AI engineering, decision intelligence, and regional deployment. None of these are published yet.</p>
   </div>
   <div class="roadmap-grid">
     <article class="card--mini">
-      <h3>Production &amp; AI economics</h3>
-      <p>Why promising AI prototypes stall before production, when simpler tabular or CPU-optimised models outperform larger models, and how to evaluate inference unit economics.</p>
+      <h3>Production and AI economics</h3>
+      <p>Why promising AI prototypes stall before production, when smaller tabular or CPU models beat larger ones, and how to judge inference unit costs.</p>
     </article>
     <article class="card--mini">
       <h3>Decision intelligence for leaders</h3>
-      <p>Why accuracy alone misleads commercial planners, how calibrated uncertainty intervals change budget conversations, and what executives should inspect in an AI proof of concept.</p>
+      <p>Why accuracy alone misleads planners, how tested uncertainty intervals change budget talks, and what to check in an AI proof of concept.</p>
     </article>
     <article class="card--mini">
       <h3>AI in Southeast Asian markets</h3>
-      <p>Why global multimodal models fail silently on local languages, code-switched web text, and regional contexts, and practical ways product teams can measure localisation gaps.</p>
+      <p>Why global multimodal models fail quietly on local scripts, mixed-language web text, and regional contexts, and how product teams can test those gaps.</p>
     </article>
   </div>
 </section>
@@ -239,14 +239,14 @@ layout-class: page writings-page
   <div class="writings-cta-top">
     <div>
       <h2 id="writings-cta-title">Invite me to speak, run a workshop, or advise your team</h2>
-      <p>I deliver conference talks, executive briefings, and technical workshops on AI reliability, decision intelligence, and production ML across Southeast Asia and internationally.</p>
+      <p>I give conference talks, executive briefings, and team workshops on AI reliability, decision intelligence, AI governance, and production ML.</p>
     </div>
-    <a class="btn btn-primary" href="/contact/?type=speaking#enquiry-composer" data-track="insights_speaking_cta">Enquire about speaking or training →</a>
+    <a class="btn btn-primary" href="/contact/?type=speaking#enquiry-composer" data-track="insights_speaking_cta">Ask about talks or workshops →</a>
   </div>
   {% include speaking-gallery.html compact=true heading_level="h3" %}
   <div class="writings-cta-foot">
-    <span>Selected posters from recent talks and international hackathon recognition.</span>
-    <a href="/solutions/#speaking-evidence">View all {{ site.data.speaking_gallery | size }} speaking &amp; award posters →</a>
+    <span>Posters from recent talks and hackathon wins.</span>
+    <a href="/solutions/#speaking-evidence">View all {{ site.data.speaking_gallery | size }} talks and award posters →</a>
   </div>
 </section>
 

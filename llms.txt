@@ -7,7 +7,7 @@ Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jaka
 ## Pages
 
 - [Home](https://vickyfeliren.com/): Core value proposition, verified evidence of impact, capabilities, selected business and engineering impact, professional experience, insights, and opportunity pathways
-- [Solutions](https://vickyfeliren.com/solutions/): Seven evidence-backed professional offerings covering AI reliability and evaluation, production ML engineering, forecasting and decision intelligence, computer vision and multimodal AI, applied research prototyping, technical enablement, and AI governance advisory, plus verified speaking posters and competition recognition
+- [Solutions](https://vickyfeliren.com/solutions/): Eight evidence-backed professional offerings covering AI reliability and evaluation, production ML engineering, agentic AI and tool-using workflows, forecasting and decision intelligence, computer vision and multimodal AI, applied research prototyping, team training, and AI governance advisory, plus verified speaking posters and competition recognition
 - [Selected Work](https://vickyfeliren.com/usecases/): 22 structured case studies leading with production financial ML and Fortune 500 APAC consulting, filterable across financial services, enterprise AI, production ML, decision intelligence, computer vision, geospatial intelligence, AI reliability, and research
 - [Experience](https://vickyfeliren.com/experience/): Industry-first professional narrative detailing context, ownership, constraints, and outcomes as an Independent AI Scientist and Consultant and across Artefact, SEACrowd (Oct 2024–Jan 2026), an agriculture startup (Lead AI Scientist, patent), Monash University, GDP Labs, and Jakarta Smart City, plus education, patent, speaking, press, teaching, and awards
 - [Research](https://vickyfeliren.com/research/): Sequential decision making under uncertainty, interactive research landscape, selected scientific contributions, full publication archive, and research/doctoral collaboration pathways
@@ -22,7 +22,7 @@ Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jaka
 
 ### Multimodal AI · Earth Observation
 - [Flood Segmentation, ProCANet](https://vickyfeliren.com/usecases/procaenet-flood-segmentation/): First-author IEEE GRSL 2025. Progressive cross-attention network for multispectral satellite flood segmentation. IoU 0.815 on Sen1Floods11; zero-shot transfer to PlanetScope across 6,112 km².
-- [Mining Footprint Detection](https://vickyfeliren.com/usecases/mining-footprint-segmentation/): Remote Sensing of Environment Q1 (IF 11.4) 2025. Multi-modal deep learning fusing Sentinel-2, SAR, and DEM for continental-scale mining footprint delineation. First application of a geospatial foundation model (Prithvi) to this task.
+- [Mining Footprint Detection](https://vickyfeliren.com/usecases/mining-footprint-segmentation/): Remote Sensing of Environment Q1 (IF 11.4) 2025. Multi-modal deep learning fusing Sentinel-2, SAR, and DEM to delineate mining footprints at 37 sites worldwide. First application of a geospatial foundation model (Prithvi) to this task.
 - [Aquaculture Pond Detection](https://vickyfeliren.com/usecases/aquaculture-pond-detection/): Filed patent IDS000010594 (June 2025). Multi-temporal Sentinel-2 pipeline for illegal aquaculture pond expansion detection across Indonesia and Vietnam coastlines.
 - [Flood Policy Evaluation](https://vickyfeliren.com/usecases/flood-urban-resilience/): AQUA Q2 2025. Mixed-methods evaluation of retention pond effectiveness in South Bandung, bridging ProCANet satellite segmentation with evidence-based urban policy.
 
@@ -44,7 +44,7 @@ Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jaka
 - [Demand Forecasting, Consulting](https://vickyfeliren.com/usecases/demand-forecasting-consulting/): Artefact (2025). Audience reach and transaction volume forecasting for Fortune 500 media and financial clients under 2-week consulting cadence.
 
 ### Applied & Hackathon Projects
-- [HakkTaxi, Ride-Share Demand](https://vickyfeliren.com/usecases/hakktaxi-ride-share/): Microsoft Azure APAC Regional Champion (2020). XGBoost + H3 geospatial grid demand heatmap for Jakarta; 6-second ETA margin of error. Built in 48 hours.
+- [HakkTaxi, Ride-Share Travel Time Prediction](https://vickyfeliren.com/usecases/hakktaxi-ride-share/): Microsoft Azure APAC Regional Champion (2020), Grab challenge. XGBoost travel time model with H3 geospatial features, served through an Azure Maps API; 6-second ETA margin of error. Built in 48 hours.
 - [TeleHealthMonitor, Edge AI](https://vickyfeliren.com/usecases/telehealthmonitor-edge-ai/): Cambridge CamvsCovid Top 3 globally (2020). On-device respiratory rate estimation for COVID-19 home monitoring on 2G-compatible, GDPR-compliant Android.
 - [Community IVR, Voice AI](https://vickyfeliren.com/usecases/community-ivr-voice-ai/): UC Berkeley Cal Hacks Best Community Track (2020). Feature phone AI assistant (ASR + knowledge graph + TTS) for offline Indonesian communities, no smartphone required.
 - [Plastic Bag Ban Causal Analysis](https://vickyfeliren.com/usecases/plastic-bag-ban-causal-analysis/): IEEE ICISS 2021 (First Author). Difference-in-differences analysis of Jakarta's 2020 plastic bag ban using 100,000+ NLP-classified citizen complaints.
@@ -81,6 +81,7 @@ Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jaka
 - PyPalu, Sulawesi Tengah, Indonesia (May 2026): Python for localized context, Python community meetup.
 - [MuSE, How Data Science Differs in Each Sector](https://www.monash.edu/indonesia/students/muse/how-data-science-differs-in-each-sector) (Monash University Indonesia, May 2025): Panel speaker on how data science practice differs across industry sectors.
 - Bank Indonesia (Oct 2024): Invited talk on safeguarding data, data privacy, data synthesis, and responsible analytics governance.
+- [Virtual Academic Dialogue, IISF 2024](https://www.monash.edu/indonesia/news/mining-spatial-data-intelligence-research-hub-wins-most-visionary-research-at-iisf-2024) (Indonesia International Sustainability Forum & ECADIN, 2024): Panel speaker on AI and remote sensing for mining biodiversity impact, where the Monash hub won Most Visionary Research.
 - Bina Nusantara University (Nov 2024): Guest lecture on computer vision, from CNNs to Transformers through semantic segmentation.
 - Official speaking posters and competition winner evidence are archived at https://vickyfeliren.com/solutions/#speaking-evidence and https://vickyfeliren.com/experience/#speaking-posters.
 - Open to conference talks, podcasts, and panels on decisions under uncertainty, conformal prediction, and Southeast Asian model evaluation.
@@ -90,7 +91,7 @@ Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jaka
 - Asia Pacific Regional Winner, Global South AI Safety Hackathon (Apart Research, 2026): Multilingual VLM abstention study; presented at AI Safety India's Hackathon Winners event, Jul 2026.
 - Microsoft Azure Virtual Hackathon APAC, Regional Champion (2020): APAC-wide, Microsoft-featured.
 - CamvsCovid, University of Cambridge, Top 3 Globally (2020): Built TeleHealthMonitor for COVID-19 remote patient monitoring.
-- Cal Hacks 8.0, UC Berkeley, Best Community Track (2020): Built community IVR voice AI for offline Indonesian communities.
+- hack:now, Cal Hacks, UC Berkeley, Best Community Track (2020): Built community IVR voice AI for offline Indonesian communities.
 - Reboot the Earth, UN Technology Innovation Labs, Top 10 (2019): Global climate and sustainability solutions challenge.
 - IISF 2024, Most Visionary Research: AI and remote sensing for biodiversity impact from energy transition mining.
 - Monash Indonesia Inaugural Welcome Scholarship (2024): Awarded for research potential in regional AI.

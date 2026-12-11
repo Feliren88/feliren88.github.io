@@ -12,29 +12,29 @@ extra_css: /css/portfolio-modern.css
 <article class="modern-portfolio usecases-modern">
   <header class="mp-hero uc-modern-hero">
     <div>
-      <h1>Practical AI systems, tested in production and research.</h1>
-      <p class="mp-lead">Selected commercial deliveries, production machine learning services, patented pipelines, and peer-reviewed studies. Each case separates the operational problem, my technical ownership, verified outcomes, and current limitations.</p>
+      <h1>Case studies from production systems, consulting, and research.</h1>
+      <p class="mp-lead">They include production banking services, Fortune 500 forecasting, a patented satellite pipeline, and peer-reviewed studies. Each label says what kind of work it was, from production system to prototype.</p>
       <div class="mp-actions">
-        <a class="btn btn-primary" href="#featured-cases">Featured impact</a>
-        <a class="btn btn-secondary" href="#case-index">Filter all {{ site.data.usecases.usecases | size }} cases</a>
-        <a class="mp-text-link" href="/solutions/">Explore solutions →</a>
+        <a class="btn btn-primary" href="#featured-cases">Featured cases</a>
+        <a class="btn btn-secondary" href="#case-index">Browse all {{ site.data.usecases.usecases | size }} cases</a>
+        <a class="mp-text-link" href="/solutions/">See what I offer →</a>
       </div>
     </div>
     <aside class="uc-hero-proof" aria-label="Case study structure">
-      <strong>Every case study documents</strong>
+      <strong>Each case study covers</strong>
       <ul>
-        <li>Operational or scientific problem &amp; stakes</li>
-        <li>My specific role &amp; ownership</li>
-        <li>Architecture, trade-offs &amp; deployment</li>
-        <li>Verified metrics &amp; honest limitations</li>
+        <li>The problem and what was at stake</li>
+        <li>My role and what I owned</li>
+        <li>Architecture, trade-offs, and deployment</li>
+        <li>Measured results and known limits</li>
       </ul>
     </aside>
   </header>
 
   <section class="mp-section" id="featured-cases" aria-labelledby="uc-featured-title">
     <header class="mp-section-head">
-      <div><h2 id="uc-featured-title">Featured production and applied impact</h2></div>
-      <p>Highlighting systems deployed across banking authentication, Fortune 500 APAC media planning, real-time payment security, disaster response, and multilingual AI safety.</p>
+      <div><h2 id="uc-featured-title">Featured cases</h2></div>
+      <p>These 5 cover banking authentication, APAC media forecasting, payment fraud, flood mapping, and multilingual AI safety.</p>
     </header>
     <div class="uc-feature-list">
       {% assign featured_ids = 'biometric-authentication-credit-scoring,share-of-voice-forecasting,fraud-detection-pipeline,procaenet-flood-segmentation,multilingual-vlm-crossmodal-conflict' | split:',' %}
@@ -62,11 +62,11 @@ extra_css: /css/portfolio-modern.css
             <div><dt>Problem</dt><dd>{{ preview.problem }}</dd></div>
             <div><dt>Approach</dt><dd>{{ preview.method }}</dd></div>
             <div><dt>Outcomes</dt><dd>{{ preview.evidence }}</dd></div>
-            <div><dt>Scope &amp; status</dt><dd>{{ preview.limit }}</dd></div>
+            <div><dt>Scope and status</dt><dd>{{ preview.limit }}</dd></div>
           </dl>
           <div class="uc-feature-footer">
             <div class="uc-tags">{% for tag in uc.tags limit:4 %}<span class="uc-tag">{{ tag }}</span>{% endfor %}</div>
-            <a href="/usecases/{{ uc.id }}/">Inspect full case study →</a>
+            <a href="/usecases/{{ uc.id }}/">Read the full case →</a>
           </div>
         </div>
       </article>
@@ -76,7 +76,7 @@ extra_css: /css/portfolio-modern.css
 
   <section class="mp-section uc-index" id="case-index" aria-labelledby="uc-all-title">
     <header class="mp-section-head">
-      <div><h2 id="uc-all-title">Complete case study portfolio</h2></div>
+      <div><h2 id="uc-all-title">All case studies</h2></div>
       <p>{{ site.data.usecases.wip_notice }}</p>
     </header>
 
@@ -109,7 +109,7 @@ extra_css: /css/portfolio-modern.css
         <div class="uc-index-copy">
           <div>
             <span class="uc-category">{{ uc.work_type | default: uc.category }}</span>
-            <span class="uc-venue-name">{{ uc.venue }} · {{ uc.role }}</span>
+            <span class="uc-venue-name">{% if uc.venue contains 'Scientist' or uc.venue contains 'Engineer' %}{{ uc.venue }}{% else %}{{ uc.venue }} · {{ uc.role }}{% endif %}</span>
           </div>
           <h3><a href="/usecases/{{ uc.id }}/">{{ uc.title }}</a></h3>
           <p>{{ uc.hook | default: uc.situation | strip_html | truncatewords: 30 }}</p>
@@ -129,12 +129,12 @@ extra_css: /css/portfolio-modern.css
 
   <section class="mp-section sol-closing" aria-labelledby="uc-cta-title">
     <header class="mp-section-head">
-      <div><h2 id="uc-cta-title">Solving a comparable problem in your organisation?</h2></div>
-      <p>Explore how these methods translate into scoped consulting engagements or full-time engineering contributions.</p>
+      <div><h2 id="uc-cta-title">Working on a similar problem?</h2></div>
+      <p>I can apply these methods as a consultant or as a full-time engineer.</p>
     </header>
     <div class="mp-actions">
       <a class="btn btn-primary" href="/contact/#enquiry-composer" data-track="usecases_bottom_cta">Discuss an opportunity →</a>
-      <a class="btn btn-secondary" href="/solutions/">View professional offerings</a>
+      <a class="btn btn-secondary" href="/solutions/">See what I offer</a>
     </div>
   </section>
 </article>

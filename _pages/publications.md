@@ -36,7 +36,7 @@ extra_js: /js/components/research-landscape.js
   <header class="mp-hero research-hero">
     <div>
       <h1>When should an intelligent system act, gather evidence, or ask for help?</h1>
-      <p class="mp-lead">My research investigates sequential decision making under uncertainty. Each choice an agent makes changes the states and evidence it encounters next. Building on work across vision-language navigation, multilingual model evaluation, and satellite Earth observation, I study how calibrated uncertainty estimates and internal model signals support dependable decisions when conditions shift.</p>
+      <p class="mp-lead">I study sequential decisions under uncertainty, where each choice changes the states and evidence a system sees next. Drawing on vision-language navigation, multilingual evaluation, and satellite Earth observation, I test how calibrated uncertainty and internal model signals guide decisions when conditions shift.</p>
       <div class="mp-actions">
         <a class="btn btn-primary" href="#featured-research">Selected contributions</a>
         <a class="btn btn-secondary" href="/cv/?view=academic">Academic CV</a>
@@ -102,7 +102,7 @@ extra_js: /js/components/research-landscape.js
   <section class="mp-section sol-closing" id="research-collaboration" aria-labelledby="res-collab-title">
     <header class="mp-section-head">
       <div><h2 id="res-collab-title">Research collaborations and doctoral opportunities</h2></div>
-      <p>I welcome conversations with professors, research directors, and applied science teams studying uncertainty quantification, conformal prediction, sequential decision making, and multimodal reliability, including joint publications and funded doctoral supervision.</p>
+      <p>I welcome conversations with professors, research directors, and applied science teams working on uncertainty, conformal prediction, sequential decisions, and multimodal reliability. That includes joint papers and funded doctoral supervision.</p>
     </header>
     <div class="mp-actions">
       <a class="btn btn-primary" href="/contact/?type=research#enquiry-composer" data-track="research_collab_cta">Discuss research collaboration →</a>

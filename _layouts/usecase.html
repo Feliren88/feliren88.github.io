@@ -30,7 +30,7 @@ layout: default
 
   <!-- 1. Executive Summary (30-second scan) -->
   <section class="uc-exec-box" aria-labelledby="uc-exec-heading">
-    <h2 class="uc-section-label" id="uc-exec-heading">Executive Summary</h2>
+    <h2 class="uc-section-label" id="uc-exec-heading">Summary</h2>
     {% if uc.hook %}
     <p class="uc-exec-hook">{{ uc.hook }}</p>
     {% endif %}
@@ -78,7 +78,7 @@ layout: default
   <!-- 2 & 3. Problem and Why It Matters -->
   {% if uc.situation %}
   <div class="uc-page-section">
-    <h2 class="uc-section-label">Problem &amp; Why It Matters</h2>
+    <h2 class="uc-section-label">Problem and why it matters</h2>
     {% include usecase-prose.html text=uc.situation class="uc-section-body" %}
   </div>
   {% endif %}
@@ -86,7 +86,7 @@ layout: default
   <!-- 4. Context and Constraints -->
   {% if uc.complication %}
   <div class="uc-page-section">
-    <h2 class="uc-section-label">Context &amp; Constraints</h2>
+    <h2 class="uc-section-label">Context and constraints</h2>
     {% include usecase-prose.html text=uc.complication class="uc-section-body" %}
   </div>
   {% endif %}
@@ -94,7 +94,7 @@ layout: default
   <!-- 5. Role, Responsibilities & Collaborative Scope -->
   {% if uc.ownership_note or uc.collaborators or uc.team_scale %}
   <div class="uc-page-section">
-    <h2 class="uc-section-label">My Role &amp; Ownership</h2>
+    <h2 class="uc-section-label">My role and what I owned</h2>
     {% if uc.ownership_note %}
     <p class="uc-section-body">{{ uc.ownership_note }}</p>
     {% endif %}
@@ -114,9 +114,9 @@ layout: default
   <!-- 6 & 8. Technical Approach, Implementation & Deployment -->
   {% if uc.resolution %}
   <div class="uc-page-section">
-    <h2 class="uc-section-label">Technical Approach &amp; Implementation</h2>
+    <h2 class="uc-section-label">Approach and implementation</h2>
     {% for pair in uc.resolution %}
-    {% assign sub_label = pair[0] | replace: 'mlops', 'MLOps & production pipeline' | replace: 'rag_poc', 'RAG evaluation PoC' | replace: 'hr_analytics', 'Internal analytics' | replace: '_', ' ' | capitalize %}
+    {% assign sub_label = pair[0] | replace: 'mlops', 'MLOps and production pipeline' | replace: 'rag_poc', 'RAG evaluation PoC' | replace: 'hr_analytics', 'Internal analytics' | replace: '_', ' ' | capitalize %}
     <div class="uc-sub-block">
       <h3 class="uc-sub-heading">{{ sub_label }}</h3>
       {% assign approach_text = pair[1] %}
@@ -129,7 +129,7 @@ layout: default
   <!-- 7. Key Design Decisions & Trade-Offs -->
   {% if uc.tradeoffs %}
   <div class="uc-page-section">
-    <h2 class="uc-section-label">Design Decisions &amp; Trade-Offs</h2>
+    <h2 class="uc-section-label">Design decisions and trade-offs</h2>
     {% include usecase-prose.html text=uc.tradeoffs class="uc-section-body" %}
   </div>
   {% endif %}
@@ -137,21 +137,21 @@ layout: default
   <!-- 9 & 10. Measured Outcomes & Practical Implications -->
   {% if uc.impact %}
   <div class="uc-impact-block">
-    <h2 class="uc-section-label">Measured Outcomes &amp; Practical Implications</h2>
+    <h2 class="uc-section-label">Outcomes and impact</h2>
     {% include usecase-prose.html text=uc.impact class="uc-impact-body" %}
   </div>
   {% endif %}
 
   {% if uc.why_this %}
   <div class="uc-page-section">
-    <h2 class="uc-section-label">Problem Selection Rationale</h2>
+    <h2 class="uc-section-label">Why this problem</h2>
     {% include usecase-prose.html text=uc.why_this class="uc-section-body" %}
   </div>
   {% endif %}
 
   {% if uc.surprise %}
   <div class="uc-page-section">
-    <h2 class="uc-section-label">Key Technical Finding</h2>
+    <h2 class="uc-section-label">Key finding</h2>
     {% include usecase-prose.html text=uc.surprise class="uc-section-body" %}
   </div>
   {% endif %}
@@ -159,7 +159,7 @@ layout: default
   <!-- 11. Limitations & Current Status -->
   {% if uc.limitations or uc.next %}
   <div class="uc-page-section uc-limits-box">
-    <h2 class="uc-section-label">Limitations &amp; Current Status</h2>
+    <h2 class="uc-section-label">Limitations and status</h2>
     {% if uc.limitations %}
     {% include usecase-prose.html text=uc.limitations class="uc-section-body" %}
     {% endif %}
@@ -173,7 +173,7 @@ layout: default
   <!-- 12. Technologies Used -->
   {% if uc.tech_stack %}
   <div class="uc-page-section">
-    <h2 class="uc-section-label">Technologies Used</h2>
+    <h2 class="uc-section-label">Technologies used</h2>
     <div class="uc-tech-strip">
       {% for pair in uc.tech_stack %}{% unless pair[0] == 'hyperparams' %}{% for item in pair[1] %}<span class="uc-tech-tag">{{ item }}</span>{% endfor %}{% endunless %}{% endfor %}
     </div>
@@ -183,7 +183,7 @@ layout: default
   <!-- 13. Related Capabilities -->
   {% if uc.related_solutions %}
   <div class="uc-page-section">
-    <h2 class="uc-section-label">Related Capabilities</h2>
+    <h2 class="uc-section-label">Related offerings</h2>
     <div class="uc-related-links">
       {% for rel in uc.related_solutions %}
       <a href="{{ rel.href }}" class="uc-related-pill">{{ rel.label }} →</a>
@@ -194,23 +194,23 @@ layout: default
 
   <!-- External Verification & Reference Links -->
   <div class="uc-detail-links">
-    <a href="/usecases/" class="uc-detail-link">← All Selected Work</a>
-    {% if uc.link %}{% if uc.link contains "://" %}<a href="{{ uc.link }}" target="_blank" rel="noreferrer" class="uc-detail-link">View Publication / Repo ↗</a>{% else %}<a href="{{ uc.link }}" class="uc-detail-link">Read Technical Report →</a>{% endif %}{% endif %}
-    {% if uc.arxiv %}<a href="{{ uc.arxiv }}" target="_blank" rel="noreferrer" class="uc-detail-link">arXiv Preprint ↗</a>{% endif %}
-    {% unless uc.link %}{% if uc.doi %}<a href="https://doi.org/{{ uc.doi }}" target="_blank" rel="noreferrer" class="uc-detail-link">DOI Record ↗</a>{% endif %}{% endunless %}
-    {% if uc.patent %}<span class="uc-detail-link" style="cursor:default;border-color:var(--line)">Issued Patent {{ uc.patent.id }} ({{ uc.patent.issued }})</span>{% endif %}
-    {% if uc.publications %}{% for pub in uc.publications %}{% if pub.link %}<a href="{{ pub.link }}" target="_blank" rel="noreferrer" class="uc-detail-link">IEEE Paper ↗</a>{% endif %}{% endfor %}{% endif %}
+    <a href="/usecases/" class="uc-detail-link">← All case studies</a>
+    {% if uc.link %}{% if uc.link contains "://" %}<a href="{{ uc.link }}" target="_blank" rel="noreferrer" class="uc-detail-link">View publication / repo ↗</a>{% else %}<a href="{{ uc.link }}" class="uc-detail-link">Read technical report →</a>{% endif %}{% endif %}
+    {% if uc.arxiv %}<a href="{{ uc.arxiv }}" target="_blank" rel="noreferrer" class="uc-detail-link">arXiv preprint ↗</a>{% endif %}
+    {% unless uc.link %}{% if uc.doi %}<a href="https://doi.org/{{ uc.doi }}" target="_blank" rel="noreferrer" class="uc-detail-link">DOI record ↗</a>{% endif %}{% endunless %}
+    {% if uc.patent %}<span class="uc-detail-link" style="cursor:default;border-color:var(--line)">Issued patent {{ uc.patent.id }} ({{ uc.patent.issued }})</span>{% endif %}
+    {% if uc.publications %}{% for pub in uc.publications %}{% if pub.link %}<a href="{{ pub.link }}" target="_blank" rel="noreferrer" class="uc-detail-link">IEEE paper ↗</a>{% endif %}{% endfor %}{% endif %}
   </div>
 
   <!-- 14. Opportunity CTA -->
   <aside class="uc-cta-panel" aria-labelledby="uc-opp-cta-heading">
     <div>
-      <h2 id="uc-opp-cta-heading">Working on a related problem or hiring for this capability?</h2>
-      <p>I collaborate with engineering leaders, consulting teams, founders, and research labs on dependable AI systems and rigorous evaluation.</p>
+      <h2 id="uc-opp-cta-heading">Working on a similar problem, or hiring for this skill?</h2>
+      <p>I work with engineering teams, consulting firms, founders, and research labs on dependable AI systems and careful evaluation.</p>
     </div>
     <div class="uc-cta-actions">
       <a class="btn btn-primary" href="/contact/?type=consulting&amp;case={{ uc.id }}#enquiry-composer" data-track="case_detail_cta">Discuss a similar problem →</a>
-      <a class="btn btn-secondary" href="/solutions/">Explore offerings</a>
+      <a class="btn btn-secondary" href="/solutions/">See what I offer</a>
     </div>
   </aside>
 

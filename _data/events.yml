@@ -76,10 +76,18 @@
   place: Sulawesi Tengah, Indonesia
   description: Python community meetup talk on Python for localized context.
 
-- name: Bank of Indonesia, Data Synthesis, Privacy & Responsible Data Management
+- name: Bank Indonesia, Safeguarding Data, Privacy and Analytics
   start_date: '2024-10'
   place: Bandung, Indonesia
   organizer:
-    name: Bank of Indonesia
+    name: Bank Indonesia
     same_as: https://www.bi.go.id
   description: Invited talk on data synthesis, data privacy, and responsible data management.
+
+- name: Virtual Academic Dialogue, Indonesia International Sustainability Forum 2024
+  url: https://www.monash.edu/indonesia/news/mining-spatial-data-intelligence-research-hub-wins-most-visionary-research-at-iisf-2024
+  start_date: '2024'
+  online: true
+  organizer:
+    name: Indonesia International Sustainability Forum and Energy Academy Indonesia (ECADIN)
+  description: Panel speaker on AI and remote sensing for mining biodiversity impact, where the Monash Mining Spatial Data Intelligence Research Hub won Most Visionary Research.
