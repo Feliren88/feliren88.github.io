@@ -15,24 +15,21 @@ motion_scene: record
   <!-- Section A: Hero -->
   <header class="about-story-hero">
     <div class="about-story-copy">
-      <p class="about-role-line"><strong>Vicky Feliren</strong> <span aria-hidden="true">·</span> AI Engineer <span aria-hidden="true">·</span> Applied Scientist <span aria-hidden="true">·</span> Consultant</p>
       <h1>Making AI work where it matters.</h1>
       <p class="about-story-lead">I build and test machine learning systems that hold up in production and support real decisions. My background spans banking ML, Fortune 500 consulting, computer vision, forecasting, and applied research.</p>
       <div class="about-story-actions">
         <a class="btn btn-primary" href="/contact/" data-track="hero_discuss_opportunity">Discuss an opportunity</a>
-        <a class="btn btn-secondary" href="/usecases/" data-track="hero_explore_work">See case studies</a>
-        <a class="about-text-link" href="/solutions/" data-track="hero_solutions">See what I offer <span aria-hidden="true">→</span></a>
+        <a class="about-text-link" href="/usecases/" data-track="hero_explore_work">See case studies</a>
       </div>
-      <p class="about-hero-location">Based in Jakarta, Indonesia. Open to international roles, consulting projects, and research collaborations.</p>
+      <p class="about-hero-colophon"><strong>Vicky Feliren</strong>, AI engineer, applied scientist, and consultant. Based in Jakarta, collaborating internationally.</p>
     </div>
     <figure class="about-portrait">
       <div class="about-portrait-frame">
         <picture>
-          <source type="image/webp" srcset="/assets/img/profile-450.webp 450w, /assets/img/profile.webp 880w" sizes="(max-width: 760px) 55vw, 390px">
-          <img src="/assets/img/profile.webp" alt="Vicky Feliren, AI Engineer, Applied Scientist, and Consultant" width="880" height="880" fetchpriority="high">
+          <source type="image/webp" srcset="/assets/img/profile-editorial-450.webp 450w, /assets/img/profile-editorial.webp 800w" sizes="(max-width: 760px) 62vw, 350px">
+          <img src="/assets/img/profile-editorial.webp" alt="Vicky Feliren, AI Engineer, Applied Scientist, and Consultant" width="800" height="1000" fetchpriority="high">
         </picture>
       </div>
-      <figcaption>Vicky Feliren · Jakarta, Indonesia</figcaption>
     </figure>
   </header>
 
@@ -67,11 +64,11 @@ motion_scene: record
     </div>
     <div class="home-cap-grid">
       {% for cap in site.data.about.capabilities %}
-      <article class="card--feature home-cap-card">
+      <article class="home-cap-card">
         <h3>{{ cap.title }}</h3>
         <p>{{ cap.description }}</p>
         <div class="home-cap-links">
-          <a href="{{ cap.proof_href }}">Case study · {{ cap.proof_label }} <span aria-hidden="true">→</span></a>
+          <a href="{{ cap.proof_href }}">{{ cap.proof_label }}</a>
           <a class="home-cap-secondary" href="{{ cap.solution_href }}">{{ cap.solution_label }}</a>
         </div>
       </article>
@@ -93,7 +90,7 @@ motion_scene: record
     <div class="home-work-list">
       {% for item in site.data.about.selected_work %}
       {% assign banner = site.data.uc_banners[item.id] %}
-      <article class="card--feature home-work-card">
+      <article class="home-work-card{% if forloop.first %} home-work-card--lead{% endif %}">
         <div class="home-work-body">
           <p class="home-work-domain">{{ item.domain }}</p>
           <h3><a href="{{ item.href }}">{{ item.headline }}</a></h3>
@@ -102,7 +99,7 @@ motion_scene: record
           <ul class="home-work-metrics" aria-label="Verified operational metrics">
             {% for m in item.metrics %}<li>{{ m }}</li>{% endfor %}
           </ul>
-          <a class="about-inline-cta" href="{{ item.href }}">Read full case study <span aria-hidden="true">→</span></a>
+          <a class="about-inline-cta" href="{{ item.href }}">Read the case study</a>
         </div>
         {% if banner %}
         <a class="home-work-visual" href="{{ item.href }}" tabindex="-1" aria-hidden="true">
@@ -205,10 +202,10 @@ motion_scene: record
     </div>
     <div class="home-opp-grid">
       {% for opp in site.data.about.opportunity_types %}
-      <a class="card--mini home-opp-card" href="{{ opp.href }}">
+      <a class="home-opp-card" href="{{ opp.href }}">
         <h3>{{ opp.title }}</h3>
         <p>{{ opp.detail }}</p>
-        <span class="home-opp-cta">Discuss this pathway <span aria-hidden="true">→</span></span>
+        <span class="home-opp-cta">Start a conversation</span>
       </a>
       {% endfor %}
     </div>
@@ -220,8 +217,8 @@ motion_scene: record
     <h2 class="collab-heading" id="home-final-cta-title">Let's build something useful.</h2>
     <p class="collab-sub">Tell me what you are building, fixing, or hiring for. We can quickly see how I can help.</p>
     <div class="collab-actions">
-      <a href="/contact/" class="btn btn-primary" data-track="footer_cta_conversation">Start a conversation →</a>
-      <a href="/solutions/" class="btn btn-secondary" data-track="footer_cta_solutions">See what I offer</a>
+      <a href="/contact/" class="btn btn-primary" data-track="footer_cta_conversation">Start a conversation</a>
+      <a href="/solutions/" class="about-text-link" data-track="footer_cta_solutions">See what I offer</a>
     </div>
   </section>
 </div>

@@ -50,41 +50,41 @@ extra_css: /css/portfolio-modern.css
 
     <div class="sol-list">
       {% for item in sol.offerings %}
-      <article class="card--feature sol-card" id="{{ item.id }}" aria-labelledby="title-{{ item.id }}">
-        <div class="sol-card-top">
-          <div>
-            <h3 id="title-{{ item.id }}">{{ item.title }}</h3>
-            <p class="sol-summary">{{ item.summary }}</p>
-          </div>
-          <a class="btn btn-secondary sol-cta" href="{{ item.cta_href }}">{{ item.cta_label }} →</a>
+      <article class="sol-card" id="{{ item.id }}" aria-labelledby="title-{{ item.id }}">
+        <div class="sol-card-rail">
+          <h3 id="title-{{ item.id }}">{{ item.title }}</h3>
+          <p class="sol-summary">{{ item.summary }}</p>
+          <a class="btn btn-secondary sol-cta" href="{{ item.cta_href }}">{{ item.cta_label }}</a>
         </div>
 
-        <div class="sol-relevance">
-          <p><strong>Why it matters commercially.</strong> {{ item.business_relevance }}</p>
-          <p class="sol-plain">{{ item.plain_translation }}</p>
-        </div>
-
-        <div class="sol-columns">
-          <div>
-            <h4>Scope</h4>
-            <ul>
-              {% for s in item.scope %}<li>{{ s }}</li>{% endfor %}
-            </ul>
+        <div class="sol-card-body">
+          <div class="sol-relevance">
+            <p><strong>Why it matters commercially.</strong> {{ item.business_relevance }}</p>
+            <p class="sol-plain">{{ item.plain_translation }}</p>
           </div>
-          <div>
-            <h4>Example deliverables</h4>
-            <ul>
-              {% for d in item.deliverables %}<li>{{ d }}</li>{% endfor %}
-            </ul>
-          </div>
-        </div>
 
-        <div class="sol-evidence">
-          <span>Where I have done this</span>
-          <div class="sol-evidence-links">
-            {% for ev in item.evidence %}
-            <a href="{{ ev.href }}"{% if ev.href contains 'http' %} target="_blank" rel="noreferrer"{% endif %}>{{ ev.label }} <span aria-hidden="true">{% if ev.href contains 'http' %}↗{% else %}→{% endif %}</span></a>
-            {% endfor %}
+          <div class="sol-columns">
+            <div>
+              <h4>Scope</h4>
+              <ul>
+                {% for s in item.scope %}<li>{{ s }}</li>{% endfor %}
+              </ul>
+            </div>
+            <div>
+              <h4>Example deliverables</h4>
+              <ul>
+                {% for d in item.deliverables %}<li>{{ d }}</li>{% endfor %}
+              </ul>
+            </div>
+          </div>
+
+          <div class="sol-evidence">
+            <span>Where I have done this</span>
+            <div class="sol-evidence-links">
+              {% for ev in item.evidence %}
+              <a href="{{ ev.href }}"{% if ev.href contains 'http' %} target="_blank" rel="noreferrer"{% endif %}>{{ ev.label }}{% if ev.href contains 'http' %} <span aria-hidden="true">↗</span>{% endif %}</a>
+              {% endfor %}
+            </div>
           </div>
         </div>
       </article>
