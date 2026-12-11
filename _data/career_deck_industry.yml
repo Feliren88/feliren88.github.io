@@ -55,7 +55,7 @@ track_record:
     - src: '/assets/img/speaking/microsoft-azure-apac-winner.webp'
       alt: 'Microsoft Azure Virtual Hackathon APAC Regional Champion official winner announcement.'
       title: 'Microsoft Azure APAC Champion'
-      caption: 'Won the APAC-wide Grab travel-time challenge with an H3 + XGBoost ETA API built in 48 hours.'
+      caption: 'Won the APAC-wide Grab travel-time challenge with an H3 + XGBoost ETA API built over 1 month.'
       frame: 'contain-light'
     - src: '/assets/img/speaking/monash-muse-data-science-panel.webp'
       alt: 'Monash University Indonesia MuSE panel flyer featuring Vicky Feliren on cross-sector data science.'

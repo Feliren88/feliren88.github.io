@@ -2073,7 +2073,7 @@ usecases:
   - Hackathon
   venue: Microsoft Azure Virtual Hackathon APAC, Regional Champion (2020)
   role: Lead ML Engineer
-  duration_hours: 48
+  duration_months: 1
   keywords:
   - Ride-hailing travel time prediction
   - ETA prediction
@@ -2081,16 +2081,15 @@ usecases:
   - Azure Maps
   - Gradient boosting
   hook: |-
-    In 48 hours, my team built HakkTaxi, an app that predicts ride-share travel
+    Over 1 month, my team built HakkTaxi, an app that predicts ride-share travel
     times. It won the Microsoft Azure APAC regional championship.
   situation: |-
     Grab set a challenge at the Microsoft Azure Virtual Hackathon APAC to predict
     ride-share travel times accurately. Millions of passengers use Grab every
     day. An accurate arrival time is a large part of a good ride.
   complication: |-
-    The 48-hour competition left no time to obtain private trip records. I had
-    to build travel time features from historical trip totals, weather, and
-    place density instead. The model also had to generalise across areas with
+    Private trip records were not available. I had to build travel time
+    features from historical trip totals, weather, and place density instead. The model also had to generalise across areas with
     very different traffic, without fitting too closely to the training data.
 
     I then had to demonstrate the system in 5 minutes to judges without
@@ -2098,7 +2097,7 @@ usecases:
     commercial value.
   resolution:
     architecture: |-
-      In 48 hours, I built an XGBoost model that predicts travel time. It used
+      Over the month, I built an XGBoost model that predicts travel time. It used
       trip history, weather, and point-of-interest density within H3 hexagonal
       map cells. Time features covered hour, weekday, holidays, and rolling
       demand. The HakkTaxi app let riders book a trip and track its time
@@ -2129,15 +2128,15 @@ usecases:
     placement: 1st Place (Regional Champion)
   impact: |-
     We delivered the full system, from data collection to a working app, within
-    48 hours. Validation showed a 6-second margin of error for the estimated
+    1 month. Validation showed a 6-second margin of error for the estimated
     arrival time. The project won 1st place across APAC.
-  work_type: 48-hour hackathon prototype (APAC champion)
+  work_type: 1-month hackathon prototype (APAC champion)
   domains:
   - decision-intelligence
   - geospatial-intelligence
-  ownership_note: Lead ML Engineer on Team Hakk.AI. Built the H3 hexagonal feature pipeline and the XGBoost travel time model in 48 hours, served through an Azure Maps API. Won 1st Place Regional Champion at the Microsoft Azure Virtual Hackathon APAC (2020).
-  tradeoffs: Built proxy spatiotemporal features from H3 point-of-interest density, weather, and historical trip totals, because proprietary ride-hail logs were unavailable under a 48-hour deadline.
-  limitations: A 48-hour competition prototype, validated on historical and proxy trip data. It was never integrated with a commercial dispatch system.
+  ownership_note: Lead ML Engineer on Team Hakk.AI. Built the H3 hexagonal feature pipeline and the XGBoost travel time model over 1 month, served through an Azure Maps API. Won 1st Place Regional Champion at the Microsoft Azure Virtual Hackathon APAC (2020).
+  tradeoffs: Built proxy spatiotemporal features from H3 point-of-interest density, weather, and historical trip totals, because proprietary ride-hail logs were unavailable.
+  limitations: A 1-month competition prototype, validated on historical and proxy trip data. It was never integrated with a commercial dispatch system.
   related_solutions:
   - label: Forecasting & Decision Intelligence
     href: "/solutions/#forecasting-decision-intelligence"

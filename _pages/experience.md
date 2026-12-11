@@ -109,7 +109,7 @@ extra_css: /css/about.css
         </article>
         <article class="card--mini">
           <h3>Fast prototypes under deadline</h3>
-          <p>I have shipped working prototypes in 36 to 72 hours at international challenges. Results include Microsoft APAC regional champion, Cambridge top 3, and Best Community Track at UC Berkeley.</p>
+          <p>I have shipped working prototypes at international challenges, from 36-hour hackathons to a 1-month competition. Results include Microsoft APAC regional champion, Cambridge top 3, and Best Community Track at UC Berkeley.</p>
         </article>
         <article class="card--mini">
           <h3>Explaining trade-offs to non-specialists</h3>

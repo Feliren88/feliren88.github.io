@@ -46,7 +46,7 @@ Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jaka
 - [Demand Forecasting, Consulting](https://vickyfeliren.com/usecases/demand-forecasting-consulting/): Artefact (2025). Audience reach and transaction volume forecasting for Fortune 500 media and financial clients under 2-week consulting cadence.
 
 ### Applied & Hackathon Projects
-- [HakkTaxi, Ride-Share Travel Time Prediction](https://vickyfeliren.com/usecases/hakktaxi-ride-share/): Microsoft Azure APAC Regional Champion (2020), Grab challenge. XGBoost travel time model with H3 geospatial features, served through an Azure Maps API; 6-second ETA margin of error. Built in 48 hours.
+- [HakkTaxi, Ride-Share Travel Time Prediction](https://vickyfeliren.com/usecases/hakktaxi-ride-share/): Microsoft Azure APAC Regional Champion (2020), Grab challenge. XGBoost travel time model with H3 geospatial features, served through an Azure Maps API; 6-second ETA margin of error. Built over 1 month.
 - [TeleHealthMonitor, Edge AI](https://vickyfeliren.com/usecases/telehealthmonitor-edge-ai/): Cambridge CamvsCovid Top 3 globally (2020). On-device respiratory rate estimation for COVID-19 home monitoring on 2G-compatible, GDPR-compliant Android.
 - [Community IVR, Voice AI](https://vickyfeliren.com/usecases/community-ivr-voice-ai/): UC Berkeley Cal Hacks Best Community Track (2020). Feature phone AI assistant (ASR + knowledge graph + TTS) for offline Indonesian communities, no smartphone required.
 - [Plastic Bag Ban Causal Analysis](https://vickyfeliren.com/usecases/plastic-bag-ban-causal-analysis/): IEEE ICISS 2021 (First Author). Difference-in-differences analysis of Jakarta's 2020 plastic bag ban using 100,000+ NLP-classified citizen complaints.
