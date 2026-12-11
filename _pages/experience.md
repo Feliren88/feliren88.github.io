@@ -2,7 +2,7 @@
 layout: page
 title: "Professional Experience"
 subtitle: "Industry delivery, enterprise consulting, technical leadership, and recognition"
-description: "Vicky Feliren's professional experience across Artefact, GDP Labs (GLAIR.ai), Monash University, SEACrowd, and Jakarta Smart City, alongside his issued patent, education, speaking, media features, and awards."
+description: "Vicky Feliren's professional experience as an Independent AI Scientist and Consultant, at Artefact, as Lead AI Scientist at an agriculture startup, and at GDP Labs (GLAIR.ai), Monash University, SEACrowd, and Jakarta Smart City."
 permalink: /experience/
 redirect_from:
   - /work/

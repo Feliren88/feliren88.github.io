@@ -799,7 +799,7 @@ usecases:
   - Time-Series Satellite
   - Patent
   venue: Filed Patent IDS000010594, Issued June 2025
-  role: Lead Developer
+  role: Lead AI Scientist
   keywords:
   - Aquaculture detection
   - Coastal land use
@@ -860,7 +860,7 @@ usecases:
   - computer-vision
   - geospatial-intelligence
   - decision-intelligence
-  ownership_note: Lead Developer under Monash University (Patent IDS000010594, issued June 2025). Designed and validated the 3-stage multi-temporal spectral index and geometric change-detection pipeline across Indonesian and Vietnamese coastlines.
+  ownership_note: Lead AI Scientist at an agriculture startup (Issued Patent IDS000010594, issued June 2025). Designed and validated the 3-stage multi-temporal spectral index and geometric change-detection pipeline across Indonesian and Vietnamese coastlines.
   tradeoffs: Combined multi-index water extraction (NDWI, MNDWI, AWEI), geometric rectangularity filtering, and multi-temporal differencing rather than single-image segmentation so fluctuating tides and natural estuaries would not trigger false illegal-pond alerts.
   limitations: Patented technical pipeline validated across Sumatra, Kalimantan, Mekong Delta, and Ca Mau satellite time series; field enforcement still requires regulatory verification on the ground.
   related_solutions:

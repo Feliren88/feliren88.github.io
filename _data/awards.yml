@@ -85,4 +85,4 @@ service:
   - role: 'Technical Judge'
     description: 'Evaluated more than 50 projects across Cal Hacks 8.0, CruzHacks 2022, and iNTUition v8.0.'
   - role: 'Open Source Contributor'
-    description: 'Contribute to SEACrowd, building open AI data and infrastructure for Southeast Asia.'
+    description: 'Contributed to SEACrowd (Oct 2024–Jan 2026), building open AI data and infrastructure for Southeast Asia.'

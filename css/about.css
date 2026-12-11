@@ -490,6 +490,9 @@
 
 /* ── Experience Page ───────────────────────────────────────────────── */
 .exp-hero-actions { margin: 1.75rem 0 0; }
+.cv-hero .btn-primary,
+.cv-footer .btn-primary { color: var(--cta-text); text-decoration: none; }
+.cv-hero .btn-secondary { text-decoration: none; }
 .exp-role-list { display: grid; gap: 2.5rem; }
 .exp-role-card {
   padding-bottom: 2.5rem;

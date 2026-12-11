@@ -29,14 +29,24 @@ nodes:
     duration_months: 26
     impact: "Designed ProCANet for flood segmentation, published as first author in IEEE GRSL, and contributed to Remote Sensing of Environment."
 
+  - id: agriculture_startup
+    label: Agriculture Startup
+    org: "Lead AI Scientist · Patent & remote sensing"
+    dates: "Jul 2023 – Feb 2025"
+    start_year: 2023.5
+    end_year: 2025.08
+    track: industry
+    duration_months: 19
+    impact: "Served as Lead AI Scientist developing patented satellite pond detection (IDS000010594) and leading a domain AI chatbot."
+
   - id: seacrowd
     label: SEACrowd
     org: "Open-science research collective · seacrowd.github.io"
-    dates: "Oct 2024 – Present"
+    dates: "Oct 2024 – Jan 2026"
     start_year: 2024.75
-    end_year: 2026.4
+    end_year: 2026.08
     track: community
-    duration_months: 19
+    duration_months: 16
     impact: "Built SEA-VL with more than 50 researchers across 5 countries; published at ACL 2025."
 
   - id: artefact
@@ -48,6 +58,16 @@ nodes:
     track: industry
     duration_months: 10
     impact: "Joined as Jakarta's first technical hire and built forecasting, RAG, and LLM evaluation systems for APAC media clients."
+
+  - id: independent
+    label: Independent AI Scientist / Consultant
+    org: "Advisory, projects, speaking & competitions"
+    dates: "Dec 2025 – Present"
+    start_year: 2025.92
+    end_year: 2026.5
+    track: industry
+    duration_months: 7
+    impact: "Lead applied AI projects, speak, and win competitions across government, Fortune 500 companies, startups, and research organisations."
 
 highlights:
   - id: iisf_2024
@@ -92,9 +112,9 @@ beats:
   - id: beat3
     start_ms: 5000
     end_ms: 8000
-    title: "First-author IEEE. Most Visionary Research."
-    caption: "Monash · ProCANet · IISF 2024"
-    enters: []
+    title: "First-author IEEE. Patented satellite AI."
+    caption: "Monash · Agriculture Startup · IISF 2024"
+    enters: [agriculture_startup]
     highlight_mark: iisf_2024
 
   - id: beat4
@@ -108,7 +128,7 @@ beats:
   - id: coda
     start_ms: 10200
     end_ms: 12000
-    title: "Today: multimodal AI across underrepresented languages."
+    title: "Today. Independent AI scientist and consultant."
     caption: ""
-    enters: [artefact]
+    enters: [artefact, independent]
     highlight_mark: ""

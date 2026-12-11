@@ -7,6 +7,29 @@
 # industry-first narrative on /experience/ and the Industry Résumé view on /cv/.
 
 work_experience:
+  - dates: 'DEC 2025 – PRESENT'
+    title: 'Independent AI Scientist / Consultant'
+    organisation: 'Independent AI Scientist / Consultant'
+    role: 'Independent AI Scientist, Consultant & Speaker'
+    engagement_type: 'Independent Practice · Advisory, Delivery & Speaking'
+    location: 'Jakarta, Indonesia · Government, Fortune 500, startups & research organisations'
+    description: "Lead applied AI projects, advise teams, deliver invited talks, and win international AI competitions while working with government agencies, Fortune 500 companies, startups, and research organisations."
+    problem: 'Teams across government, Fortune 500 companies, startups, and research organisations need reliable AI evaluation, calibrated decision systems, and hands-on technical leadership beyond fragile prototypes.'
+    ownership: 'Lead scoped AI and applied research engagements end to end, deliver technical talks and panels, advise university capstone cohorts, and drive competitive AI safety and multimodal submissions.'
+    outcomes:
+      - 'Led applied AI, evaluation, and advisory projects for stakeholders spanning government, Fortune 500 companies, startups, and research organisations.'
+      - 'Won Asia-Pacific Regional Winner at Apart Research’s Global South AI Safety Hackathon (2026) with a 10,260-case multilingual VLM cross-modal conflict and activation-steering study, and presented the findings at AI Safety India.'
+      - 'Authored the first-author ENCP preprint (arXiv:2609.17499) on route-level conformal prediction for vision-and-language navigation, built the Goal Hijack Probe (AUC 0.998), and engineered single-GPU Qwen2.5-VL LoRA fine-tuning for AI City Challenge 2026.'
+      - 'Spoke at technical events and community forums (AI Safety India, PyPalu), contributed Southeast Asian AI governance commentary to The Business Times and Tech in Asia, advised 5 university capstone teams via IBM SkillsBuild and DBS Foundation Coding Camp, and served as Monash PGIE Industry Judge and IEEE IGARSS 2026 reviewer.'
+    constraints: 'Operating independently across diverse institutional contexts, tight competition and delivery timelines, and strict reproducibility standards.'
+    case_links:
+      - label: 'Multilingual VLM conflict audit'
+        href: '/usecases/multilingual-vlm-crossmodal-conflict/'
+      - label: 'ENCP route-level calibration'
+        href: '/usecases/vln-conformal-prediction/'
+      - label: 'Goal Hijack Probe'
+        href: '/usecases/goal-hijack-probe/'
+
   - dates: 'FEB 2025 – NOV 2025'
     title: 'Artefact - Senior Data Scientist'
     organisation: 'Artefact'
@@ -28,6 +51,66 @@ work_experience:
       - label: 'Parallel Fortune 500 forecasting sprints'
         href: '/usecases/demand-forecasting-consulting/'
 
+  - dates: 'OCT 2024 – JAN 2026'
+    title: 'SEACrowd - Researcher, Multimodal & Vision-Language'
+    organisation: 'SEACrowd'
+    role: 'Researcher, Multimodal & Vision-Language'
+    engagement_type: 'Research Affiliation · International Open-Science Collective'
+    location: 'Open-science research collective · seacrowd.github.io'
+    description: "Built open multimodal benchmarks, deduplication pipelines, and regional adaptation methods for Southeast Asian languages and cultures alongside 50+ researchers across 5+ countries."
+    problem: 'Commercial vision-language and language-identification systems show substantial blind spots on Southeast Asian scripts, code-switched web text, and cultural concepts across a region of 700M+ people.'
+    ownership: 'Co-led 100+ community annotators across 11 countries and engineered the automated filtering and image-deduplication pipeline for SEA-VL; led the SDXL diffusion adaptation arm for GG-EZ; contributed to CommonLID web language evaluation.'
+    outcomes:
+      - 'Published SEA-VL at ACL 2025 (Main Conference), delivering 1.28M cultural images and 10,000+ VQA pairs across 11 Southeast Asian languages.'
+      - 'Led the diffusion model adaptation track in GG-EZ (Findings of AACL-IJCNLP 2026), raising regional cultural accuracy from 1.491 to 1.569 while retaining >98% of global benchmark quality.'
+      - 'Contributed to CommonLID (ACL 2026), re-evaluating language identification across 109 languages on noisy web text.'
+    constraints: 'Distributed coordination across 11 countries and low-resource scripts without circular reliance on synthetic LLM labels.'
+    case_links:
+      - label: 'SEA-VL multicultural benchmark'
+        href: '/usecases/sea-vl-benchmark/'
+      - label: 'GG-EZ regional model adaptation'
+        href: '/usecases/gg-ez-regional-adaptation/'
+      - label: 'CommonLID noisy web benchmark'
+        href: '/usecases/commonlid-language-identification/'
+
+  - dates: 'JUL 2023 – FEB 2025'
+    title: 'Agriculture Startup - Lead AI Scientist'
+    organisation: 'Agriculture Startup'
+    role: 'Lead AI Scientist'
+    engagement_type: 'Leadership · AI, Remote Sensing & Patent Development'
+    location: 'Agriculture & remote sensing startup · Patent & applied AI'
+    description: "Served as Lead AI Scientist developing patented satellite remote-sensing pond detection technology (Issued Patent IDS000010594) and leading development of a domain AI chatbot."
+    problem: 'Coastal agricultural and aquaculture operations faced slow manual field surveys for monitoring pond expansion and lacked automated conversational tools for operational decision support.'
+    ownership: 'Led applied AI and remote-sensing R&D from problem formulation through patent development, engineered the multi-temporal satellite pond-detection pipeline, and directed development of the startup’s domain AI chatbot.'
+    outcomes:
+      - 'Developed the multi-temporal Sentinel-2 spectral-index (NDWI, MNDWI, AWEI) and geometric filtering pipeline underlying Issued Patent IDS000010594 (issued June 2025) for satellite-based fish and shrimp pond detection.'
+      - 'Validated coastal pond detection and change analysis across Indonesian (Sumatra, Kalimantan) and Vietnamese (Mekong Delta, Ca Mau) coastlines under cloud cover and tidal variation.'
+      - 'Led end-to-end development of a domain AI chatbot supporting operational queries for agricultural and aquaculture workflows.'
+    constraints: 'Tropical cloud cover, tidal confounding along coastal zones, optical similarity between artificial ponds and natural waterways, and lean startup engineering resources.'
+    case_links:
+      - label: 'Patented satellite pond detection'
+        href: '/usecases/aquaculture-pond-detection/'
+
+  - dates: 'DEC 2022 – JAN 2025'
+    title: 'Monash University - Research Associate'
+    organisation: 'Monash University'
+    role: 'Research Associate, Geospatial & Multimodal Deep Learning'
+    engagement_type: 'Research Employment · International Consortium'
+    location: 'Global research consortium · Monash, UQ, UCL, Nottingham'
+    description: "Designed cross-attention satellite segmentation architectures and 500+ GB multispectral/SAR data pipelines for disaster flood response, global mining oversight, and urban resilience research."
+    problem: 'Disaster agencies and environmental regulators relied on manual GIS mapping taking days to months, delaying emergency flood routing and making continuous environmental monitoring impractical.'
+    ownership: 'Designed and trained ProCANet as first author; built 500+ GB Google Earth Engine ingestion pipelines and coordinated cross-institutional annotation with UQ, UCL, and Nottingham.'
+    outcomes:
+      - 'Published ProCANet as first author in IEEE Geoscience and Remote Sensing Letters (Q1, 2025), reaching 0.815 IoU on Sen1Floods11 and demonstrating zero-shot transfer across 6,112 km² on 3m PlanetScope imagery.'
+      - 'Co-authored a Remote Sensing of Environment paper (Q1, IF 11.4, 2025) mapping 37 global mining sites, marking the first published use of the NASA/IBM Prithvi geospatial foundation model for mining segmentation.'
+      - 'Co-authored an AQUA (Q2, 2025) mixed-methods evaluation of urban flood retention ponds in South Bandung.'
+    constraints: 'Cloud cover, sensor resolution shifts (10m Sentinel-2 to 3m PlanetScope), and multi-terabyte raster workflows.'
+    case_links:
+      - label: 'ProCANet flood segmentation'
+        href: '/usecases/procaenet-flood-segmentation/'
+      - label: 'Global mining footprint segmentation'
+        href: '/usecases/mining-footprint-segmentation/'
+
   - dates: 'JUN 2021 – JUN 2023'
     title: 'GDP Labs (GLAIR.ai) - Senior Data Scientist / ML Engineer'
     organisation: 'GDP Labs (GLAIR.ai)'
@@ -48,50 +131,6 @@ work_experience:
         href: '/usecases/biometric-authentication-credit-scoring/'
       - label: 'Real-time payment fraud pipeline'
         href: '/usecases/fraud-detection-pipeline/'
-
-  - dates: 'OCT 2024 – PRESENT'
-    title: 'SEACrowd - Researcher, Multimodal & Vision-Language'
-    organisation: 'SEACrowd'
-    role: 'Researcher, Multimodal & Vision-Language'
-    engagement_type: 'Research Affiliation · International Open-Science Collective'
-    location: 'Open-science research collective · seacrowd.github.io'
-    description: "Build open multimodal benchmarks, deduplication pipelines, and regional adaptation methods for Southeast Asian languages and cultures alongside 50+ researchers across 5+ countries."
-    problem: 'Commercial vision-language and language-identification systems show substantial blind spots on Southeast Asian scripts, code-switched web text, and cultural concepts across a region of 700M+ people.'
-    ownership: 'Co-led 100+ community annotators across 11 countries and engineered the automated filtering and image-deduplication pipeline for SEA-VL; led the SDXL diffusion adaptation arm for GG-EZ; contributed to CommonLID web language evaluation.'
-    outcomes:
-      - 'Published SEA-VL at ACL 2025 (Main Conference), delivering 1.28M cultural images and 10,000+ VQA pairs across 11 Southeast Asian languages.'
-      - 'Led the diffusion model adaptation track in GG-EZ (Findings of AACL-IJCNLP 2026), raising regional cultural accuracy from 1.491 to 1.569 while retaining >98% of global benchmark quality.'
-      - 'Contributed to CommonLID (ACL 2026), re-evaluating language identification across 109 languages on noisy web text.'
-    constraints: 'Distributed coordination across 11 countries and low-resource scripts without circular reliance on synthetic LLM labels.'
-    case_links:
-      - label: 'SEA-VL multicultural benchmark'
-        href: '/usecases/sea-vl-benchmark/'
-      - label: 'GG-EZ regional model adaptation'
-        href: '/usecases/gg-ez-regional-adaptation/'
-      - label: 'CommonLID noisy web benchmark'
-        href: '/usecases/commonlid-language-identification/'
-
-  - dates: 'DEC 2022 – JAN 2025'
-    title: 'Monash University - Research Associate'
-    organisation: 'Monash University'
-    role: 'Research Associate, Geospatial & Multimodal Deep Learning'
-    engagement_type: 'Research Employment · International Consortium (Monash, UQ, UCL, Nottingham)'
-    location: 'Global research consortium: Monash, UQ, UCL, Nottingham'
-    description: "Designed cross-attention satellite segmentation architectures and 500+ GB multispectral/SAR data pipelines for disaster flood response, global mining oversight, and patented coastal aquaculture detection."
-    problem: 'Disaster agencies and environmental regulators relied on manual GIS mapping taking days to months, delaying emergency flood routing and making continuous coastal or mining compliance impractical.'
-    ownership: 'Designed and trained ProCANet as first author; built 500+ GB Google Earth Engine ingestion pipelines and coordinated cross-institutional annotation with UQ, UCL, and Nottingham; led development of a patented multi-temporal aquaculture detection pipeline.'
-    outcomes:
-      - 'Published ProCANet as first author in IEEE Geoscience and Remote Sensing Letters (Q1, 2025), reaching 0.815 IoU on Sen1Floods11 and demonstrating zero-shot transfer across 6,112 km² on 3m PlanetScope imagery.'
-      - 'Co-authored a Remote Sensing of Environment paper (Q1, IF 11.4, 2025) mapping 37 global mining sites, marking the first published use of the NASA/IBM Prithvi geospatial foundation model for mining segmentation.'
-      - 'Lead developer on Issued Patent IDS000010594 (June 2025) for multi-temporal satellite detection of coastal fish and shrimp ponds across Indonesia and Vietnam, and co-authored an AQUA (Q2, 2025) urban flood policy evaluation.'
-    constraints: 'Cloud cover, sensor resolution shifts (10m Sentinel-2 to 3m PlanetScope), tidal confounding along tropical coasts, and multi-terabyte raster workflows.'
-    case_links:
-      - label: 'ProCANet flood segmentation'
-        href: '/usecases/procaenet-flood-segmentation/'
-      - label: 'Global mining footprint segmentation'
-        href: '/usecases/mining-footprint-segmentation/'
-      - label: 'Patented aquaculture pond detection'
-        href: '/usecases/aquaculture-pond-detection/'
 
   - dates: 'JAN 2021 – JUN 2021'
     title: 'Jakarta Smart City - Data Scientist'
@@ -142,8 +181,8 @@ education:
 patents:
   - dates: 'ISSUED JUNE 2025'
     title: 'Fish & Shrimp Pond Detection via Satellite Imagery'
-    location: 'Issued Patent IDS000010594 · Monash University'
-    description: 'Multi-temporal computer vision pipeline using spectral water indices and geometric filtering for high-resolution coastal aquaculture monitoring across Indonesia and Vietnam.'
+    location: 'Issued Patent IDS000010594 · Lead AI Scientist'
+    description: 'Multi-temporal computer vision pipeline using spectral water indices and geometric filtering for high-resolution coastal pond monitoring across Indonesia and Vietnam.'
 
 teaching:
   - dates: 'MAY 2026'
