@@ -2,7 +2,7 @@
 layout: page
 title: "Solutions & Capabilities"
 subtitle: "Practical AI engineering, decision intelligence, and applied research"
-description: "Explore how Vicky Feliren helps organisations design, evaluate, and deploy reliable machine learning systems across AI evaluation, production ML, forecasting, computer vision, prototyping, and technical enablement."
+description: "Explore how Vicky Feliren helps organisations design, evaluate, govern, and deploy reliable machine learning systems across AI evaluation, production ML, forecasting, computer vision, prototyping, technical enablement, and AI governance."
 permalink: /solutions/
 redirect_from:
   - /services/
@@ -45,7 +45,7 @@ extra_css: /css/portfolio-modern.css
   <section class="mp-section sol-section" aria-labelledby="sol-list-title">
     <header class="mp-section-head">
       <div><h2 id="sol-list-title">Professional offerings</h2></div>
-      <p>Six capability areas backed by deployed production systems, Fortune 500 consulting work, patented methods, and peer-reviewed publications.</p>
+      <p>{{ sol.offerings | size }} capability areas backed by deployed production systems, Fortune 500 consulting work, patented methods, regional AI governance commentary, and peer-reviewed publications.</p>
     </header>
 
     <div class="sol-list">
@@ -83,7 +83,7 @@ extra_css: /css/portfolio-modern.css
           <span>Demonstrated in my work</span>
           <div class="sol-evidence-links">
             {% for ev in item.evidence %}
-            <a href="{{ ev.href }}">{{ ev.label }} <span aria-hidden="true">→</span></a>
+            <a href="{{ ev.href }}"{% if ev.href contains 'http' %} target="_blank" rel="noreferrer"{% endif %}>{{ ev.label }} <span aria-hidden="true">{% if ev.href contains 'http' %}↗{% else %}→{% endif %}</span></a>
             {% endfor %}
           </div>
         </div>

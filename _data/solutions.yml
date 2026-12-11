@@ -160,7 +160,7 @@ offerings:
     evidence:
       - label: "Official speaking posters, workshops & hackathon winner proof"
         href: "#speaking-evidence"
-      - label: "Invited talk at Bank of Indonesia on Data Synthesis, Privacy & Governance"
+      - label: "Invited talk at Bank Indonesia on Safeguarding Data, Privacy & Governance"
         href: "/experience/#speaking-media"
       - label: "ML Instructor & Capstone Advisor for Bangkit Academy, IBM SkillsBuild & DBS Camp"
         href: "/experience/#teaching-enablement"
@@ -168,6 +168,34 @@ offerings:
         href: "/interview/"
     cta_label: "Enquire about workshops or speaking"
     cta_href: "/contact/?type=speaking&topic=ai-education-enablement#enquiry-composer"
+
+  - id: "ai-governance-advisory"
+    title: "AI Governance and Responsible AI Advisory"
+    summary: "Help leadership, risk, and engineering teams design practical AI governance, audit documentation, and regional regulatory readiness across Southeast Asia."
+    business_relevance: "Prepare organisations for evolving ASEAN and national AI rules, reduce operational and compliance exposure, and translate high-level governance principles into auditable engineering controls."
+    plain_translation: "Practical AI governance connects regulatory expectations with real technical artefacts such as model cards, fairness checks, data privacy controls, and human oversight rules."
+    scope:
+      - "AI risk classification, governance frameworks, and internal deployment policies"
+      - "Regional AI regulatory readiness across Southeast Asia (Indonesia, Singapore, ASEAN)"
+      - "Audit-ready model documentation, model cards, and explainability workflows (SHAP)"
+      - "Data synthesis, privacy safeguards, and responsible data stewardship reviews"
+      - "Human-in-the-loop escalation policies and AI safety incident playbooks"
+    deliverables:
+      - "AI governance and risk-tiering assessment"
+      - "Audit-ready model card and fairness/explainability documentation templates"
+      - "Data privacy and human-oversight control checklist"
+      - "Executive briefing on regional AI rules, enforcement risks, and compliance priorities"
+    evidence:
+      - label: "The Business Times · AI rules in South-East Asia (risks, fines, and compliance)"
+        href: "https://www.businesstimes.com.sg/international/asean/ai-rules-south-east-asia-risks-fines-and-everything-else-you-need-know"
+      - label: "Tech in Asia · SEA's AI law trap (who really pays?)"
+        href: "https://www.techinasia.com/seas-ai-law-trap-pays"
+      - label: "OJK-auditable credit scoring with SHAP fairness documentation (GDP Labs)"
+        href: "/usecases/biometric-authentication-credit-scoring/"
+      - label: "Invited talk at Bank Indonesia on Safeguarding Data, Privacy and Analytics"
+        href: "#speaking-evidence"
+    cta_label: "Discuss AI governance advisory"
+    cta_href: "/contact/?type=consulting&topic=ai-governance-advisory#enquiry-composer"
 
 engagement_steps:
   - step: "1. Problem & constraint scoping"

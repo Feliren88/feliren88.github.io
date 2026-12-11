@@ -7,7 +7,7 @@ Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jaka
 ## Pages
 
 - [Home](https://vickyfeliren.com/): Core value proposition, verified evidence of impact, capabilities, selected business and engineering impact, professional experience, insights, and opportunity pathways
-- [Solutions](https://vickyfeliren.com/solutions/): Six evidence-backed professional offerings covering AI reliability and evaluation, production ML engineering, forecasting and decision intelligence, computer vision and multimodal AI, applied research prototyping, and technical enablement
+- [Solutions](https://vickyfeliren.com/solutions/): Seven evidence-backed professional offerings covering AI reliability and evaluation, production ML engineering, forecasting and decision intelligence, computer vision and multimodal AI, applied research prototyping, technical enablement, and AI governance advisory, plus verified speaking posters and competition recognition
 - [Selected Work](https://vickyfeliren.com/usecases/): 22 structured case studies leading with production financial ML and Fortune 500 APAC consulting, filterable across financial services, enterprise AI, production ML, decision intelligence, computer vision, geospatial intelligence, AI reliability, and research
 - [Experience](https://vickyfeliren.com/experience/): Industry-first professional narrative detailing context, ownership, constraints, and outcomes as an Independent AI Scientist and Consultant and across Artefact, SEACrowd (Oct 2024–Jan 2026), an agriculture startup (Lead AI Scientist, patent), Monash University, GDP Labs, and Jakarta Smart City, plus education, patent, speaking, press, teaching, and awards
 - [Research](https://vickyfeliren.com/research/): Sequential decision making under uncertainty, interactive research landscape, selected scientific contributions, full publication archive, and research/doctoral collaboration pathways
@@ -80,7 +80,7 @@ Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jaka
 - [Do Multilingual Vision-Language Models Abstain under Cross-Modal Conflict in Low-Resource Languages?](https://luma.com/oh51jw9e) (AI Safety India Community Events, Hackathon Winners Present, Jul 2026): Presented the Asia-Pacific winning submission from Apart Research's Global South AI Safety Hackathon (selected among 217 projects).
 - PyPalu, Sulawesi Tengah, Indonesia (May 2026): Python for localized context, Python community meetup.
 - [MuSE, How Data Science Differs in Each Sector](https://www.monash.edu/indonesia/students/muse/how-data-science-differs-in-each-sector) (Monash University Indonesia, May 2025): Panel speaker on how data science practice differs across industry sectors.
-- Bank of Indonesia (Oct 2024): Invited talk on data synthesis, data privacy, and responsible data management.
+- Bank Indonesia (Oct 2024): Invited talk on safeguarding data, data privacy, data synthesis, and responsible analytics governance.
 - Bina Nusantara University (Nov 2024): Guest lecture on computer vision, from CNNs to Transformers through semantic segmentation.
 - Official speaking posters and competition winner evidence are archived at https://vickyfeliren.com/solutions/#speaking-evidence and https://vickyfeliren.com/experience/#speaking-posters.
 - Open to conference talks, podcasts, and panels on decisions under uncertainty, conformal prediction, and Southeast Asian model evaluation.

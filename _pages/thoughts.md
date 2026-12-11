@@ -246,7 +246,7 @@ layout-class: page writings-page
   {% include speaking-gallery.html compact=true heading_level="h3" %}
   <div class="writings-cta-foot">
     <span>Selected posters from recent talks and international hackathon recognition.</span>
-    <a href="/solutions/#speaking-evidence">View all 8 speaking &amp; award posters →</a>
+    <a href="/solutions/#speaking-evidence">View all {{ site.data.speaking_gallery | size }} speaking &amp; award posters →</a>
   </div>
 </section>
 

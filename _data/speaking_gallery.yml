@@ -44,6 +44,19 @@
   alt: 'Event poster for SERTAI.ID Obrolan Dwimingguan #11 titled Evaluasi AI dan Safety featuring speaker Vicky Feliren on 19 November 2026'
   event_url: 'https://luma.com/maiuifbt'
   event_label: 'Event page'
+
+- id: 'bank-indonesia-data-privacy-talk'
+  type: 'Speaker'
+  dates: 'OCT 2024'
+  title: 'Safeguarding Data, Privacy and Analytics'
+  organiser: 'Bank Indonesia · Invited Talk'
+  detail: 'Invited session at Bank Indonesia covering data synthesis, privacy safeguards, and responsible analytics governance.'
+  image: '/assets/img/speaking/bank-indonesia-data-privacy-talk.webp'
+  width: 1200
+  height: 900
+  alt: 'Vicky Feliren standing with Bank Indonesia attendees in front of presentation screen titled Safeguarding Data, Privacy and Analytics'
+  event_url: 'https://medium.com/technology-hits/privacy-matters-navigating-the-digital-age-with-confidence-6a47dede68ed'
+  event_label: 'Related article'
   featured: true
 
 - id: 'jagadata-sertai-ai-safety'
@@ -105,3 +118,16 @@
   alt: 'Event poster for Monash University Indonesia MuSE session How Data Science Differs in Each Sector featuring Vicky Feliren on 16 May 2025'
   event_url: 'https://www.monash.edu/indonesia/students/muse/how-data-science-differs-in-each-sector'
   event_label: 'Event page'
+
+- id: 'microsoft-azure-apac-winner'
+  type: 'Hackathon Winner'
+  dates: 'AUG 2020'
+  title: 'Microsoft Azure Virtual Hackathon APAC, Regional Champion'
+  organiser: 'Microsoft Asia News Center · Grab Challenge (Team Hakk.AI)'
+  detail: 'Featured by Microsoft as Regional Champion of the Grab Challenge for HakkTaxi ride-share travel time prediction.'
+  image: '/assets/img/speaking/microsoft-azure-apac-winner.webp'
+  width: 1200
+  height: 1043
+  alt: 'Microsoft Asia News Center feature naming Team Hakk.AI with Vicky Feliren as the winning team of the Grab Challenge at the Microsoft Azure Virtual Hackathon APAC'
+  event_url: '/usecases/hakktaxi-ride-share/'
+  event_label: 'Case study'
