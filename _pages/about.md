@@ -8,7 +8,6 @@ permalink: /
 redirect_from:
   - /about/
 extra_css: /css/about.css
-extra_js: /js/components/about-decisions.js
 hide_title: true
 motion_scene: record
 ---
@@ -149,90 +148,6 @@ motion_scene: record
     </div>
   </section>
   {% endif %}
-
-  <!-- Section F: Research as a Competitive Advantage -->
-  <section class="about-overview-section about-research" id="research-interests" aria-labelledby="about-research-title">
-    <header class="home-section-head">
-      <div>
-        <h2 id="about-research-title">Research that strengthens real-world AI</h2>
-        <p>Scientific depth as a practical advantage when building systems for high-consequence environments.</p>
-      </div>
-      <div class="home-section-links">
-        <a class="about-inline-cta" href="/research/">Explore research &amp; papers <span aria-hidden="true">→</span></a>
-        <a class="about-inline-cta" href="https://scholar.google.com/citations?user=R2LVQ7AAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
-      </div>
-    </header>
-    <div class="about-research-content">
-      <div class="about-overview-copy">
-        <p>My research examines how intelligent systems make decisions when information is incomplete, conditions shift, or errors carry meaningful costs. Each action an agent takes changes the evidence it encounters next.</p>
-        <p>Studying conformal prediction, uncertainty calibration, and internal model signals directly informs how I engineer production AI. It helps teams measure when a model can act automatically and when a decision requires human review.</p>
-        <a class="about-inline-cta" href="/research/">View publications and open research questions <span aria-hidden="true">→</span></a>
-      </div>
-
-      <figure class="about-decision-example" data-about-decisions aria-labelledby="about-example-title">
-        <figcaption>
-          <h3 id="about-example-title">Each choice changes the next decision.</h3>
-          <p>An autonomous or decision-support system reaches an unfamiliar state.</p>
-        </figcaption>
-        <svg class="about-decision-diagram about-decision-diagram--wide" viewBox="0 0 760 245" role="img" aria-labelledby="about-diagram-title about-diagram-desc">
-          <title id="about-diagram-title">Evidence and decisions form a sequence</title>
-          <desc id="about-diagram-desc">Available evidence informs the next step. That step changes later evidence, which informs the next decision.</desc>
-          <defs><marker id="about-arrow-wide" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" /></marker></defs>
-          <g class="about-diagram-nodes">
-            <rect x="20" y="35" width="205" height="76" rx="5" />
-            <rect x="280" y="35" width="190" height="76" rx="5" />
-            <rect x="525" y="35" width="215" height="76" rx="5" />
-          </g>
-          <g class="about-diagram-labels" text-anchor="middle">
-            <text x="122" y="78">Available evidence</text>
-            <text x="375" y="78">Choose the next step</text>
-            <text x="632" y="78" data-about-next>Later evidence</text>
-          </g>
-          <g class="about-diagram-arrows" marker-end="url(#about-arrow-wide)">
-            <path d="M 230 73 H 271" />
-            <path d="M 475 73 H 516" />
-            <path class="about-diagram-feedback" d="M 632 119 V 178 H 122 V 119" />
-          </g>
-          <text class="about-diagram-note" x="380" y="222" text-anchor="middle">Later evidence informs the next decision.</text>
-        </svg>
-        <svg class="about-decision-diagram about-decision-diagram--narrow" viewBox="0 0 320 295" role="img" aria-labelledby="about-diagram-mobile-title about-diagram-mobile-desc">
-          <title id="about-diagram-mobile-title">Evidence and decisions form a sequence</title>
-          <desc id="about-diagram-mobile-desc">Available evidence informs the next step. That step changes later evidence, which informs the next decision.</desc>
-          <defs><marker id="about-arrow-narrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" /></marker></defs>
-          <g class="about-diagram-nodes">
-            <rect x="25" y="10" width="245" height="62" rx="5" />
-            <rect x="25" y="110" width="245" height="62" rx="5" />
-            <rect x="25" y="210" width="245" height="62" rx="5" />
-          </g>
-          <g class="about-diagram-labels" text-anchor="middle">
-            <text x="147" y="47">Available evidence</text>
-            <text x="147" y="147">Choose the next step</text>
-            <text x="147" y="247" data-about-next>Later evidence</text>
-          </g>
-          <g class="about-diagram-arrows" marker-end="url(#about-arrow-narrow)">
-            <path d="M 147 78 V 101" />
-            <path d="M 147 178 V 201" />
-            <path class="about-diagram-feedback" d="M 276 241 H 306 V 41 H 279" />
-          </g>
-        </svg>
-        <div class="about-decision-controls" data-about-controls hidden>
-          <p id="about-choice-instruction">Choose the system’s next step.</p>
-          <div class="about-decision-buttons" role="group" aria-labelledby="about-choice-instruction">
-            <button type="button" data-about-choice="act" aria-pressed="false" aria-controls="about-decision-outcomes">Act</button>
-            <button type="button" data-about-choice="gather" aria-pressed="false" aria-controls="about-decision-outcomes">Gather evidence</button>
-            <button type="button" data-about-choice="help" aria-pressed="false" aria-controls="about-decision-outcomes">Ask for help</button>
-          </div>
-        </div>
-        <div id="about-decision-outcomes" data-about-outcomes aria-live="polite" aria-atomic="true">
-          <ul class="about-decision-outcomes">
-            <li data-about-outcome="act" data-next-label="The corridor ahead"><strong>Act</strong><p>The agent commits to a move. Its next decision depends on the state that action creates.</p></li>
-            <li data-about-outcome="gather" data-next-label="More observations"><strong>Gather evidence</strong><p>The agent inspects additional signals before committing to a costly action.</p></li>
-            <li data-about-outcome="help" data-next-label="Human guidance"><strong>Ask for help</strong><p>The agent pauses when support weakens and routes the decision for human guidance.</p></li>
-          </ul>
-        </div>
-      </figure>
-    </div>
-  </section>
 </article>
 
 <div class="home-tail">

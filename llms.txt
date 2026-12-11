@@ -6,7 +6,7 @@ Vicky Feliren is an AI engineer, applied scientist, and consultant based in Jaka
 
 ## Pages
 
-- [Home](https://vickyfeliren.com/): Core value proposition, verified evidence of impact, capabilities, selected business and engineering impact, professional experience, research advantage, insights, and opportunity pathways
+- [Home](https://vickyfeliren.com/): Core value proposition, verified evidence of impact, capabilities, selected business and engineering impact, professional experience, insights, and opportunity pathways
 - [Solutions](https://vickyfeliren.com/solutions/): Six evidence-backed professional offerings covering AI reliability and evaluation, production ML engineering, forecasting and decision intelligence, computer vision and multimodal AI, applied research prototyping, and technical enablement
 - [Selected Work](https://vickyfeliren.com/usecases/): 22 structured case studies leading with production financial ML and Fortune 500 APAC consulting, filterable across financial services, enterprise AI, production ML, decision intelligence, computer vision, geospatial intelligence, AI reliability, and research
 - [Experience](https://vickyfeliren.com/experience/): Industry-first professional narrative detailing context, ownership, constraints, and outcomes as an Independent AI Scientist and Consultant and across Artefact, SEACrowd (Oct 2024–Jan 2026), an agriculture startup (Lead AI Scientist, patent), Monash University, GDP Labs, and Jakarta Smart City, plus education, patent, speaking, press, teaching, and awards

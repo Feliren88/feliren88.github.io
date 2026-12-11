@@ -307,22 +307,18 @@ try {
   }
 
   /* 4. Interactive behavioural assertions */
-  // 4a. Homepage SEO title, interactive decision diagram, and record scroll scene
+  // 4a. Homepage SEO title and record scroll scene
   {
     const p = await openPage('/', 1280, 'dark');
     const homeCheck = await p.evaluate(`(() => {
       const title = document.title;
       const emStory = document.querySelectorAll('.em-story').length;
-      const gatherBtn = document.querySelector('[data-about-choice="gather"]');
-      gatherBtn.click();
-      const gatherSelected = gatherBtn.getAttribute('aria-pressed') === 'true';
-      const nextText = document.querySelector('[data-about-next]').textContent.trim();
-      return { title, emStory, gatherSelected, nextText };
+      const hasOldResearchBlock = !!document.getElementById('research-interests');
+      return { title, emStory, hasOldResearchBlock };
     })()`);
     assert.equal(homeCheck.title, 'Vicky Feliren | AI Engineer, Applied Scientist & Consultant');
     assert.equal(homeCheck.emStory, 1, 'Record scroll scene (.em-story) must load on homepage.');
-    assert.equal(homeCheck.gatherSelected, true);
-    assert.equal(homeCheck.nextText, 'More observations');
+    assert.equal(homeCheck.hasOldResearchBlock, false, 'Removed #research-interests section should not render on homepage.');
     await p.close();
   }
 
