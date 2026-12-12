@@ -30,7 +30,6 @@
   alt: 'Apart Sprints official announcement congratulating the team as Asia-Pacific regional winner out of 217 projects at the Global South AI Safety Hackathon 2026'
   event_url: '/usecases/multilingual-vlm-crossmodal-conflict/'
   event_label: 'Case study'
-  featured: true
 
 - id: 'sertai-ai-evaluation-safety'
   type: 'Speaker'
@@ -118,6 +117,7 @@
   alt: 'Event poster for Monash University Indonesia MuSE session How Data Science Differs in Each Sector featuring Vicky Feliren on 16 May 2025'
   event_url: 'https://www.monash.edu/indonesia/students/muse/how-data-science-differs-in-each-sector'
   event_label: 'Event page'
+  featured: true
 
 - id: 'iisf-2024-panel-discussion'
   type: 'Speaker'
