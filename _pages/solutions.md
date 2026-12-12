@@ -37,16 +37,23 @@ extra_css: /css/portfolio-modern.css
   </div>
 
   <nav class="sol-jump" aria-label="Jump to an offering">
+    <a href="#speaking-evidence">Talks and awards</a>
     {% for item in sol.offerings %}
     <a href="#{{ item.id }}">{{ item.title }}</a>
     {% endfor %}
-    <a href="#speaking-evidence">Talks and awards</a>
   </nav>
+
+  <section class="mp-section sol-speaking-section" id="speaking-evidence" aria-labelledby="sol-speaking-title">
+    <header class="mp-section-head">
+      <div><h2 id="sol-speaking-title">Talks, workshops, and awards</h2></div>
+      <p>Posters and announcements from my talks, workshops, and competition wins. They span AI safety, data science, and Python communities. Select a poster to open it at full size.</p>
+    </header>
+    {% include speaking-gallery.html heading_level="h3" %}
+  </section>
 
   <section class="mp-section sol-section" aria-labelledby="sol-list-title">
     <header class="mp-section-head">
       <div><h2 id="sol-list-title">What I offer</h2></div>
-      <p>Each of these {{ sol.offerings | size }} areas links to work I have done. That includes production systems, consulting projects, a patent, press commentary, and published papers.</p>
     </header>
 
     <div class="sol-list">
@@ -91,14 +98,6 @@ extra_css: /css/portfolio-modern.css
       </article>
       {% endfor %}
     </div>
-  </section>
-
-  <section class="mp-section sol-speaking-section" id="speaking-evidence" aria-labelledby="sol-speaking-title">
-    <header class="mp-section-head">
-      <div><h2 id="sol-speaking-title">Talks, workshops, and awards</h2></div>
-      <p>Posters and announcements from my talks, workshops, and competition wins. They span AI safety, data science, and Python communities. Select a poster to open it at full size.</p>
-    </header>
-    {% include speaking-gallery.html heading_level="h3" %}
   </section>
 
   <section class="mp-section sol-closing" aria-labelledby="sol-closing-title">
