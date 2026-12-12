@@ -234,13 +234,11 @@ layout-class: page writings-page
   <div class="writings-cta-top">
     <div>
       <h2 id="writings-cta-title">Invite me to speak, run a workshop, or advise your team</h2>
-      <p>I give conference talks, executive briefings, and team workshops on AI reliability, decision intelligence, AI governance, and production ML.</p>
     </div>
     <a class="btn btn-primary" href="/contact/?type=speaking#enquiry-composer" data-track="insights_speaking_cta">Ask about talks or workshops →</a>
   </div>
   {% include speaking-gallery.html compact=true heading_level="h3" %}
   <div class="writings-cta-foot">
-    <span>Posters from recent talks and hackathon wins.</span>
     <a href="/solutions/#speaking-evidence">View all {{ site.data.speaking_gallery | size }} talks and award posters →</a>
   </div>
 </section>
