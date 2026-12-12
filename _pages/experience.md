@@ -169,7 +169,6 @@ extra_css: /css/about.css
     <div class="sp-subsection" id="speaking-posters">
       <div class="sp-subsection-head">
         <h3>Event posters and award notices</h3>
-        <p>Posters from my talks, workshops, and research presentations, plus the Apart Research APAC win notice. Select any image to open it at full size.</p>
       </div>
       {% include speaking-gallery.html heading_level="h4" %}
     </div>

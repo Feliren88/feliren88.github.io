@@ -38,7 +38,6 @@ motion_scene: record
   <section class="home-section home-section--tight" aria-labelledby="home-impact-title">
     <div class="home-section-head">
       <h2 id="home-impact-title">Evidence of impact</h2>
-      <p>Measured results from production banking, Fortune 500 APAC consulting, satellite mapping, and peer-reviewed papers.</p>
     </div>
     <div id="stat-strip" class="stat-strip reveal-group" role="list" aria-label="Verified professional and scientific record">
       {% for stat in site.data.about.stats %}
@@ -58,7 +57,6 @@ motion_scene: record
     <div class="home-section-head">
       <div>
         <h2 id="home-value-title">How I help</h2>
-        <p>Each area links statistical methods to dependable engineering and real operational decisions.</p>
       </div>
       <a class="about-inline-cta" href="/solutions/">See all offerings <span aria-hidden="true">→</span></a>
     </div>
@@ -83,7 +81,6 @@ motion_scene: record
     <div class="home-section-head">
       <div>
         <h2 id="home-work-title">Selected work</h2>
-        <p>Agentic banking workflows, production banking ML, commercial forecasting, satellite mapping, and multilingual AI safety.</p>
       </div>
       <a class="about-inline-cta" href="/usecases/">Browse all {{ site.data.usecases.usecases | size }} case studies <span aria-hidden="true">→</span></a>
     </div>
@@ -121,7 +118,6 @@ motion_scene: record
     <div class="home-section-head">
       <div>
         <h2 id="about-background-title">Experience and affiliations</h2>
-        <p>Industry consulting, production financial ML, civic analytics, and international research teams.</p>
       </div>
       <div class="home-section-links">
         <a class="about-inline-cta" href="/experience/">Full experience <span aria-hidden="true">→</span></a>
@@ -154,7 +150,6 @@ motion_scene: record
       <h2 id="home-insights-title">Insights and media commentary</h2>
       <a href="/writings/" class="insights-view-all">Explore all insights →</a>
     </div>
-    <p class="section-note">Articles and commentary on production AI reliability, uncertainty in commercial decisions, infrastructure risk, and AI governance across Southeast Asia.</p>
 
     {% assign feature = site.data.features | first %}
     {% if feature %}

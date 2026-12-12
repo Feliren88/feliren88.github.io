@@ -34,7 +34,6 @@ extra_css: /css/portfolio-modern.css
   <section class="mp-section" id="featured-cases" aria-labelledby="uc-featured-title">
     <header class="mp-section-head">
       <div><h2 id="uc-featured-title">Featured cases</h2></div>
-      <p>These 7 cover banking call-centre AI agents, Tier-1 banking face e-KYC, PayLater alternative credit scoring, APAC media forecasting, payment fraud, flood mapping, and multilingual AI safety.</p>
     </header>
     <div class="uc-feature-list">
       {% assign featured_ids = 'banking-call-center-agentic-ai,biometric-authentication-ekyc,alternative-credit-scoring-paylater,share-of-voice-forecasting,fraud-detection-pipeline,procaenet-flood-segmentation,multilingual-vlm-crossmodal-conflict' | split:',' %}
@@ -77,7 +76,6 @@ extra_css: /css/portfolio-modern.css
   <section class="mp-section uc-index" id="case-index" aria-labelledby="uc-all-title">
     <header class="mp-section-head">
       <div><h2 id="uc-all-title">All case studies</h2></div>
-      <p>{{ site.data.usecases.wip_notice }}</p>
     </header>
 
     {% assign all_count = site.data.usecases.usecases | size %}

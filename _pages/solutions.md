@@ -31,11 +31,6 @@ extra_css: /css/portfolio-modern.css
     </aside>
   </header>
 
-  <div class="note-block sol-note" role="note">
-    <span class="note-badge">Scope and fit</span>
-    <p>{{ sol.intro.note }}</p>
-  </div>
-
   <nav class="sol-jump" aria-label="Jump to section">
     <a href="#speaking-evidence">Talks and awards</a>
     <a href="#what-i-offer">What I offer</a>
@@ -44,7 +39,6 @@ extra_css: /css/portfolio-modern.css
   <section class="mp-section sol-speaking-section" id="speaking-evidence" aria-labelledby="sol-speaking-title">
     <header class="mp-section-head">
       <div><h2 id="sol-speaking-title">Talks, workshops, and awards</h2></div>
-      <p>Posters and announcements from my talks, workshops, and competition wins. They span AI safety, data science, and Python communities. Select a poster to open it at full size.</p>
     </header>
     {% include speaking-gallery.html heading_level="h3" %}
   </section>

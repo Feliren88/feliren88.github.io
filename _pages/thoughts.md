@@ -20,7 +20,6 @@ layout-class: page writings-page
 
 <section class="writings-lead" id="featured-essays" aria-labelledby="writings-essays-title">
   <h2 id="writings-essays-title">Featured interactive essay</h2>
-  <p class="section-note">I write about model reliability, calibrated stopping rules, infrastructure risk, and regional AI in Southeast Asia.</p>
   <div class="essay-feature-block essay-feature-block--single">
     <a class="essay-feature" href="/essays/knowing-when-you-dont-know/">
       <span class="essay-feature-title">Knowing when you don't know is the core safety property</span>
@@ -33,7 +32,6 @@ layout-class: page writings-page
 {% if site.data.features %}
 <section class="features-section" id="press-coverage" aria-labelledby="writings-press-title">
   <h2 id="writings-press-title">Press commentary</h2>
-  <p class="section-note">Commentary in regional business and technology press on AI rules, compliance duties, and operational risk in Southeast Asia.</p>
   <div class="features-grid" style="margin-top:0.9rem">
     {% for feature in site.data.features %}
     <div class="feature-card{% if feature.image %} feature-card--has-img{% endif %}">
@@ -76,7 +74,6 @@ layout-class: page writings-page
       <span class="medium-badge" style="margin-left:0">@feliren</span>
     </a>
   </h2>
-  <p class="section-note">Articles on production AI engineering, decision intelligence, infrastructure outages, and personal notes.</p>
 
   <div class="filter-bar" role="group" aria-label="Filter articles by category" style="margin-top:0.9rem">
     <button type="button" class="filter-pill is-active" data-filter="professional">Engineering and research</button>
@@ -110,7 +107,6 @@ layout-class: page writings-page
 
 <section id="research-notes" aria-labelledby="writings-notes-title">
   <h2 id="writings-notes-title">Technical reading notes</h2>
-  <p class="section-note">Short critical distillations of foundational papers on statistical guarantees and internal model monitoring, examining where their assumptions hold in deployment.</p>
   <div class="notes-grid">
     {% for note in site.data.notes %}
     <article class="card--feature note-card">
@@ -155,7 +151,6 @@ layout-class: page writings-page
 
 <section class="writings-guides" id="field-guides" aria-labelledby="writings-guides-title">
   <h2 id="writings-guides-title">Personal philosophy &amp; interactive field guides</h2>
-  <p class="section-note">Interactive visual notebooks on judgement, communication, game theory, metacognition, and personal operating principles.</p>
   <div class="writings-guides-grid">
     <a class="essay-feature" href="/metacognition/">
       <span class="essay-feature-title">Metacognition</span>

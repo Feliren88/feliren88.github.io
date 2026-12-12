@@ -56,12 +56,12 @@ extra_js: /js/components/research-landscape.js
 
   {%- assign rl = site.data.research_landscape %}
   <section class="mp-section research-landscape" id="research-landscape">
-    <header class="mp-section-head"><div><h2>Past work and research direction</h2></div><p>Filled shapes link to past papers and projects. Dashed shapes show open questions and link to their starting points. Hover over a shape or focus it to read more.</p></header>
+    <header class="mp-section-head"><div><h2>Past work and research direction</h2></div></header>
     {% include research-landscape.html %}
   </section>
 
   <section class="mp-section" id="featured-research">
-    <header class="mp-section-head"><div><h2>Selected scientific contributions</h2></div><p>In navigation, I developed an episode-level calibration method for keeping correct actions available across dependent steps. Alongside this work, I led regional multimodal data pipelines and designed a multispectral cross-attention model for flood segmentation.</p></header>
+    <header class="mp-section-head"><div><h2>Selected scientific contributions</h2></div></header>
     <div class="research-feature-grid">
       {% for profile in rl.profiles %}
       {% assign pub = site.data.publications | where: 'key', profile.key | first %}
