@@ -12,7 +12,7 @@ extra_css: /css/about.css
 <article class="cv-page exp-page">
   <header class="cv-hero exp-hero">
     <div>
-      <h1>Production ML, consulting, and applied research since 2021.</h1>
+      <h1>Production ML, consulting, and applied research since 2019.</h1>
       <p>I have spent 5+ years in industry, consulting, freelance, and research roles. I have owned the full life of a model across data pipelines, uncertainty calibration, regulatory audit, and production operations. My postgraduate research builds on that practical work.</p>
       <div class="about-story-actions exp-hero-actions">
         <a class="btn btn-primary" href="/contact/?type=hiring#enquiry-composer" data-track="exp_discuss_role">Discuss a role or project</a>

@@ -36,11 +36,9 @@ extra_css: /css/portfolio-modern.css
     <p>{{ sol.intro.note }}</p>
   </div>
 
-  <nav class="sol-jump" aria-label="Jump to an offering">
+  <nav class="sol-jump" aria-label="Jump to section">
     <a href="#speaking-evidence">Talks and awards</a>
-    {% for item in sol.offerings %}
-    <a href="#{{ item.id }}">{{ item.title }}</a>
-    {% endfor %}
+    <a href="#what-i-offer">What I offer</a>
   </nav>
 
   <section class="mp-section sol-speaking-section" id="speaking-evidence" aria-labelledby="sol-speaking-title">
@@ -51,7 +49,7 @@ extra_css: /css/portfolio-modern.css
     {% include speaking-gallery.html heading_level="h3" %}
   </section>
 
-  <section class="mp-section sol-section" aria-labelledby="sol-list-title">
+  <section class="mp-section sol-section" id="what-i-offer" aria-labelledby="sol-list-title">
     <header class="mp-section-head">
       <div><h2 id="sol-list-title">What I offer</h2></div>
     </header>
